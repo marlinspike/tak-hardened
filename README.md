@@ -147,7 +147,12 @@ kubectl cp tak/<takserver-core-Pod>:opt/tak/certs/files/takserver.pem ./takserve
 
  
 
-7. Test the TakServer-WebTak Application 
+7. Access the TAK Server WebTak web UI 
+
+Once the certificate is imported, you can access the TAK Server web interface by navigating to its IP address and port (e.g., https://YOUR_SERVER_IP:8443 or https://YOUR_SERVER_IP:8446). Your browser will likely prompt you to select the admin certificate for authentication.
+
+Note: The admin.p12 certificate not only provides secure communication but also identifies you as an administrator, eliminating the need to repeatedly enter a password for web UI access.
+
 
 ```bash
 
@@ -159,12 +164,12 @@ https://EXTERNAL-IP:8443/webtak/index.html
 Configure the DNS or add the External IP in local host file
 https://takserver:8443/webtak/index.html
 
-
+    
 ```
 
 ![WebTak](./TakServerWebTakApplication.png)
 
-8. Test the TakServer Admin Portal
+8. Access the TakServer Admin Portal
 
 ```bash
 
