@@ -3,6 +3,14 @@
 
 Please follow the [Quickstart: Deploy an Azure Kubernetes Services (AKS) cluster using Azure CLI](https://learn.microsoft.com/en-us/azure/aks/learn/quick-kubernetes-deploy-cli) to create the required Azure Kubernetes Services.
 
+## Pre-requisites
+
+We are using 3 CLI tools: Azure CLI, Kubectl and Helm. If you are running in CloudShell, these tools are already available there for you.
+
+* Install [Azure CLI](https://learn.microsoft.com/en-us/cli/azure/install-azure-cli-windows?tabs=azure-cli#install-or-update)
+* Install [Kubectl](https://kubernetes.io/docs/tasks/tools/install-kubectl-windows/#install-kubectl-binary-with-curl-on-windows)
+* Install [Helm](https://helm.sh/docs/intro/install/)
+
 # please fill these env variables with your details
 
 ```bash
@@ -55,7 +63,7 @@ Prerequisite for Downloading and Pushing TakServer Images to Azure Container Reg
 2. Download the HELM scripts from the GitHub Repo 
 
   ```bash
-  git clone https://github.com/cheruvu1/GitHubARC-Azurefiles-AKS.git
+  git clone https://github.com/cheruvu1/tak-helm-hardened.git
 
   ```
 
@@ -118,24 +126,24 @@ kubectl cp tak/<takserver-core-Pod>:opt/tak/certs/files/takserver.pem ./takserve
 6. Import the certificate into your browser
 
 
-For Google Chrome:
+## For Google Chrome:
 
-  *Open Chrome and go to "Settings" (three dots in the top right corner).
-  *Navigate to "Privacy and Security" -> "Security" -> "Manage Certificates."
-  *Go to the "Your certificates" tab.
-  *Click the "Import" button.
-  *Browse to and select your admin.p12 file.
-  *Enter the certificate password when prompted. The default password is often atakatak unless you changed it during the TAK Server setup.
+* Open Chrome and go to "Settings" (three dots in the top right corner).
+* Navigate to "Privacy and Security" -> "Security" -> "Manage Certificates."
+* Go to the "Your certificates" tab.
+* Click the "Import" button.
+* Browse to and select your admin.p12 file.
+* Enter the certificate password when prompted. The default password is often atakatak unless you changed it during the TAK Server setup.
 
-For Mozilla Firefox:
+## For Mozilla Firefox:
 
-  *Open Firefox and go to "Settings" (three lines in the top right corner).
-  *Search for "Certificates" in the settings search bar.
-  *Click on "View Certificates."
-  *Go to the "Your Certificates" tab.
-  *Click the "Import" button.
-  *Browse to and select your admin.p12 file.
-  *Enter the certificate password when prompted.
+* Open Firefox and go to "Settings" (three lines in the top right corner).
+* Search for "Certificates" in the settings search bar.
+* Click on "View Certificates."
+* Go to the "Your Certificates" tab.
+* Click the "Import" button.
+* Browse to and select your admin.p12 file.
+* Enter the certificate password when prompted.
 
  
 
