@@ -117,13 +117,9 @@ kubectl cp tak/<takserver-core-Pod>:opt/tak/certs/files/takserver.pem ./takserve
 
 6. Import the certificate into your browser
 
-```bash
-
-  * `storageClassName` choose between "github-azurefile-premium" and "github-azurefile"
-  * `storage` choose the size of the storage. 100Gb minimum to premium.
-
 
 For Google Chrome:
+
   *Open Chrome and go to "Settings" (three dots in the top right corner).
   *Navigate to "Privacy and Security" -> "Security" -> "Manage Certificates."
   *Go to the "Your certificates" tab.
@@ -132,6 +128,7 @@ For Google Chrome:
   *Enter the certificate password when prompted. The default password is often atakatak unless you changed it during the TAK Server setup.
 
 For Mozilla Firefox:
+
   *Open Firefox and go to "Settings" (three lines in the top right corner).
   *Search for "Certificates" in the settings search bar.
   *Click on "View Certificates."
@@ -140,7 +137,7 @@ For Mozilla Firefox:
   *Browse to and select your admin.p12 file.
   *Enter the certificate password when prompted.
 
-```
+ 
 
 7. Test the TakServer-WebTak Application 
 
