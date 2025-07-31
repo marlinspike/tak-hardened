@@ -1,0 +1,87 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  labels:
+    {{- include "takserver-fedhub.labels" . | nindent 4 }}
+  name: {{ include "takserver-fedhub.fullname" . }}
+  namespace: {{ .Values.global.namespace }}
+spec:
+  replicas: {{ .Values.replicaCount }}
+  selector:
+    matchLabels:
+      {{- include "takserver-fedhub.selectorLabels" . | nindent 6 }}
+  strategy:
+    type: Recreate
+  template:
+    metadata:
+      {{- with .Values.takserverfedhub.podAnnotations }}
+      annotations:
+        {{- toYaml . | nindent 8 }}
+      {{- end }}
+      labels:
+        {{- include "takserver-fedhub.selectorLabels" . | nindent 8 }}
+    spec:
+      securityContext:
+          {{- toYaml .Values.takserverfedhub.podSecurityContext | nindent 8 }}
+      containers:
+        - image: {{ .Values.takserverfedhub.image }}
+          name: takserver-fedhub
+          ports:
+            - containerPort: 9100
+              hostPort: 9100
+              protocol: TCP
+            - containerPort: 9101
+              hostPort: 9101
+              protocol: TCP
+            - containerPort: 9102
+              hostPort: 9102
+              protocol: TCP
+          resources: 
+            {{- toYaml .Values.takserverfedhub.resources | nindent 12 }}
+          imagePullPolicy: IfNotPresent
+          tty: true
+          volumeMounts:
+            - mountPath: {{ .Values.takserverfedhub.caMountPath }}
+              name: takserver-fedhub-ca-claim0
+            - name: takserver-fedhub-claim0
+              mountPath: /opt/tak/federation-hub/configs
+      initContainers:
+        - name: init-fedhubconfigstaging
+          image: {{ .Values.takserverfedhub.image }}
+          command: ['sh', '-c', "cp /opt/tak/federation-hub/configs/* /mnt/configs; chmod 664 /mnt/configs/federation-hub-broker.yml; sleep 2; exit"]
+          volumeMounts:
+            - mountPath: /mnt/configs
+              name: takserver-fedhub-claim0
+            - name: fedhub-config-cm
+              mountPath: /opt/tak/federation-hub/configs/federation-hub-broker.yml
+              subPath: federation-hub-broker.yml
+      {{- with .Values.imagePullSecrets }}
+      imagePullSecrets:
+        {{- toYaml . | nindent 8 }}
+      {{- end }}
+
+      hostname: hub
+      restartPolicy: Always
+      volumes:
+        - name: takserver-fedhub-ca-claim0
+          persistentVolumeClaim:
+            claimName: takserver-fedhub-ca-claim0
+        - name: takserver-fedhub-claim0
+          persistentVolumeClaim:
+            claimName: takserver-fedhub-claim0
+        - name: fedhub-config-cm
+          configMap:
+            name: {{ .Values.fedHubConfig.name }}
+      {{- with .Values.takserverfedhub.nodeSelector }}
+      nodeSelector:
+        {{- toYaml . | nindent 8 }}
+      {{- end }}
+      {{- with .Values.takserverfedhub.affinity }}
+      affinity:
+        {{- toYaml . | nindent 8 }}
+      {{- end }}
+      {{- with .Values.takserverfedhub.tolerations }}
+      tolerations:
+        {{- toYaml . | nindent 8 }}
+      {{- end }}
+status: {}

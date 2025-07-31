@@ -1,0 +1,79 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  labels:
+    app: {{ .Values.takserverdb.hostname }}
+  name: {{ .Values.takserverdb.hostname }}  
+  namespace: {{ .Values.global.namespace }}
+spec:
+  replicas: {{ .Values.replicaCount }}
+  selector:
+    matchLabels:
+      app: {{ .Values.takserverdb.hostname }}
+  strategy: {}
+  template:
+    metadata:
+      {{- with .Values.takserverdb.podAnnotations }}
+      annotations:
+        {{- toYaml . | nindent 8 }}
+      {{- end }}
+      labels:
+        app: {{ .Values.takserverdb.hostname }}
+    spec:
+      securityContext:
+          {{- toYaml .Values.takserverdb.podSecurityContext | nindent 8 }}
+      containers:
+        - image: {{.Values.takserverdb.image }}
+          name: {{ .Values.takserverdb.hostname }}
+          ports:
+            - containerPort: 5432
+              hostPort: 5432
+              protocol: TCP
+          resources: 
+            {{- toYaml .Values.takserverdb.resources | nindent 12 }}
+          imagePullPolicy: IfNotPresent
+          tty: true
+          env:
+            # need to define PGDATA env var because not using the default /var/lib/postgresql/data, but a subpath under it.
+            - name: PGDATA
+              value: {{ cat .Values.takserverdb.pgdataMountPath "/pgdata" | nospace }} 
+          volumeMounts:
+            - name: takserver-db-claim0
+              mountPath: {{ .Values.takserverdb.pgdataMountPath }} 
+              subPath: pgdata
+            - name: core-config-cm
+              mountPath: /opt/tak/CoreConfig.xml
+              subPath: CoreConfig.xml
+            - name: pghba-cm
+              mountPath: /opt/tak/db-utils/pg_hba.conf
+              subPath: pg_hba.conf
+      {{- with .Values.imagePullSecrets }}
+      imagePullSecrets:
+        {{- toYaml . | nindent 8 }}
+      {{- end }}
+
+      hostname: {{ .Values.takserverdb.hostname }}
+      restartPolicy: Always
+      volumes:
+        - name: takserver-db-claim0
+          persistentVolumeClaim:
+            claimName: takserver-db-claim0
+        - name: core-config-cm
+          configMap:
+            name: {{ .Values.coreConfig.name }}
+        - name: pghba-cm
+          configMap:
+            name: {{ .Values.pgHbaConfig.name }}
+      {{- with .Values.takserverdb.nodeSelector }}
+      nodeSelector:
+        {{- toYaml . | nindent 8 }}
+      {{- end }}
+      {{- with .Values.takserverdb.affinity }}
+      affinity:
+        {{- toYaml . | nindent 8 }}
+      {{- end }}
+      {{- with .Values.takserverdb.tolerations }}
+      tolerations:
+        {{- toYaml . | nindent 8 }}
+      {{- end }}
+status: {}

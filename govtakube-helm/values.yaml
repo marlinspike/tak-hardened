@@ -1,0 +1,69 @@
+# Default values for govtakube-helm.
+# This is a YAML-formatted file.
+# Declare variables to be passed into your templates.
+
+global:
+  namespace: tak
+
+coreConfig:
+  name: coreconfig
+
+fedHubConfig:
+  name: fedhubconfig
+
+pgHbaConfig:
+  name: pghbaconfig
+
+imagePullSecrets:
+  - name: acr-creds
+
+
+takserverca:
+  registry: 18abctak.azurecr.us
+  repository: takserver/takserver-ca
+  tag: 5.0-RELEASE-45
+  image: 18abctak.azurecr.us/takserver/takserver-ca:5.0-RELEASE-45
+  caMountPath: /tak/certs/files
+  caName: mytestca
+  caState: VA
+  caCity: Springfield
+  caOrganizationalUnit: ABC
+  caPass: atakatak
+  pass: atakatak
+
+takserverdb:
+  registry: 18abctak.azurecr.us
+  repository: taktest/takserver-db-hardened
+  tag: 5.0.34
+  image: 18abctak.azurecr.us/taktest/takserver-db-hardened:5.0.34
+  hostname: tak-database-hardened
+  dbUsername: martiuser
+  dbPassword: atakatak
+  pgdataMountPath: /var/lib/postgresql/data
+
+takservercore:
+  registry: 18abctak.azurecr.us
+  repository: takserver/takserver-hardened
+  tag: 5.0-RELEASE-45
+  image: 18abctak.azurecr.us/takserver/takserver-hardened:5.0-RELEASE-45
+  caMountPath: /opt/tak/certs/files
+
+takserverfedhub:
+  registry: 18abctak.azurecr.us
+  repository: taktest/takserver-fedhub-hardened
+  tag: 5.0.34
+  image: 18abctak.azurecr.us/taktest/takserver-fedhub-hardened:5.0.34
+  dbUsername: martiuser
+  dbPassword: atakatak
+  caMountPath: /opt/tak/federation-hub/certs/files
+
+takserverfedhubdb:
+  registry: 18abctak.azurecr.us
+  repository: taktest/takserver-fedhub-db-hardened
+  tag: 5.0.34
+  image: 18abctak.azurecr.us/taktest/takserver-fedhub-db-hardened:5.0.34
+  hostname: fedhub-database-hardened
+
+clusterIPCIDR: 10.0.0.0/8
+storageClassName: default 
+storageProvisioner: docker.io/hostpath

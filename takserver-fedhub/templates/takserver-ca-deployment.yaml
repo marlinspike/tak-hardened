@@ -1,0 +1,72 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  labels:
+    {{- include "takserver-fedhub.labels" . | nindent 4 }}
+  name: {{ include "takserver-fedhub.fullname" . }}-ca
+  namespace: {{ .Values.global.namespace }}
+spec:
+  replicas: {{ .Values.replicaCount }}
+  selector:
+    matchLabels:
+      {{- include "takserver-fedhub.selectorLabels" . | nindent 6 }}
+  strategy:
+    type: Recreate
+  template:
+    metadata:
+      {{- with .Values.takserverca.podAnnotations }}
+      annotations:
+        {{- toYaml . | nindent 8 }}
+      {{- end }}
+      labels:
+        {{- include "takserver-fedhub.selectorLabels" . | nindent 8 }}
+    spec:
+      securityContext:
+          {{- toYaml .Values.takserverca.podSecurityContext | nindent 8 }}
+      containers:
+        - image: {{.Values.takserverca.image }}
+          name: takserver-fedhub-ca
+          resources: 
+            {{- toYaml .Values.takserverca.resources | nindent 12 }}
+          imagePullPolicy: IfNotPresent
+          tty: true
+          env:
+            - name: CA_NAME
+              value: {{.Values.takserverca.caName }}
+            - name: STATE
+              value: {{.Values.takserverca.caState }}
+            - name: CITY
+              value: {{.Values.takserverca.caCity }}
+            - name: ORGANIZATIONAL_UNIT
+              value: {{.Values.takserverca.caOrganizationalUnit }}
+            - name: CAPASS
+              value: {{.Values.takserverca.caPass }}
+            - name: PASS
+              value: {{.Values.takserverca.pass }}
+          volumeMounts:
+            - mountPath: {{.Values.takserverca.caMountPath }}
+              name: takserver-fedhub-ca-claim0
+      {{- with .Values.imagePullSecrets }}
+      imagePullSecrets:
+        {{- toYaml . | nindent 8 }}
+      {{- end }}
+
+      hostname: takserver-fedhub-ca
+      restartPolicy: Always
+      volumes:
+        - name: takserver-fedhub-ca-claim0
+          persistentVolumeClaim:
+            claimName: takserver-fedhub-ca-claim0
+      {{- with .Values.takserverca.nodeSelector }}
+      nodeSelector:
+        {{- toYaml . | nindent 8 }}
+      {{- end }}
+      {{- with .Values.takserverca.affinity }}
+      affinity:
+        {{- toYaml . | nindent 8 }}
+      {{- end }}
+      {{- with .Values.takserverca.tolerations }}
+      tolerations:
+        {{- toYaml . | nindent 8 }}
+      {{- end }}
+status: {}

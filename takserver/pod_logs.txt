@@ -1,0 +1,1626 @@
+TOTALRAMBYTES : 32863144
+CONFIG_MAX_HEAP (MB) : 938
+API_MAX_HEAP (MB) : 5216
+MESSAGING_MAX_HEAP (MB) : 5216
+PLUGIN_MANAGER_MAX_HEAP (MB) : 1095
+RETENTION_MAX_HEAP (MB) : 1095
+NOTE: Picked up JDK_JAVA_OPTIONS: -Dloader.path=WEB-INF/lib-provided,WEB-INF/lib,WEB-INF/classes -Dio.netty.tmpdir=/opt/tak -Djava.io.tmpdir=/opt/tak -Dio.netty.native.workdir=/opt/tak -Djava.net.preferIPv4Stack=true -Djava.security.egd=file:/dev/./urandom -DIGNITE_UPDATE_NOTIFIER=false -DIGNITE_QUIET=true -Djdk.tls.client.protocols=TLSv1.2 
+--add-opens=java.base/sun.security.pkcs=ALL-UNNAMED
+--add-opens=java.base/sun.security.pkcs10=ALL-UNNAMED
+--add-opens=java.base/sun.security.util=ALL-UNNAMED
+--add-opens=java.base/sun.security.x509=ALL-UNNAMED
+--add-opens=java.base/sun.security.tools.keytool=ALL-UNNAMED
+--add-opens=java.base/jdk.internal.misc=ALL-UNNAMED
+--add-opens=java.base/sun.nio.ch=ALL-UNNAMED
+--add-opens=java.management/com.sun.jmx.mbeanserver=ALL-UNNAMED
+--add-opens=jdk.internal.jvmstat/sun.jvmstat.monitor=ALL-UNNAMED
+--add-opens=java.base/sun.reflect.generics.reflectiveObjects=ALL-UNNAMED
+--add-opens=jdk.management/com.sun.management.internal=ALL-UNNAMED
+--add-opens=java.base/java.io=ALL-UNNAMED
+--add-opens=java.base/java.nio=ALL-UNNAMED
+--add-opens=java.base/java.util=ALL-UNNAMED
+--add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+--add-opens=java.base/java.util.concurrent.locks=ALL-UNNAMED
+--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED
+--add-opens=java.base/java.lang=ALL-UNNAMED
+--add-opens=java.base/java.lang.invoke=ALL-UNNAMED
+--add-opens=java.base/java.math=ALL-UNNAMED
+--add-opens=java.sql/java.sql=ALL-UNNAMED
+--add-opens=java.base/javax.net.ssl=ALL-UNNAMED
+--add-opens=java.base/java.net=ALL-UNNAMED
+--add-opens=jdk.unsupported/sun.misc=ALL-UNNAMED
+--add-opens=java.base/java.lang.ref=ALL-UNNAMED
+--add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+--add-opens=java.base/java.security=ALL-UNNAMED
+--add-opens=java.base/java.security.ssl=ALL-UNNAMED
+--add-opens=java.base/java.security.cert=ALL-UNNAMED
+--add-opens=java.base/sun.security.provider.certpath=ALL-UNNAMED
+--add-opens=java.base/sun.security.rsa=ALL-UNNAMED
+--add-opens=java.base/sun.security.ssl=ALL-UNNAMED
+--add-opens=java.base/sun.security.validator=ALL-UNNAMED
+--add-opens=java.base/sun.security.x500=ALL-UNNAMED
+--add-opens=java.base/sun.security.pkcs12=ALL-UNNAMED
+--add-opens=java.base/sun.security.provider=ALL-UNNAMED
+--add-opens=java.base/javax.security.auth.x500=ALL-UNNAMED
+NOTE: Picked up JDK_JAVA_OPTIONS: -Dloader.path=WEB-INF/lib-provided,WEB-INF/lib,WEB-INF/classes -Dio.netty.tmpdir=/opt/tak -Djava.io.tmpdir=/opt/tak -Dio.netty.native.workdir=/opt/tak -Djava.net.preferIPv4Stack=true -Djava.security.egd=file:/dev/./urandom -DIGNITE_UPDATE_NOTIFIER=false -DIGNITE_QUIET=true -Djdk.tls.client.protocols=TLSv1.2 
+--add-opens=java.base/sun.security.pkcs=ALL-UNNAMED
+--add-opens=java.base/sun.security.pkcs10=ALL-UNNAMED
+--add-opens=java.base/sun.security.util=ALL-UNNAMED
+--add-opens=java.base/sun.security.x509=ALL-UNNAMED
+--add-opens=java.base/sun.security.tools.keytool=ALL-UNNAMED
+--add-opens=java.base/jdk.internal.misc=ALL-UNNAMED
+--add-opens=java.base/sun.nio.ch=ALL-UNNAMED
+--add-opens=java.management/com.sun.jmx.mbeanserver=ALL-UNNAMED
+--add-opens=jdk.internal.jvmstat/sun.jvmstat.monitor=ALL-UNNAMED
+--add-opens=java.base/sun.reflect.generics.reflectiveObjects=ALL-UNNAMED
+--add-opens=jdk.management/com.sun.management.internal=ALL-UNNAMED
+--add-opens=java.base/java.io=ALL-UNNAMED
+--add-opens=java.base/java.nio=ALL-UNNAMED
+--add-opens=java.base/java.util=ALL-UNNAMED
+--add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+--add-opens=java.base/java.util.concurrent.locks=ALL-UNNAMED
+--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED
+--add-opens=java.base/java.lang=ALL-UNNAMED
+--add-opens=java.base/java.lang.invoke=ALL-UNNAMED
+--add-opens=java.base/java.math=ALL-UNNAMED
+--add-opens=java.sql/java.sql=ALL-UNNAMED
+--add-opens=java.base/javax.net.ssl=ALL-UNNAMED
+--add-opens=java.base/java.net=ALL-UNNAMED
+--add-opens=jdk.unsupported/sun.misc=ALL-UNNAMED
+--add-opens=java.base/java.lang.ref=ALL-UNNAMED
+--add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+--add-opens=java.base/java.security=ALL-UNNAMED
+--add-opens=java.base/java.security.ssl=ALL-UNNAMED
+--add-opens=java.base/java.security.cert=ALL-UNNAMED
+--add-opens=java.base/sun.security.provider.certpath=ALL-UNNAMED
+--add-opens=java.base/sun.security.rsa=ALL-UNNAMED
+--add-opens=java.base/sun.security.ssl=ALL-UNNAMED
+--add-opens=java.base/sun.security.validator=ALL-UNNAMED
+--add-opens=java.base/sun.security.x500=ALL-UNNAMED
+--add-opens=java.base/sun.security.pkcs12=ALL-UNNAMED
+--add-opens=java.base/sun.security.provider=ALL-UNNAMED
+--add-opens=java.base/javax.security.auth.x500=ALL-UNNAMED
+NOTE: Picked up JDK_JAVA_OPTIONS: -Dloader.path=WEB-INF/lib-provided,WEB-INF/lib,WEB-INF/classes -Dio.netty.tmpdir=/opt/tak -Djava.io.tmpdir=/opt/tak -Dio.netty.native.workdir=/opt/tak -Djava.net.preferIPv4Stack=true -Djava.security.egd=file:/dev/./urandom -DIGNITE_UPDATE_NOTIFIER=false -DIGNITE_QUIET=true -Djdk.tls.client.protocols=TLSv1.2 
+--add-opens=java.base/sun.security.pkcs=ALL-UNNAMED
+--add-opens=java.base/sun.security.pkcs10=ALL-UNNAMED
+--add-opens=java.base/sun.security.util=ALL-UNNAMED
+--add-opens=java.base/sun.security.x509=ALL-UNNAMED
+--add-opens=java.base/sun.security.tools.keytool=ALL-UNNAMED
+--add-opens=java.base/jdk.internal.misc=ALL-UNNAMED
+--add-opens=java.base/sun.nio.ch=ALL-UNNAMED
+--add-opens=java.management/com.sun.jmx.mbeanserver=ALL-UNNAMED
+--add-opens=jdk.internal.jvmstat/sun.jvmstat.monitor=ALL-UNNAMED
+--add-opens=java.base/sun.reflect.generics.reflectiveObjects=ALL-UNNAMED
+--add-opens=jdk.management/com.sun.management.internal=ALL-UNNAMED
+--add-opens=java.base/java.io=ALL-UNNAMED
+--add-opens=java.base/java.nio=ALL-UNNAMED
+--add-opens=java.base/java.util=ALL-UNNAMED
+--add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+--add-opens=java.base/java.util.concurrent.locks=ALL-UNNAMED
+--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED
+--add-opens=java.base/java.lang=ALL-UNNAMED
+--add-opens=java.base/java.lang.invoke=ALL-UNNAMED
+--add-opens=java.base/java.math=ALL-UNNAMED
+--add-opens=java.sql/java.sql=ALL-UNNAMED
+--add-opens=java.base/javax.net.ssl=ALL-UNNAMED
+--add-opens=java.base/java.net=ALL-UNNAMED
+--add-opens=jdk.unsupported/sun.misc=ALL-UNNAMED
+--add-opens=java.base/java.lang.ref=ALL-UNNAMED
+--add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+--add-opens=java.base/java.security=ALL-UNNAMED
+--add-opens=java.base/java.security.ssl=ALL-UNNAMED
+--add-opens=java.base/java.security.cert=ALL-UNNAMED
+--add-opens=java.base/sun.security.provider.certpath=ALL-UNNAMED
+--add-opens=java.base/sun.security.rsa=ALL-UNNAMED
+--add-opens=java.base/sun.security.ssl=ALL-UNNAMED
+--add-opens=java.base/sun.security.validator=ALL-UNNAMED
+--add-opens=java.base/sun.security.x500=ALL-UNNAMED
+--add-opens=java.base/sun.security.pkcs12=ALL-UNNAMED
+--add-opens=java.base/sun.security.provider=ALL-UNNAMED
+--add-opens=java.base/javax.security.auth.x500=ALL-UNNAMED
+NOTE: Picked up JDK_JAVA_OPTIONS: -Dloader.path=WEB-INF/lib-provided,WEB-INF/lib,WEB-INF/classes -Dio.netty.tmpdir=/opt/tak -Djava.io.tmpdir=/opt/tak -Dio.netty.native.workdir=/opt/tak -Djava.net.preferIPv4Stack=true -Djava.security.egd=file:/dev/./urandom -DIGNITE_UPDATE_NOTIFIER=false -DIGNITE_QUIET=true -Djdk.tls.client.protocols=TLSv1.2 
+--add-opens=java.base/sun.security.pkcs=ALL-UNNAMED
+--add-opens=java.base/sun.security.pkcs10=ALL-UNNAMED
+--add-opens=java.base/sun.security.util=ALL-UNNAMED
+--add-opens=java.base/sun.security.x509=ALL-UNNAMED
+--add-opens=java.base/sun.security.tools.keytool=ALL-UNNAMED
+--add-opens=java.base/jdk.internal.misc=ALL-UNNAMED
+--add-opens=java.base/sun.nio.ch=ALL-UNNAMED
+--add-opens=java.management/com.sun.jmx.mbeanserver=ALL-UNNAMED
+--add-opens=jdk.internal.jvmstat/sun.jvmstat.monitor=ALL-UNNAMED
+--add-opens=java.base/sun.reflect.generics.reflectiveObjects=ALL-UNNAMED
+--add-opens=jdk.management/com.sun.management.internal=ALL-UNNAMED
+--add-opens=java.base/java.io=ALL-UNNAMED
+--add-opens=java.base/java.nio=ALL-UNNAMED
+--add-opens=java.base/java.util=ALL-UNNAMED
+--add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+--add-opens=java.base/java.util.concurrent.locks=ALL-UNNAMED
+--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED
+--add-opens=java.base/java.lang=ALL-UNNAMED
+--add-opens=java.base/java.lang.invoke=ALL-UNNAMED
+--add-opens=java.base/java.math=ALL-UNNAMED
+--add-opens=java.sql/java.sql=ALL-UNNAMED
+--add-opens=java.base/javax.net.ssl=ALL-UNNAMED
+--add-opens=java.base/java.net=ALL-UNNAMED
+--add-opens=jdk.unsupported/sun.misc=ALL-UNNAMED
+--add-opens=java.base/java.lang.ref=ALL-UNNAMED
+--add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+--add-opens=java.base/java.security=ALL-UNNAMED
+--add-opens=java.base/java.security.ssl=ALL-UNNAMED
+--add-opens=java.base/java.security.cert=ALL-UNNAMED
+--add-opens=java.base/sun.security.provider.certpath=ALL-UNNAMED
+--add-opens=java.base/sun.security.rsa=ALL-UNNAMED
+--add-opens=java.base/sun.security.ssl=ALL-UNNAMED
+--add-opens=java.base/sun.security.validator=ALL-UNNAMED
+--add-opens=java.base/sun.security.x500=ALL-UNNAMED
+--add-opens=java.base/sun.security.pkcs12=ALL-UNNAMED
+--add-opens=java.base/sun.security.provider=ALL-UNNAMED
+--add-opens=java.base/javax.security.auth.x500=ALL-UNNAMED
+NOTE: Picked up JDK_JAVA_OPTIONS: -Dloader.path=WEB-INF/lib-provided,WEB-INF/lib,WEB-INF/classes -Dio.netty.tmpdir=/opt/tak -Djava.io.tmpdir=/opt/tak -Dio.netty.native.workdir=/opt/tak -Djava.net.preferIPv4Stack=true -Djava.security.egd=file:/dev/./urandom -DIGNITE_UPDATE_NOTIFIER=false -DIGNITE_QUIET=true -Djdk.tls.client.protocols=TLSv1.2 
+--add-opens=java.base/sun.security.pkcs=ALL-UNNAMED
+--add-opens=java.base/sun.security.pkcs10=ALL-UNNAMED
+--add-opens=java.base/sun.security.util=ALL-UNNAMED
+--add-opens=java.base/sun.security.x509=ALL-UNNAMED
+--add-opens=java.base/sun.security.tools.keytool=ALL-UNNAMED
+--add-opens=java.base/jdk.internal.misc=ALL-UNNAMED
+--add-opens=java.base/sun.nio.ch=ALL-UNNAMED
+--add-opens=java.management/com.sun.jmx.mbeanserver=ALL-UNNAMED
+--add-opens=jdk.internal.jvmstat/sun.jvmstat.monitor=ALL-UNNAMED
+--add-opens=java.base/sun.reflect.generics.reflectiveObjects=ALL-UNNAMED
+--add-opens=jdk.management/com.sun.management.internal=ALL-UNNAMED
+--add-opens=java.base/java.io=ALL-UNNAMED
+--add-opens=java.base/java.nio=ALL-UNNAMED
+--add-opens=java.base/java.util=ALL-UNNAMED
+--add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+--add-opens=java.base/java.util.concurrent.locks=ALL-UNNAMED
+--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED
+--add-opens=java.base/java.lang=ALL-UNNAMED
+--add-opens=java.base/java.lang.invoke=ALL-UNNAMED
+--add-opens=java.base/java.math=ALL-UNNAMED
+--add-opens=java.sql/java.sql=ALL-UNNAMED
+--add-opens=java.base/javax.net.ssl=ALL-UNNAMED
+--add-opens=java.base/java.net=ALL-UNNAMED
+--add-opens=jdk.unsupported/sun.misc=ALL-UNNAMED
+--add-opens=java.base/java.lang.ref=ALL-UNNAMED
+--add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+--add-opens=java.base/java.security=ALL-UNNAMED
+--add-opens=java.base/java.security.ssl=ALL-UNNAMED
+--add-opens=java.base/java.security.cert=ALL-UNNAMED
+--add-opens=java.base/sun.security.provider.certpath=ALL-UNNAMED
+--add-opens=java.base/sun.security.rsa=ALL-UNNAMED
+--add-opens=java.base/sun.security.ssl=ALL-UNNAMED
+--add-opens=java.base/sun.security.validator=ALL-UNNAMED
+--add-opens=java.base/sun.security.x500=ALL-UNNAMED
+--add-opens=java.base/sun.security.pkcs12=ALL-UNNAMED
+--add-opens=java.base/sun.security.provider=ALL-UNNAMED
+--add-opens=java.base/javax.security.auth.x500=ALL-UNNAMED
+WARNING: package java.security.ssl not in java.base
+WARNING: package sun.security.x500 not in java.base
+WARNING: package java.security.ssl not in java.base
+WARNING: package sun.security.x500 not in java.base
+WARNING: package java.security.ssl not in java.base
+WARNING: package sun.security.x500 not in java.base
+WARNING: package java.security.ssl not in java.base
+WARNING: package sun.security.x500 not in java.base
+WARNING: package java.security.ssl not in java.base
+WARNING: package sun.security.x500 not in java.base
+21:59:57,323 |-INFO in ch.qos.logback.classic.LoggerContext[default] - This is logback-classic version 1.5.6
+21:59:57,334 |-INFO in ch.qos.logback.classic.util.ContextInitializer@7e2d773b - Here is a list of configurators discovered as a service, by rank: 
+21:59:57,334 |-INFO in ch.qos.logback.classic.util.ContextInitializer@7e2d773b -   org.springframework.boot.logging.logback.RootLogLevelConfigurator
+21:59:57,334 |-INFO in ch.qos.logback.classic.util.ContextInitializer@7e2d773b - They will be invoked in order until ExecutionStatus.DO_NOT_INVOKE_NEXT_IF_ANY is returned.
+21:59:57,334 |-INFO in ch.qos.logback.classic.util.ContextInitializer@7e2d773b - Constructed configurator of type class org.springframework.boot.logging.logback.RootLogLevelConfigurator
+21:59:57,364 |-INFO in ch.qos.logback.classic.util.ContextInitializer@7e2d773b - org.springframework.boot.logging.logback.RootLogLevelConfigurator.configure() call lasted 4 milliseconds. ExecutionStatus=INVOKE_NEXT_IF_ANY
+21:59:57,364 |-INFO in ch.qos.logback.classic.util.ContextInitializer@7e2d773b - Trying to configure with ch.qos.logback.classic.joran.SerializedModelConfigurator
+21:59:57,367 |-INFO in ch.qos.logback.classic.util.ContextInitializer@7e2d773b - Constructed configurator of type class ch.qos.logback.classic.joran.SerializedModelConfigurator
+21:59:57,368 |-INFO in ch.qos.logback.classic.LoggerContext[default] - Could NOT find resource [logback-test.scmo]
+21:59:57,369 |-INFO in ch.qos.logback.classic.LoggerContext[default] - Could NOT find resource [logback.scmo]
+21:59:57,369 |-INFO in ch.qos.logback.classic.util.ContextInitializer@7e2d773b - ch.qos.logback.classic.joran.SerializedModelConfigurator.configure() call lasted 2 milliseconds. ExecutionStatus=INVOKE_NEXT_IF_ANY
+21:59:57,386 |-INFO in ch.qos.logback.classic.util.ContextInitializer@7e2d773b - Trying to configure with ch.qos.logback.classic.util.DefaultJoranConfigurator
+21:59:57,393 |-INFO in ch.qos.logback.classic.util.ContextInitializer@7e2d773b - Constructed configurator of type class ch.qos.logback.classic.util.DefaultJoranConfigurator
+21:59:57,406 |-INFO in ch.qos.logback.classic.LoggerContext[default] - Could NOT find resource [logback-test.xml]
+21:59:57,425 |-INFO in ch.qos.logback.classic.LoggerContext[default] - Found resource [logback.xml] at [jar:file:/opt/tak/takserver-retention.jar!/BOOT-INF/classes!/logback.xml]
+21:59:57,464 |-INFO in ch.qos.logback.core.joran.spi.ConfigurationWatchList@2173f6d9 - URL [jar:file:/opt/tak/takserver-retention.jar!/BOOT-INF/classes!/logback.xml] is not of type file
+21:59:57,852 |-WARN in IfNestedWithinSecondPhaseElementSC - <if> elements cannot be nested within an <appender>, <logger> or <root> element
+21:59:57,852 |-WARN in IfNestedWithinSecondPhaseElementSC - See also http://logback.qos.ch/codes.html#nested_if_element
+21:59:57,871 |-WARN in IfNestedWithinSecondPhaseElementSC - Element <appender> at line 13 contains a nested <if> element at line 19
+21:59:57,871 |-WARN in IfNestedWithinSecondPhaseElementSC - Element <appender> at line 42 contains a nested <if> element at line 43
+21:59:58,004 |-INFO in ch.qos.logback.classic.model.processor.ConfigurationModelHandlerFull - Registering a new ReconfigureOnChangeTask ReconfigureOnChangeTask(born:1753912797991)
+21:59:58,006 |-INFO in ch.qos.logback.classic.model.processor.ConfigurationModelHandlerFull - Will scan for changes in [jar:file:/opt/tak/takserver-retention.jar!/BOOT-INF/classes!/logback.xml] 
+21:59:58,006 |-INFO in ch.qos.logback.classic.model.processor.ConfigurationModelHandlerFull - Setting ReconfigureOnChangeTask scanning period to 30 seconds
+21:59:58,032 |-WARN in ch.qos.logback.core.model.processor.ImplicitModelHandler - Ignoring unknown property [springProperty] in [ch.qos.logback.classic.LoggerContext]
+21:59:58,032 |-WARN in ch.qos.logback.core.model.processor.ImplicitModelHandler - Ignoring unknown property [springProperty] in [ch.qos.logback.classic.LoggerContext]
+21:59:58,032 |-WARN in ch.qos.logback.core.model.processor.ImplicitModelHandler - Ignoring unknown property [springProperty] in [ch.qos.logback.classic.LoggerContext]
+21:59:58,032 |-WARN in ch.qos.logback.core.model.processor.ImplicitModelHandler - Ignoring unknown property [springProperty] in [ch.qos.logback.classic.LoggerContext]
+21:59:58,032 |-WARN in ch.qos.logback.core.model.processor.ImplicitModelHandler - Ignoring unknown property [springProperty] in [ch.qos.logback.classic.LoggerContext]
+21:59:58,521 |-ERROR in ch.qos.logback.core.model.processor.conditional.IfModelHandler - Failed to parse condition [AUDIT_ENABLED_IS_UNDEFINED] on line 8 org.codehaus.commons.compiler.CompileException: Line 1, Column 36: Expression "AUDIT_ENABLED_IS_UNDEFINED" is not an rvalue
+	at org.codehaus.commons.compiler.CompileException: Line 1, Column 36: Expression "AUDIT_ENABLED_IS_UNDEFINED" is not an rvalue
+	at 	at org.codehaus.janino.UnitCompiler.compileError(UnitCompiler.java:13080)
+	at 	at org.codehaus.janino.UnitCompiler.toRvalueOrCompileException(UnitCompiler.java:7925)
+	at 	at org.codehaus.janino.UnitCompiler.getConstantValue2(UnitCompiler.java:5992)
+	at 	at org.codehaus.janino.UnitCompiler.access$11000(UnitCompiler.java:237)
+	at 	at org.codehaus.janino.UnitCompiler$19$1.visitAmbiguousName(UnitCompiler.java:5944)
+	at 	at org.codehaus.janino.Java$AmbiguousName.accept(Java.java:4603)
+	at 	at org.codehaus.janino.UnitCompiler$19.visitLvalue(UnitCompiler.java:5943)
+	at 	at org.codehaus.janino.Java$Lvalue.accept(Java.java:4528)
+	at 	at org.codehaus.janino.UnitCompiler.getConstantValue(UnitCompiler.java:5939)
+	at 	at org.codehaus.janino.UnitCompiler.compileGetValue(UnitCompiler.java:5876)
+	at 	at org.codehaus.janino.UnitCompiler.compile2(UnitCompiler.java:2849)
+	at 	at org.codehaus.janino.UnitCompiler.access$2800(UnitCompiler.java:237)
+	at 	at org.codehaus.janino.UnitCompiler$6.visitReturnStatement(UnitCompiler.java:1591)
+	at 	at org.codehaus.janino.UnitCompiler$6.visitReturnStatement(UnitCompiler.java:1576)
+	at 	at org.codehaus.janino.Java$ReturnStatement.accept(Java.java:3888)
+	at 	at org.codehaus.janino.UnitCompiler.compile(UnitCompiler.java:1576)
+	at 	at org.codehaus.janino.UnitCompiler.compileStatements(UnitCompiler.java:1662)
+	at 	at org.codehaus.janino.UnitCompiler.compile2(UnitCompiler.java:3665)
+	at 	at org.codehaus.janino.UnitCompiler.compile(UnitCompiler.java:3330)
+	at 	at org.codehaus.janino.UnitCompiler.compileDeclaredMethods(UnitCompiler.java:1448)
+	at 	at org.codehaus.janino.UnitCompiler.compileDeclaredMethods(UnitCompiler.java:1421)
+	at 	at org.codehaus.janino.UnitCompiler.compile2(UnitCompiler.java:830)
+	at 	at org.codehaus.janino.UnitCompiler.compile2(UnitCompiler.java:443)
+	at 	at org.codehaus.janino.UnitCompiler.access$400(UnitCompiler.java:237)
+	at 	at org.codehaus.janino.UnitCompiler$3.visitPackageMemberClassDeclaration(UnitCompiler.java:423)
+	at 	at org.codehaus.janino.UnitCompiler$3.visitPackageMemberClassDeclaration(UnitCompiler.java:419)
+	at 	at org.codehaus.janino.Java$PackageMemberClassDeclaration.accept(Java.java:1688)
+	at 	at org.codehaus.janino.UnitCompiler.compile(UnitCompiler.java:419)
+	at 	at org.codehaus.janino.UnitCompiler.compile2(UnitCompiler.java:393)
+	at 	at org.codehaus.janino.UnitCompiler.access$000(UnitCompiler.java:237)
+	at 	at org.codehaus.janino.UnitCompiler$2.visitCompilationUnit(UnitCompiler.java:364)
+	at 	at org.codehaus.janino.UnitCompiler$2.visitCompilationUnit(UnitCompiler.java:362)
+	at 	at org.codehaus.janino.Java$CompilationUnit.accept(Java.java:371)
+	at 	at org.codehaus.janino.UnitCompiler.compileUnit(UnitCompiler.java:362)
+	at 	at org.codehaus.janino.SimpleCompiler.cook(SimpleCompiler.java:273)
+	at 	at org.codehaus.janino.ClassBodyEvaluator.cook(ClassBodyEvaluator.java:303)
+	at 	at org.codehaus.janino.ClassBodyEvaluator.cook2(ClassBodyEvaluator.java:297)
+	at 	at org.codehaus.janino.ClassBodyEvaluator.cook(ClassBodyEvaluator.java:273)
+	at 	at org.codehaus.janino.ClassBodyEvaluator.cook(ClassBodyEvaluator.java:267)
+	at 	at org.codehaus.commons.compiler.Cookable.cook(Cookable.java:82)
+	at 	at org.codehaus.commons.compiler.Cookable.cook(Cookable.java:77)
+	at 	at ch.qos.logback.core.joran.conditional.PropertyEvalScriptBuilder.build(PropertyEvalScriptBuilder.java:47)
+	at 	at ch.qos.logback.core.model.processor.conditional.IfModelHandler.handle(IfModelHandler.java:81)
+	at 	at ch.qos.logback.core.model.processor.DefaultProcessor.mainTraverse(DefaultProcessor.java:203)
+	at 	at ch.qos.logback.core.model.processor.DefaultProcessor.mainTraverse(DefaultProcessor.java:211)
+	at 	at ch.qos.logback.core.model.processor.DefaultProcessor.process(DefaultProcessor.java:104)
+	at 	at ch.qos.logback.core.joran.GenericXMLConfigurator.processModel(GenericXMLConfigurator.java:216)
+	at 	at ch.qos.logback.core.joran.GenericXMLConfigurator.doConfigure(GenericXMLConfigurator.java:178)
+	at 	at ch.qos.logback.core.joran.GenericXMLConfigurator.doConfigure(GenericXMLConfigurator.java:123)
+	at 	at ch.qos.logback.core.joran.GenericXMLConfigurator.doConfigure(GenericXMLConfigurator.java:66)
+	at 	at ch.qos.logback.classic.util.DefaultJoranConfigurator.configureByResource(DefaultJoranConfigurator.java:68)
+	at 	at ch.qos.logback.classic.util.DefaultJoranConfigurator.configure(DefaultJoranConfigurator.java:35)
+	at 	at ch.qos.logback.classic.util.ContextInitializer.invokeConfigure(ContextInitializer.java:128)
+	at 	at ch.qos.logback.classic.util.ContextInitializer.autoConfig(ContextInitializer.java:103)
+	at 	at ch.qos.logback.classic.util.ContextInitializer.autoConfig(ContextInitializer.java:66)
+	at 	at ch.qos.logback.classic.spi.LogbackServiceProvider.initializeLoggerContext(LogbackServiceProvider.java:52)
+	at 	at ch.qos.logback.classic.spi.LogbackServiceProvider.initialize(LogbackServiceProvider.java:41)
+	at 	at org.slf4j.LoggerFactory.bind(LoggerFactory.java:196)
+	at 	at org.slf4j.LoggerFactory.performInitialization(LoggerFactory.java:183)
+	at 	at org.slf4j.LoggerFactory.getProvider(LoggerFactory.java:486)
+	at 	at org.slf4j.LoggerFactory.getILoggerFactory(LoggerFactory.java:472)
+	at 	at org.slf4j.LoggerFactory.getLogger(LoggerFactory.java:421)
+	at 	at org.slf4j.LoggerFactory.getLogger(LoggerFactory.java:447)
+	at 	at tak.server.retention.RetentionApplication.<clinit>(RetentionApplication.java:44)
+	at 	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at 	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at 	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at 	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at 	at org.springframework.boot.loader.MainMethodRunner.run(MainMethodRunner.java:49)
+	at 	at org.springframework.boot.loader.Launcher.launch(Launcher.java:95)
+	at 	at org.springframework.boot.loader.Launcher.launch(Launcher.java:58)
+	at 	at org.springframework.boot.loader.PropertiesLauncher.main(PropertiesLauncher.java:466)
+21:59:58,523 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - Processing appender named [retention_application_log]
+21:59:58,523 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - About to instantiate appender of type [ch.qos.logback.core.rolling.RollingFileAppender]
+21:59:58,587 |-INFO in c.q.l.core.rolling.TimeBasedRollingPolicy@1863932867 - Will use gz compression
+21:59:58,588 |-INFO in c.q.l.core.rolling.TimeBasedRollingPolicy@1863932867 - Will use the pattern logs/takserver-retention.%d{yyyy-MM-dd}.log for the active file
+21:59:58,656 |-INFO in c.q.l.core.rolling.DefaultTimeBasedFileNamingAndTriggeringPolicy - The date pattern is 'yyyy-MM-dd' from file name pattern 'logs/takserver-retention.%d{yyyy-MM-dd}.log.gz'.
+21:59:58,656 |-INFO in c.q.l.core.rolling.DefaultTimeBasedFileNamingAndTriggeringPolicy - Roll-over at midnight.
+21:59:58,719 |-INFO in c.q.l.core.rolling.DefaultTimeBasedFileNamingAndTriggeringPolicy - Setting initial period to 2025-07-30T21:59:58.719Z
+21:59:58,746 |-ERROR in ch.qos.logback.core.model.processor.conditional.IfModelHandler - Failed to parse condition [JSON_FORMAT_ENABLED_IS_UNDEFINED] on line 19 org.codehaus.commons.compiler.CompileException: Line 1, Column 36: Expression "JSON_FORMAT_ENABLED_IS_UNDEFINED" is not an rvalue
+	at org.codehaus.commons.compiler.CompileException: Line 1, Column 36: Expression "JSON_FORMAT_ENABLED_IS_UNDEFINED" is not an rvalue
+	at 	at org.codehaus.janino.UnitCompiler.compileError(UnitCompiler.java:13080)
+	at 	at org.codehaus.janino.UnitCompiler.toRvalueOrCompileException(UnitCompiler.java:7925)
+	at 	at org.codehaus.janino.UnitCompiler.getConstantValue2(UnitCompiler.java:5992)
+	at 	at org.codehaus.janino.UnitCompiler.access$11000(UnitCompiler.java:237)
+	at 	at org.codehaus.janino.UnitCompiler$19$1.visitAmbiguousName(UnitCompiler.java:5944)
+	at 	at org.codehaus.janino.Java$AmbiguousName.accept(Java.java:4603)
+	at 	at org.codehaus.janino.UnitCompiler$19.visitLvalue(UnitCompiler.java:5943)
+	at 	at org.codehaus.janino.Java$Lvalue.accept(Java.java:4528)
+	at 	at org.codehaus.janino.UnitCompiler.getConstantValue(UnitCompiler.java:5939)
+	at 	at org.codehaus.janino.UnitCompiler.compileGetValue(UnitCompiler.java:5876)
+	at 	at org.codehaus.janino.UnitCompiler.compile2(UnitCompiler.java:2849)
+	at 	at org.codehaus.janino.UnitCompiler.access$2800(UnitCompiler.java:237)
+	at 	at org.codehaus.janino.UnitCompiler$6.visitReturnStatement(UnitCompiler.java:1591)
+	at 	at org.codehaus.janino.UnitCompiler$6.visitReturnStatement(UnitCompiler.java:1576)
+	at 	at org.codehaus.janino.Java$ReturnStatement.accept(Java.java:3888)
+	at 	at org.codehaus.janino.UnitCompiler.compile(UnitCompiler.java:1576)
+	at 	at org.codehaus.janino.UnitCompiler.compileStatements(UnitCompiler.java:1662)
+	at 	at org.codehaus.janino.UnitCompiler.compile2(UnitCompiler.java:3665)
+	at 	at org.codehaus.janino.UnitCompiler.compile(UnitCompiler.java:3330)
+	at 	at org.codehaus.janino.UnitCompiler.compileDeclaredMethods(UnitCompiler.java:1448)
+	at 	at org.codehaus.janino.UnitCompiler.compileDeclaredMethods(UnitCompiler.java:1421)
+	at 	at org.codehaus.janino.UnitCompiler.compile2(UnitCompiler.java:830)
+	at 	at org.codehaus.janino.UnitCompiler.compile2(UnitCompiler.java:443)
+	at 	at org.codehaus.janino.UnitCompiler.access$400(UnitCompiler.java:237)
+	at 	at org.codehaus.janino.UnitCompiler$3.visitPackageMemberClassDeclaration(UnitCompiler.java:423)
+	at 	at org.codehaus.janino.UnitCompiler$3.visitPackageMemberClassDeclaration(UnitCompiler.java:419)
+	at 	at org.codehaus.janino.Java$PackageMemberClassDeclaration.accept(Java.java:1688)
+	at 	at org.codehaus.janino.UnitCompiler.compile(UnitCompiler.java:419)
+	at 	at org.codehaus.janino.UnitCompiler.compile2(UnitCompiler.java:393)
+	at 	at org.codehaus.janino.UnitCompiler.access$000(UnitCompiler.java:237)
+	at 	at org.codehaus.janino.UnitCompiler$2.visitCompilationUnit(UnitCompiler.java:364)
+	at 	at org.codehaus.janino.UnitCompiler$2.visitCompilationUnit(UnitCompiler.java:362)
+	at 	at org.codehaus.janino.Java$CompilationUnit.accept(Java.java:371)
+	at 	at org.codehaus.janino.UnitCompiler.compileUnit(UnitCompiler.java:362)
+	at 	at org.codehaus.janino.SimpleCompiler.cook(SimpleCompiler.java:273)
+	at 	at org.codehaus.janino.ClassBodyEvaluator.cook(ClassBodyEvaluator.java:303)
+	at 	at org.codehaus.janino.ClassBodyEvaluator.cook2(ClassBodyEvaluator.java:297)
+	at 	at org.codehaus.janino.ClassBodyEvaluator.cook(ClassBodyEvaluator.java:273)
+	at 	at org.codehaus.janino.ClassBodyEvaluator.cook(ClassBodyEvaluator.java:267)
+	at 	at org.codehaus.commons.compiler.Cookable.cook(Cookable.java:82)
+	at 	at org.codehaus.commons.compiler.Cookable.cook(Cookable.java:77)
+	at 	at ch.qos.logback.core.joran.conditional.PropertyEvalScriptBuilder.build(PropertyEvalScriptBuilder.java:47)
+	at 	at ch.qos.logback.core.model.processor.conditional.IfModelHandler.handle(IfModelHandler.java:81)
+	at 	at ch.qos.logback.core.model.processor.DefaultProcessor.secondPhaseTraverse(DefaultProcessor.java:241)
+	at 	at ch.qos.logback.core.model.processor.DefaultProcessor.secondPhaseTraverse(DefaultProcessor.java:253)
+	at 	at ch.qos.logback.core.model.processor.DefaultProcessor.secondPhaseTraverse(DefaultProcessor.java:253)
+	at 	at ch.qos.logback.core.model.processor.DefaultProcessor.traversalLoop(DefaultProcessor.java:90)
+	at 	at ch.qos.logback.core.model.processor.DefaultProcessor.process(DefaultProcessor.java:106)
+	at 	at ch.qos.logback.core.joran.GenericXMLConfigurator.processModel(GenericXMLConfigurator.java:216)
+	at 	at ch.qos.logback.core.joran.GenericXMLConfigurator.doConfigure(GenericXMLConfigurator.java:178)
+	at 	at ch.qos.logback.core.joran.GenericXMLConfigurator.doConfigure(GenericXMLConfigurator.java:123)
+	at 	at ch.qos.logback.core.joran.GenericXMLConfigurator.doConfigure(GenericXMLConfigurator.java:66)
+	at 	at ch.qos.logback.classic.util.DefaultJoranConfigurator.configureByResource(DefaultJoranConfigurator.java:68)
+	at 	at ch.qos.logback.classic.util.DefaultJoranConfigurator.configure(DefaultJoranConfigurator.java:35)
+	at 	at ch.qos.logback.classic.util.ContextInitializer.invokeConfigure(ContextInitializer.java:128)
+	at 	at ch.qos.logback.classic.util.ContextInitializer.autoConfig(ContextInitializer.java:103)
+	at 	at ch.qos.logback.classic.util.ContextInitializer.autoConfig(ContextInitializer.java:66)
+	at 	at ch.qos.logback.classic.spi.LogbackServiceProvider.initializeLoggerContext(LogbackServiceProvider.java:52)
+	at 	at ch.qos.logback.classic.spi.LogbackServiceProvider.initialize(LogbackServiceProvider.java:41)
+	at 	at org.slf4j.LoggerFactory.bind(LoggerFactory.java:196)
+	at 	at org.slf4j.LoggerFactory.performInitialization(LoggerFactory.java:183)
+	at 	at org.slf4j.LoggerFactory.getProvider(LoggerFactory.java:486)
+	at 	at org.slf4j.LoggerFactory.getILoggerFactory(LoggerFactory.java:472)
+	at 	at org.slf4j.LoggerFactory.getLogger(LoggerFactory.java:421)
+	at 	at org.slf4j.LoggerFactory.getLogger(LoggerFactory.java:447)
+	at 	at tak.server.retention.RetentionApplication.<clinit>(RetentionApplication.java:44)
+	at 	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at 	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at 	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at 	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at 	at org.springframework.boot.loader.MainMethodRunner.run(MainMethodRunner.java:49)
+	at 	at org.springframework.boot.loader.Launcher.launch(Launcher.java:95)
+	at 	at org.springframework.boot.loader.Launcher.launch(Launcher.java:58)
+	at 	at org.springframework.boot.loader.PropertiesLauncher.main(PropertiesLauncher.java:466)
+21:59:58,750 |-INFO in ch.qos.logback.core.rolling.RollingFileAppender[retention_application_log] - Active log file name: logs/takserver-retention.log
+21:59:58,750 |-INFO in ch.qos.logback.core.rolling.RollingFileAppender[retention_application_log] - File property is set to [logs/takserver-retention.log]
+21:59:58,751 |-WARN in ch.qos.logback.core.rolling.RollingFileAppender[retention_application_log] - Encoder has not been set. Cannot invoke its init method.
+21:59:58,752 |-ERROR in ch.qos.logback.core.rolling.RollingFileAppender[retention_application_log] - No encoder set for the appender named "retention_application_log".
+21:59:58,752 |-INFO in ch.qos.logback.classic.model.processor.RootLoggerModelHandler - Setting level of ROOT logger to INFO
+21:59:58,753 |-INFO in ch.qos.logback.core.model.processor.AppenderRefModelHandler - Attaching appender named [retention_application_log] to Logger[ROOT]
+21:59:58,753 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - Processing appender named [console]
+21:59:58,753 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - About to instantiate appender of type [ch.qos.logback.core.ConsoleAppender]
+21:59:58,797 |-ERROR in ch.qos.logback.core.model.processor.conditional.IfModelHandler - Failed to parse condition [JSON_FORMAT_ENABLED_IS_UNDEFINED] on line 43 org.codehaus.commons.compiler.CompileException: Line 1, Column 36: Expression "JSON_FORMAT_ENABLED_IS_UNDEFINED" is not an rvalue
+	at org.codehaus.commons.compiler.CompileException: Line 1, Column 36: Expression "JSON_FORMAT_ENABLED_IS_UNDEFINED" is not an rvalue
+	at 	at org.codehaus.janino.UnitCompiler.compileError(UnitCompiler.java:13080)
+	at 	at org.codehaus.janino.UnitCompiler.toRvalueOrCompileException(UnitCompiler.java:7925)
+	at 	at org.codehaus.janino.UnitCompiler.getConstantValue2(UnitCompiler.java:5992)
+	at 	at org.codehaus.janino.UnitCompiler.access$11000(UnitCompiler.java:237)
+	at 	at org.codehaus.janino.UnitCompiler$19$1.visitAmbiguousName(UnitCompiler.java:5944)
+	at 	at org.codehaus.janino.Java$AmbiguousName.accept(Java.java:4603)
+	at 	at org.codehaus.janino.UnitCompiler$19.visitLvalue(UnitCompiler.java:5943)
+	at 	at org.codehaus.janino.Java$Lvalue.accept(Java.java:4528)
+	at 	at org.codehaus.janino.UnitCompiler.getConstantValue(UnitCompiler.java:5939)
+	at 	at org.codehaus.janino.UnitCompiler.compileGetValue(UnitCompiler.java:5876)
+	at 	at org.codehaus.janino.UnitCompiler.compile2(UnitCompiler.java:2849)
+	at 	at org.codehaus.janino.UnitCompiler.access$2800(UnitCompiler.java:237)
+	at 	at org.codehaus.janino.UnitCompiler$6.visitReturnStatement(UnitCompiler.java:1591)
+	at 	at org.codehaus.janino.UnitCompiler$6.visitReturnStatement(UnitCompiler.java:1576)
+	at 	at org.codehaus.janino.Java$ReturnStatement.accept(Java.java:3888)
+	at 	at org.codehaus.janino.UnitCompiler.compile(UnitCompiler.java:1576)
+	at 	at org.codehaus.janino.UnitCompiler.compileStatements(UnitCompiler.java:1662)
+	at 	at org.codehaus.janino.UnitCompiler.compile2(UnitCompiler.java:3665)
+	at 	at org.codehaus.janino.UnitCompiler.compile(UnitCompiler.java:3330)
+	at 	at org.codehaus.janino.UnitCompiler.compileDeclaredMethods(UnitCompiler.java:1448)
+	at 	at org.codehaus.janino.UnitCompiler.compileDeclaredMethods(UnitCompiler.java:1421)
+	at 	at org.codehaus.janino.UnitCompiler.compile2(UnitCompiler.java:830)
+	at 	at org.codehaus.janino.UnitCompiler.compile2(UnitCompiler.java:443)
+	at 	at org.codehaus.janino.UnitCompiler.access$400(UnitCompiler.java:237)
+	at 	at org.codehaus.janino.UnitCompiler$3.visitPackageMemberClassDeclaration(UnitCompiler.java:423)
+	at 	at org.codehaus.janino.UnitCompiler$3.visitPackageMemberClassDeclaration(UnitCompiler.java:419)
+	at 	at org.codehaus.janino.Java$PackageMemberClassDeclaration.accept(Java.java:1688)
+	at 	at org.codehaus.janino.UnitCompiler.compile(UnitCompiler.java:419)
+	at 	at org.codehaus.janino.UnitCompiler.compile2(UnitCompiler.java:393)
+	at 	at org.codehaus.janino.UnitCompiler.access$000(UnitCompiler.java:237)
+	at 	at org.codehaus.janino.UnitCompiler$2.visitCompilationUnit(UnitCompiler.java:364)
+	at 	at org.codehaus.janino.UnitCompiler$2.visitCompilationUnit(UnitCompiler.java:362)
+	at 	at org.codehaus.janino.Java$CompilationUnit.accept(Java.java:371)
+	at 	at org.codehaus.janino.UnitCompiler.compileUnit(UnitCompiler.java:362)
+	at 	at org.codehaus.janino.SimpleCompiler.cook(SimpleCompiler.java:273)
+	at 	at org.codehaus.janino.ClassBodyEvaluator.cook(ClassBodyEvaluator.java:303)
+	at 	at org.codehaus.janino.ClassBodyEvaluator.cook2(ClassBodyEvaluator.java:297)
+	at 	at org.codehaus.janino.ClassBodyEvaluator.cook(ClassBodyEvaluator.java:273)
+	at 	at org.codehaus.janino.ClassBodyEvaluator.cook(ClassBodyEvaluator.java:267)
+	at 	at org.codehaus.commons.compiler.Cookable.cook(Cookable.java:82)
+	at 	at org.codehaus.commons.compiler.Cookable.cook(Cookable.java:77)
+	at 	at ch.qos.logback.core.joran.conditional.PropertyEvalScriptBuilder.build(PropertyEvalScriptBuilder.java:47)
+	at 	at ch.qos.logback.core.model.processor.conditional.IfModelHandler.handle(IfModelHandler.java:81)
+	at 	at ch.qos.logback.core.model.processor.DefaultProcessor.secondPhaseTraverse(DefaultProcessor.java:241)
+	at 	at ch.qos.logback.core.model.processor.DefaultProcessor.secondPhaseTraverse(DefaultProcessor.java:253)
+	at 	at ch.qos.logback.core.model.processor.DefaultProcessor.secondPhaseTraverse(DefaultProcessor.java:253)
+	at 	at ch.qos.logback.core.model.processor.DefaultProcessor.traversalLoop(DefaultProcessor.java:90)
+	at 	at ch.qos.logback.core.model.processor.DefaultProcessor.process(DefaultProcessor.java:106)
+	at 	at ch.qos.logback.core.joran.GenericXMLConfigurator.processModel(GenericXMLConfigurator.java:216)
+	at 	at ch.qos.logback.core.joran.GenericXMLConfigurator.doConfigure(GenericXMLConfigurator.java:178)
+	at 	at ch.qos.logback.core.joran.GenericXMLConfigurator.doConfigure(GenericXMLConfigurator.java:123)
+	at 	at ch.qos.logback.core.joran.GenericXMLConfigurator.doConfigure(GenericXMLConfigurator.java:66)
+	at 	at ch.qos.logback.classic.util.DefaultJoranConfigurator.configureByResource(DefaultJoranConfigurator.java:68)
+	at 	at ch.qos.logback.classic.util.DefaultJoranConfigurator.configure(DefaultJoranConfigurator.java:35)
+	at 	at ch.qos.logback.classic.util.ContextInitializer.invokeConfigure(ContextInitializer.java:128)
+	at 	at ch.qos.logback.classic.util.ContextInitializer.autoConfig(ContextInitializer.java:103)
+	at 	at ch.qos.logback.classic.util.ContextInitializer.autoConfig(ContextInitializer.java:66)
+	at 	at ch.qos.logback.classic.spi.LogbackServiceProvider.initializeLoggerContext(LogbackServiceProvider.java:52)
+	at 	at ch.qos.logback.classic.spi.LogbackServiceProvider.initialize(LogbackServiceProvider.java:41)
+	at 	at org.slf4j.LoggerFactory.bind(LoggerFactory.java:196)
+	at 	at org.slf4j.LoggerFactory.performInitialization(LoggerFactory.java:183)
+	at 	at org.slf4j.LoggerFactory.getProvider(LoggerFactory.java:486)
+	at 	at org.slf4j.LoggerFactory.getILoggerFactory(LoggerFactory.java:472)
+	at 	at org.slf4j.LoggerFactory.getLogger(LoggerFactory.java:421)
+	at 	at org.slf4j.LoggerFactory.getLogger(LoggerFactory.java:447)
+	at 	at tak.server.retention.RetentionApplication.<clinit>(RetentionApplication.java:44)
+	at 	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at 	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at 	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at 	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at 	at org.springframework.boot.loader.MainMethodRunner.run(MainMethodRunner.java:49)
+	at 	at org.springframework.boot.loader.Launcher.launch(Launcher.java:95)
+	at 	at org.springframework.boot.loader.Launcher.launch(Launcher.java:58)
+	at 	at org.springframework.boot.loader.PropertiesLauncher.main(PropertiesLauncher.java:466)
+21:59:58,797 |-WARN in ch.qos.logback.core.ConsoleAppender[console] - Encoder has not been set. Cannot invoke its init method.
+21:59:58,797 |-ERROR in ch.qos.logback.core.ConsoleAppender[console] - No encoder set for the appender named "console".
+21:59:58,797 |-INFO in ch.qos.logback.classic.model.processor.RootLoggerModelHandler - Setting level of ROOT logger to INFO
+21:59:58,797 |-INFO in ch.qos.logback.core.model.processor.AppenderRefModelHandler - Attaching appender named [console] to Logger[ROOT]
+21:59:58,798 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [org.apache.ignite] to ERROR
+21:59:58,798 |-INFO in ch.qos.logback.core.model.processor.DefaultProcessor@51e2adc7 - End of configuration.
+21:59:58,799 |-INFO in ch.qos.logback.classic.joran.JoranConfigurator@1a8a8f7c - Registering current configuration as safe fallback point
+21:59:58,799 |-INFO in ch.qos.logback.classic.util.ContextInitializer@7e2d773b - ch.qos.logback.classic.util.DefaultJoranConfigurator.configure() call lasted 1406 milliseconds. ExecutionStatus=DO_NOT_INVOKE_NEXT_IF_ANY
+
+Standard Commons Logging discovery in action with spring-jcl: please remove commons-logging.jar from classpath in order to avoid potential conflicts
+21:59:57,438 |-INFO in ch.qos.logback.classic.LoggerContext[default] - This is logback-classic version 1.5.6
+21:59:57,457 |-INFO in ch.qos.logback.classic.util.ContextInitializer@13c27452 - Here is a list of configurators discovered as a service, by rank: 
+21:59:57,458 |-INFO in ch.qos.logback.classic.util.ContextInitializer@13c27452 -   org.springframework.boot.logging.logback.RootLogLevelConfigurator
+21:59:57,458 |-INFO in ch.qos.logback.classic.util.ContextInitializer@13c27452 - They will be invoked in order until ExecutionStatus.DO_NOT_INVOKE_NEXT_IF_ANY is returned.
+21:59:57,458 |-INFO in ch.qos.logback.classic.util.ContextInitializer@13c27452 - Constructed configurator of type class org.springframework.boot.logging.logback.RootLogLevelConfigurator
+21:59:57,480 |-INFO in ch.qos.logback.classic.util.ContextInitializer@13c27452 - org.springframework.boot.logging.logback.RootLogLevelConfigurator.configure() call lasted 1 milliseconds. ExecutionStatus=INVOKE_NEXT_IF_ANY
+21:59:57,480 |-INFO in ch.qos.logback.classic.util.ContextInitializer@13c27452 - Trying to configure with ch.qos.logback.classic.joran.SerializedModelConfigurator
+21:59:57,484 |-INFO in ch.qos.logback.classic.util.ContextInitializer@13c27452 - Constructed configurator of type class ch.qos.logback.classic.joran.SerializedModelConfigurator
+21:59:57,487 |-INFO in ch.qos.logback.classic.LoggerContext[default] - Could NOT find resource [logback-test.scmo]
+21:59:57,488 |-INFO in ch.qos.logback.classic.LoggerContext[default] - Could NOT find resource [logback.scmo]
+21:59:57,488 |-INFO in ch.qos.logback.classic.util.ContextInitializer@13c27452 - ch.qos.logback.classic.joran.SerializedModelConfigurator.configure() call lasted 4 milliseconds. ExecutionStatus=INVOKE_NEXT_IF_ANY
+21:59:57,488 |-INFO in ch.qos.logback.classic.util.ContextInitializer@13c27452 - Trying to configure with ch.qos.logback.classic.util.DefaultJoranConfigurator
+21:59:57,489 |-INFO in ch.qos.logback.classic.util.ContextInitializer@13c27452 - Constructed configurator of type class ch.qos.logback.classic.util.DefaultJoranConfigurator
+21:59:57,510 |-INFO in ch.qos.logback.classic.LoggerContext[default] - Found resource [logback-test.xml] at [jar:file:/opt/tak/takserver-pm.jar!/BOOT-INF/classes!/logback-test.xml]
+21:59:57,540 |-INFO in ch.qos.logback.core.joran.spi.ConfigurationWatchList@262b2c86 - URL [jar:file:/opt/tak/takserver-pm.jar!/BOOT-INF/classes!/logback-test.xml] is not of type file
+21:59:57,853 |-WARN in IfNestedWithinSecondPhaseElementSC - <if> elements cannot be nested within an <appender>, <logger> or <root> element
+21:59:57,853 |-WARN in IfNestedWithinSecondPhaseElementSC - See also http://logback.qos.ch/codes.html#nested_if_element
+21:59:57,883 |-WARN in IfNestedWithinSecondPhaseElementSC - Element <appender> at line 13 contains a nested <if> element at line 19
+21:59:58,198 |-INFO in ch.qos.logback.classic.model.processor.ConfigurationModelHandlerFull - Registering a new ReconfigureOnChangeTask ReconfigureOnChangeTask(born:1753912798169)
+21:59:58,200 |-INFO in ch.qos.logback.classic.model.processor.ConfigurationModelHandlerFull - Will scan for changes in [jar:file:/opt/tak/takserver-pm.jar!/BOOT-INF/classes!/logback-test.xml] 
+21:59:58,200 |-INFO in ch.qos.logback.classic.model.processor.ConfigurationModelHandlerFull - Setting ReconfigureOnChangeTask scanning period to 30 seconds
+21:59:58,276 |-WARN in ch.qos.logback.core.model.processor.ImplicitModelHandler - Ignoring unknown property [springProperty] in [ch.qos.logback.classic.LoggerContext]
+21:59:58,276 |-WARN in ch.qos.logback.core.model.processor.ImplicitModelHandler - Ignoring unknown property [springProperty] in [ch.qos.logback.classic.LoggerContext]
+21:59:58,276 |-WARN in ch.qos.logback.core.model.processor.ImplicitModelHandler - Ignoring unknown property [springProperty] in [ch.qos.logback.classic.LoggerContext]
+21:59:58,276 |-WARN in ch.qos.logback.core.model.processor.ImplicitModelHandler - Ignoring unknown property [springProperty] in [ch.qos.logback.classic.LoggerContext]
+21:59:58,276 |-WARN in ch.qos.logback.core.model.processor.ImplicitModelHandler - Ignoring unknown property [springProperty] in [ch.qos.logback.classic.LoggerContext]
+21:59:58,761 |-ERROR in ch.qos.logback.core.model.processor.conditional.IfModelHandler - Failed to parse condition [AUDIT_ENABLED_IS_UNDEFINED] on line 8 org.codehaus.commons.compiler.CompileException: Line 1, Column 36: Expression "AUDIT_ENABLED_IS_UNDEFINED" is not an rvalue
+	at org.codehaus.commons.compiler.CompileException: Line 1, Column 36: Expression "AUDIT_ENABLED_IS_UNDEFINED" is not an rvalue
+	at 	at org.codehaus.janino.UnitCompiler.compileError(UnitCompiler.java:13080)
+	at 	at org.codehaus.janino.UnitCompiler.toRvalueOrCompileException(UnitCompiler.java:7925)
+	at 	at org.codehaus.janino.UnitCompiler.getConstantValue2(UnitCompiler.java:5992)
+	at 	at org.codehaus.janino.UnitCompiler.access$11000(UnitCompiler.java:237)
+	at 	at org.codehaus.janino.UnitCompiler$19$1.visitAmbiguousName(UnitCompiler.java:5944)
+	at 	at org.codehaus.janino.Java$AmbiguousName.accept(Java.java:4603)
+	at 	at org.codehaus.janino.UnitCompiler$19.visitLvalue(UnitCompiler.java:5943)
+	at 	at org.codehaus.janino.Java$Lvalue.accept(Java.java:4528)
+	at 	at org.codehaus.janino.UnitCompiler.getConstantValue(UnitCompiler.java:5939)
+	at 	at org.codehaus.janino.UnitCompiler.compileGetValue(UnitCompiler.java:5876)
+	at 	at org.codehaus.janino.UnitCompiler.compile2(UnitCompiler.java:2849)
+	at 	at org.codehaus.janino.UnitCompiler.access$2800(UnitCompiler.java:237)
+	at 	at org.codehaus.janino.UnitCompiler$6.visitReturnStatement(UnitCompiler.java:1591)
+	at 	at org.codehaus.janino.UnitCompiler$6.visitReturnStatement(UnitCompiler.java:1576)
+	at 	at org.codehaus.janino.Java$ReturnStatement.accept(Java.java:3888)
+	at 	at org.codehaus.janino.UnitCompiler.compile(UnitCompiler.java:1576)
+	at 	at org.codehaus.janino.UnitCompiler.compileStatements(UnitCompiler.java:1662)
+	at 	at org.codehaus.janino.UnitCompiler.compile2(UnitCompiler.java:3665)
+	at 	at org.codehaus.janino.UnitCompiler.compile(UnitCompiler.java:3330)
+	at 	at org.codehaus.janino.UnitCompiler.compileDeclaredMethods(UnitCompiler.java:1448)
+	at 	at org.codehaus.janino.UnitCompiler.compileDeclaredMethods(UnitCompiler.java:1421)
+	at 	at org.codehaus.janino.UnitCompiler.compile2(UnitCompiler.java:830)
+	at 	at org.codehaus.janino.UnitCompiler.compile2(UnitCompiler.java:443)
+	at 	at org.codehaus.janino.UnitCompiler.access$400(UnitCompiler.java:237)
+	at 	at org.codehaus.janino.UnitCompiler$3.visitPackageMemberClassDeclaration(UnitCompiler.java:423)
+	at 	at org.codehaus.janino.UnitCompiler$3.visitPackageMemberClassDeclaration(UnitCompiler.java:419)
+	at 	at org.codehaus.janino.Java$PackageMemberClassDeclaration.accept(Java.java:1688)
+	at 	at org.codehaus.janino.UnitCompiler.compile(UnitCompiler.java:419)
+	at 	at org.codehaus.janino.UnitCompiler.compile2(UnitCompiler.java:393)
+	at 	at org.codehaus.janino.UnitCompiler.access$000(UnitCompiler.java:237)
+	at 	at org.codehaus.janino.UnitCompiler$2.visitCompilationUnit(UnitCompiler.java:364)
+	at 	at org.codehaus.janino.UnitCompiler$2.visitCompilationUnit(UnitCompiler.java:362)
+	at 	at org.codehaus.janino.Java$CompilationUnit.accept(Java.java:371)
+	at 	at org.codehaus.janino.UnitCompiler.compileUnit(UnitCompiler.java:362)
+	at 	at org.codehaus.janino.SimpleCompiler.cook(SimpleCompiler.java:273)
+	at 	at org.codehaus.janino.ClassBodyEvaluator.cook(ClassBodyEvaluator.java:303)
+	at 	at org.codehaus.janino.ClassBodyEvaluator.cook2(ClassBodyEvaluator.java:297)
+	at 	at org.codehaus.janino.ClassBodyEvaluator.cook(ClassBodyEvaluator.java:273)
+	at 	at org.codehaus.janino.ClassBodyEvaluator.cook(ClassBodyEvaluator.java:267)
+	at 	at org.codehaus.commons.compiler.Cookable.cook(Cookable.java:82)
+	at 	at org.codehaus.commons.compiler.Cookable.cook(Cookable.java:77)
+	at 	at ch.qos.logback.core.joran.conditional.PropertyEvalScriptBuilder.build(PropertyEvalScriptBuilder.java:47)
+	at 	at ch.qos.logback.core.model.processor.conditional.IfModelHandler.handle(IfModelHandler.java:81)
+	at 	at ch.qos.logback.core.model.processor.DefaultProcessor.mainTraverse(DefaultProcessor.java:203)
+	at 	at ch.qos.logback.core.model.processor.DefaultProcessor.mainTraverse(DefaultProcessor.java:211)
+	at 	at ch.qos.logback.core.model.processor.DefaultProcessor.process(DefaultProcessor.java:104)
+	at 	at ch.qos.logback.core.joran.GenericXMLConfigurator.processModel(GenericXMLConfigurator.java:216)
+	at 	at ch.qos.logback.core.joran.GenericXMLConfigurator.doConfigure(GenericXMLConfigurator.java:178)
+	at 	at ch.qos.logback.core.joran.GenericXMLConfigurator.doConfigure(GenericXMLConfigurator.java:123)
+	at 	at ch.qos.logback.core.joran.GenericXMLConfigurator.doConfigure(GenericXMLConfigurator.java:66)
+	at 	at ch.qos.logback.classic.util.DefaultJoranConfigurator.configureByResource(DefaultJoranConfigurator.java:68)
+	at 	at ch.qos.logback.classic.util.DefaultJoranConfigurator.configure(DefaultJoranConfigurator.java:35)
+	at 	at ch.qos.logback.classic.util.ContextInitializer.invokeConfigure(ContextInitializer.java:128)
+	at 	at ch.qos.logback.classic.util.ContextInitializer.autoConfig(ContextInitializer.java:103)
+	at 	at ch.qos.logback.classic.util.ContextInitializer.autoConfig(ContextInitializer.java:66)
+	at 	at ch.qos.logback.classic.spi.LogbackServiceProvider.initializeLoggerContext(LogbackServiceProvider.java:52)
+	at 	at ch.qos.logback.classic.spi.LogbackServiceProvider.initialize(LogbackServiceProvider.java:41)
+	at 	at org.slf4j.LoggerFactory.bind(LoggerFactory.java:196)
+	at 	at org.slf4j.LoggerFactory.performInitialization(LoggerFactory.java:183)
+	at 	at org.slf4j.LoggerFactory.getProvider(LoggerFactory.java:486)
+	at 	at org.slf4j.LoggerFactory.getILoggerFactory(LoggerFactory.java:472)
+	at 	at org.slf4j.LoggerFactory.getLogger(LoggerFactory.java:421)
+	at 	at org.slf4j.LoggerFactory.getLogger(LoggerFactory.java:447)
+	at 	at tak.server.plugins.service.PluginService.<clinit>(PluginService.java:71)
+	at 	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at 	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at 	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at 	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at 	at org.springframework.boot.loader.MainMethodRunner.run(MainMethodRunner.java:49)
+	at 	at org.springframework.boot.loader.Launcher.launch(Launcher.java:95)
+	at 	at org.springframework.boot.loader.Launcher.launch(Launcher.java:58)
+	at 	at org.springframework.boot.loader.PropertiesLauncher.main(PropertiesLauncher.java:466)
+21:59:58,765 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - Processing appender named [plugins_application_log]
+21:59:58,765 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - About to instantiate appender of type [ch.qos.logback.core.rolling.RollingFileAppender]
+21:59:58,831 |-INFO in c.q.l.core.rolling.TimeBasedRollingPolicy@84739718 - Will use gz compression
+21:59:58,835 |-INFO in c.q.l.core.rolling.TimeBasedRollingPolicy@84739718 - Will use the pattern logs/takserver-plugins.%d{yyyy-MM-dd}.log for the active file
+21:59:58,902 |-INFO in c.q.l.core.rolling.DefaultTimeBasedFileNamingAndTriggeringPolicy - The date pattern is 'yyyy-MM-dd' from file name pattern 'logs/takserver-plugins.%d{yyyy-MM-dd}.log.gz'.
+21:59:58,902 |-INFO in c.q.l.core.rolling.DefaultTimeBasedFileNamingAndTriggeringPolicy - Roll-over at midnight.
+21:59:58,937 |-INFO in c.q.l.core.rolling.DefaultTimeBasedFileNamingAndTriggeringPolicy - Setting initial period to 2025-07-30T21:59:58.936Z
+21:59:59,024 |-ERROR in ch.qos.logback.core.model.processor.conditional.IfModelHandler - Failed to parse condition [JSON_FORMAT_ENABLED_IS_UNDEFINED] on line 19 org.codehaus.commons.compiler.CompileException: Line 1, Column 36: Expression "JSON_FORMAT_ENABLED_IS_UNDEFINED" is not an rvalue
+	at org.codehaus.commons.compiler.CompileException: Line 1, Column 36: Expression "JSON_FORMAT_ENABLED_IS_UNDEFINED" is not an rvalue
+	at 	at org.codehaus.janino.UnitCompiler.compileError(UnitCompiler.java:13080)
+	at 	at org.codehaus.janino.UnitCompiler.toRvalueOrCompileException(UnitCompiler.java:7925)
+	at 	at org.codehaus.janino.UnitCompiler.getConstantValue2(UnitCompiler.java:5992)
+	at 	at org.codehaus.janino.UnitCompiler.access$11000(UnitCompiler.java:237)
+	at 	at org.codehaus.janino.UnitCompiler$19$1.visitAmbiguousName(UnitCompiler.java:5944)
+	at 	at org.codehaus.janino.Java$AmbiguousName.accept(Java.java:4603)
+	at 	at org.codehaus.janino.UnitCompiler$19.visitLvalue(UnitCompiler.java:5943)
+	at 	at org.codehaus.janino.Java$Lvalue.accept(Java.java:4528)
+	at 	at org.codehaus.janino.UnitCompiler.getConstantValue(UnitCompiler.java:5939)
+	at 	at org.codehaus.janino.UnitCompiler.compileGetValue(UnitCompiler.java:5876)
+	at 	at org.codehaus.janino.UnitCompiler.compile2(UnitCompiler.java:2849)
+	at 	at org.codehaus.janino.UnitCompiler.access$2800(UnitCompiler.java:237)
+	at 	at org.codehaus.janino.UnitCompiler$6.visitReturnStatement(UnitCompiler.java:1591)
+	at 	at org.codehaus.janino.UnitCompiler$6.visitReturnStatement(UnitCompiler.java:1576)
+	at 	at org.codehaus.janino.Java$ReturnStatement.accept(Java.java:3888)
+	at 	at org.codehaus.janino.UnitCompiler.compile(UnitCompiler.java:1576)
+	at 	at org.codehaus.janino.UnitCompiler.compileStatements(UnitCompiler.java:1662)
+	at 	at org.codehaus.janino.UnitCompiler.compile2(UnitCompiler.java:3665)
+	at 	at org.codehaus.janino.UnitCompiler.compile(UnitCompiler.java:3330)
+	at 	at org.codehaus.janino.UnitCompiler.compileDeclaredMethods(UnitCompiler.java:1448)
+	at 	at org.codehaus.janino.UnitCompiler.compileDeclaredMethods(UnitCompiler.java:1421)
+	at 	at org.codehaus.janino.UnitCompiler.compile2(UnitCompiler.java:830)
+	at 	at org.codehaus.janino.UnitCompiler.compile2(UnitCompiler.java:443)
+	at 	at org.codehaus.janino.UnitCompiler.access$400(UnitCompiler.java:237)
+	at 	at org.codehaus.janino.UnitCompiler$3.visitPackageMemberClassDeclaration(UnitCompiler.java:423)
+	at 	at org.codehaus.janino.UnitCompiler$3.visitPackageMemberClassDeclaration(UnitCompiler.java:419)
+	at 	at org.codehaus.janino.Java$PackageMemberClassDeclaration.accept(Java.java:1688)
+	at 	at org.codehaus.janino.UnitCompiler.compile(UnitCompiler.java:419)
+	at 	at org.codehaus.janino.UnitCompiler.compile2(UnitCompiler.java:393)
+	at 	at org.codehaus.janino.UnitCompiler.access$000(UnitCompiler.java:237)
+	at 	at org.codehaus.janino.UnitCompiler$2.visitCompilationUnit(UnitCompiler.java:364)
+	at 	at org.codehaus.janino.UnitCompiler$2.visitCompilationUnit(UnitCompiler.java:362)
+	at 	at org.codehaus.janino.Java$CompilationUnit.accept(Java.java:371)
+	at 	at org.codehaus.janino.UnitCompiler.compileUnit(UnitCompiler.java:362)
+	at 	at org.codehaus.janino.SimpleCompiler.cook(SimpleCompiler.java:273)
+	at 	at org.codehaus.janino.ClassBodyEvaluator.cook(ClassBodyEvaluator.java:303)
+	at 	at org.codehaus.janino.ClassBodyEvaluator.cook2(ClassBodyEvaluator.java:297)
+	at 	at org.codehaus.janino.ClassBodyEvaluator.cook(ClassBodyEvaluator.java:273)
+	at 	at org.codehaus.janino.ClassBodyEvaluator.cook(ClassBodyEvaluator.java:267)
+	at 	at org.codehaus.commons.compiler.Cookable.cook(Cookable.java:82)
+	at 	at org.codehaus.commons.compiler.Cookable.cook(Cookable.java:77)
+	at 	at ch.qos.logback.core.joran.conditional.PropertyEvalScriptBuilder.build(PropertyEvalScriptBuilder.java:47)
+	at 	at ch.qos.logback.core.model.processor.conditional.IfModelHandler.handle(IfModelHandler.java:81)
+	at 	at ch.qos.logback.core.model.processor.DefaultProcessor.secondPhaseTraverse(DefaultProcessor.java:241)
+	at 	at ch.qos.logback.core.model.processor.DefaultProcessor.secondPhaseTraverse(DefaultProcessor.java:253)
+	at 	at ch.qos.logback.core.model.processor.DefaultProcessor.secondPhaseTraverse(DefaultProcessor.java:253)
+	at 	at ch.qos.logback.core.model.processor.DefaultProcessor.traversalLoop(DefaultProcessor.java:90)
+	at 	at ch.qos.logback.core.model.processor.DefaultProcessor.process(DefaultProcessor.java:106)
+	at 	at ch.qos.logback.core.joran.GenericXMLConfigurator.processModel(GenericXMLConfigurator.java:216)
+	at 	at ch.qos.logback.core.joran.GenericXMLConfigurator.doConfigure(GenericXMLConfigurator.java:178)
+	at 	at ch.qos.logback.core.joran.GenericXMLConfigurator.doConfigure(GenericXMLConfigurator.java:123)
+	at 	at ch.qos.logback.core.joran.GenericXMLConfigurator.doConfigure(GenericXMLConfigurator.java:66)
+	at 	at ch.qos.logback.classic.util.DefaultJoranConfigurator.configureByResource(DefaultJoranConfigurator.java:68)
+	at 	at ch.qos.logback.classic.util.DefaultJoranConfigurator.configure(DefaultJoranConfigurator.java:35)
+	at 	at ch.qos.logback.classic.util.ContextInitializer.invokeConfigure(ContextInitializer.java:128)
+	at 	at ch.qos.logback.classic.util.ContextInitializer.autoConfig(ContextInitializer.java:103)
+	at 	at ch.qos.logback.classic.util.ContextInitializer.autoConfig(ContextInitializer.java:66)
+	at 	at ch.qos.logback.classic.spi.LogbackServiceProvider.initializeLoggerContext(LogbackServiceProvider.java:52)
+	at 	at ch.qos.logback.classic.spi.LogbackServiceProvider.initialize(LogbackServiceProvider.java:41)
+	at 	at org.slf4j.LoggerFactory.bind(LoggerFactory.java:196)
+	at 	at org.slf4j.LoggerFactory.performInitialization(LoggerFactory.java:183)
+	at 	at org.slf4j.LoggerFactory.getProvider(LoggerFactory.java:486)
+	at 	at org.slf4j.LoggerFactory.getILoggerFactory(LoggerFactory.java:472)
+	at 	at org.slf4j.LoggerFactory.getLogger(LoggerFactory.java:421)
+	at 	at org.slf4j.LoggerFactory.getLogger(LoggerFactory.java:447)
+	at 	at tak.server.plugins.service.PluginService.<clinit>(PluginService.java:71)
+	at 	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at 	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at 	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at 	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at 	at org.springframework.boot.loader.MainMethodRunner.run(MainMethodRunner.java:49)
+	at 	at org.springframework.boot.loader.Launcher.launch(Launcher.java:95)
+	at 	at org.springframework.boot.loader.Launcher.launch(Launcher.java:58)
+	at 	at org.springframework.boot.loader.PropertiesLauncher.main(PropertiesLauncher.java:466)
+21:59:59,034 |-INFO in ch.qos.logback.core.rolling.RollingFileAppender[plugins_application_log] - Active log file name: logs/takserver-plugins.log
+21:59:59,035 |-INFO in ch.qos.logback.core.rolling.RollingFileAppender[plugins_application_log] - File property is set to [logs/takserver-plugins.log]
+21:59:59,042 |-WARN in ch.qos.logback.core.rolling.RollingFileAppender[plugins_application_log] - Encoder has not been set. Cannot invoke its init method.
+21:59:59,042 |-ERROR in ch.qos.logback.core.rolling.RollingFileAppender[plugins_application_log] - No encoder set for the appender named "plugins_application_log".
+21:59:59,042 |-INFO in ch.qos.logback.classic.model.processor.RootLoggerModelHandler - Setting level of ROOT logger to INFO
+21:59:59,043 |-INFO in ch.qos.logback.core.model.processor.AppenderRefModelHandler - Attaching appender named [plugins_application_log] to Logger[ROOT]
+21:59:59,044 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - Processing appender named [console]
+21:59:59,044 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - About to instantiate appender of type [ch.qos.logback.core.ConsoleAppender]
+21:59:59,046 |-INFO in ch.qos.logback.core.model.processor.ImplicitModelHandler - Assuming default type [ch.qos.logback.classic.encoder.PatternLayoutEncoder] for [encoder] property
+21:59:59,108 |-INFO in ch.qos.logback.classic.model.processor.RootLoggerModelHandler - Setting level of ROOT logger to INFO
+21:59:59,108 |-INFO in ch.qos.logback.core.model.processor.AppenderRefModelHandler - Attaching appender named [console] to Logger[ROOT]
+21:59:59,108 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [org.apache.ignite] to ERROR
+21:59:59,109 |-INFO in ch.qos.logback.core.model.processor.DefaultProcessor@7a3d45bd - End of configuration.
+21:59:59,109 |-INFO in ch.qos.logback.classic.joran.JoranConfigurator@1e7c7811 - Registering current configuration as safe fallback point
+21:59:59,109 |-INFO in ch.qos.logback.classic.util.ContextInitializer@13c27452 - ch.qos.logback.classic.util.DefaultJoranConfigurator.configure() call lasted 1620 milliseconds. ExecutionStatus=DO_NOT_INVOKE_NEXT_IF_ANY
+
+Standard Commons Logging discovery in action with spring-jcl: please remove commons-logging.jar from classpath in order to avoid potential conflicts
+messaging process Xmx (bytes) 1149239296
+cache computed offheap max size 1137746944 bytes
+cache computed offheap initial size 333279392 bytes
+ignite thread pool size: -1
+Ignite SPI connections per node: 8
+[22:00:00]    __________  ________________ 
+[22:00:00]   /  _/ ___/ |/ /  _/_  __/ __/ 
+[22:00:00]  _/ // (7 7    // /  / / / _/   
+[22:00:00] /___/\___/_/|_/___/ /_/ /x___/  
+[22:00:00] 
+[22:00:00] ver. 2.15.0#20230425-sha1:f98f7f35
+[22:00:00] 2023 Copyright(C) Apache Software Foundation
+[22:00:00] 
+[22:00:00] Ignite documentation: https://ignite.apache.org
+[22:00:00] 
+[22:00:00] Quiet mode.
+[22:00:00]   ^-- Logging by 'Slf4jLogger [impl=Logger[o.a.i.i.IgniteKernal], quiet=true]'
+[22:00:00]   ^-- To see **FULL** console log here add -DIGNITE_QUIET=false or "-v" to ignite.{sh|bat}
+[22:00:00] 
+[22:00:00] OS: Linux 5.15.0-1091-azure amd64
+[22:00:00] VM information: OpenJDK Runtime Environment 17.0.13+11-LTS Red Hat, Inc. OpenJDK 64-Bit Server VM 17.0.13+11-LTS
+Ignite SPI connections per node: 8
+[22:00:00] Configured plugins:
+[22:00:00]   ^-- None
+[22:00:00] 
+[22:00:00] Configured failure handler: [hnd=NoOpFailureHandler [super=AbstractFailureHandler [ignoredFailureTypes=UnmodifiableSet [SYSTEM_WORKER_BLOCKED, SYSTEM_CRITICAL_OPERATION_TIMEOUT]]]]
+[22:00:00]    __________  ________________ 
+[22:00:00]   /  _/ ___/ |/ /  _/_  __/ __/ 
+[22:00:00]  _/ // (7 7    // /  / / / _/   
+[22:00:00] /___/\___/_/|_/___/ /_/ /x___/  
+[22:00:00] 
+[22:00:00] ver. 2.15.0#20230425-sha1:f98f7f35
+[22:00:00] 2023 Copyright(C) Apache Software Foundation
+[22:00:00] 
+[22:00:00] Ignite documentation: https://ignite.apache.org
+[22:00:00] 
+[22:00:00] Quiet mode.
+[22:00:00]   ^-- Logging by 'Slf4jLogger [impl=Logger[o.a.i.i.IgniteKernal], quiet=true]'
+[22:00:00]   ^-- To see **FULL** console log here add -DIGNITE_QUIET=false or "-v" to ignite.{sh|bat}
+[22:00:00] 
+[22:00:00] OS: Linux 5.15.0-1091-azure amd64
+[22:00:00] VM information: OpenJDK Runtime Environment 17.0.13+11-LTS Red Hat, Inc. OpenJDK 64-Bit Server VM 17.0.13+11-LTS
+[22:00:00] Initial heap size is 502MB (should be no less than 512MB, use -Xms512m -Xmx512m).
+[22:00:00] Configured plugins:
+[22:00:00]   ^-- None
+[22:00:00] 
+[22:00:00] Configured failure handler: [hnd=NoOpFailureHandler [super=AbstractFailureHandler [ignoredFailureTypes=UnmodifiableSet [SYSTEM_WORKER_BLOCKED, SYSTEM_CRITICAL_OPERATION_TIMEOUT]]]]
+[22:00:00] Initial heap size is 502MB (should be no less than 512MB, use -Xms512m -Xmx512m).
+21:59:58,747 |-INFO in ch.qos.logback.classic.LoggerContext[default] - This is logback-classic version 1.5.6
+21:59:58,771 |-INFO in ch.qos.logback.classic.util.ContextInitializer@5c7bfdc1 - Here is a list of configurators discovered as a service, by rank: 
+21:59:58,771 |-INFO in ch.qos.logback.classic.util.ContextInitializer@5c7bfdc1 -   org.springframework.boot.logging.logback.RootLogLevelConfigurator
+21:59:58,771 |-INFO in ch.qos.logback.classic.util.ContextInitializer@5c7bfdc1 - They will be invoked in order until ExecutionStatus.DO_NOT_INVOKE_NEXT_IF_ANY is returned.
+21:59:58,771 |-INFO in ch.qos.logback.classic.util.ContextInitializer@5c7bfdc1 - Constructed configurator of type class org.springframework.boot.logging.logback.RootLogLevelConfigurator
+21:59:58,807 |-INFO in ch.qos.logback.classic.util.ContextInitializer@5c7bfdc1 - org.springframework.boot.logging.logback.RootLogLevelConfigurator.configure() call lasted 2 milliseconds. ExecutionStatus=INVOKE_NEXT_IF_ANY
+21:59:58,807 |-INFO in ch.qos.logback.classic.util.ContextInitializer@5c7bfdc1 - Trying to configure with ch.qos.logback.classic.joran.SerializedModelConfigurator
+21:59:58,811 |-INFO in ch.qos.logback.classic.util.ContextInitializer@5c7bfdc1 - Constructed configurator of type class ch.qos.logback.classic.joran.SerializedModelConfigurator
+21:59:58,817 |-INFO in ch.qos.logback.classic.LoggerContext[default] - Could NOT find resource [logback-test.scmo]
+21:59:58,821 |-INFO in ch.qos.logback.classic.LoggerContext[default] - Could NOT find resource [logback.scmo]
+21:59:58,821 |-INFO in ch.qos.logback.classic.util.ContextInitializer@5c7bfdc1 - ch.qos.logback.classic.joran.SerializedModelConfigurator.configure() call lasted 10 milliseconds. ExecutionStatus=INVOKE_NEXT_IF_ANY
+21:59:58,821 |-INFO in ch.qos.logback.classic.util.ContextInitializer@5c7bfdc1 - Trying to configure with ch.qos.logback.classic.util.DefaultJoranConfigurator
+21:59:58,822 |-INFO in ch.qos.logback.classic.util.ContextInitializer@5c7bfdc1 - Constructed configurator of type class ch.qos.logback.classic.util.DefaultJoranConfigurator
+21:59:58,839 |-INFO in ch.qos.logback.classic.LoggerContext[default] - Could NOT find resource [logback-test.xml]
+21:59:58,840 |-INFO in ch.qos.logback.classic.LoggerContext[default] - Could NOT find resource [logback.xml]
+21:59:58,840 |-INFO in ch.qos.logback.classic.util.ContextInitializer@5c7bfdc1 - ch.qos.logback.classic.util.DefaultJoranConfigurator.configure() call lasted 18 milliseconds. ExecutionStatus=INVOKE_NEXT_IF_ANY
+21:59:58,840 |-INFO in ch.qos.logback.classic.util.ContextInitializer@5c7bfdc1 - Trying to configure with ch.qos.logback.classic.BasicConfigurator
+21:59:58,849 |-INFO in ch.qos.logback.classic.util.ContextInitializer@5c7bfdc1 - Constructed configurator of type class ch.qos.logback.classic.BasicConfigurator
+21:59:58,849 |-INFO in ch.qos.logback.classic.BasicConfigurator@5276d6ee - Setting up default configuration.
+21:59:58,943 |-INFO in ch.qos.logback.classic.util.ContextInitializer@5c7bfdc1 - ch.qos.logback.classic.BasicConfigurator.configure() call lasted 94 milliseconds. ExecutionStatus=NEUTRAL
+22:00:00,801 |-INFO in ch.qos.logback.core.joran.spi.ConfigurationWatchList@71687585 - URL [jar:file:/opt/tak/takserver.war!/WEB-INF/classes!/logback-spring.xml] is not of type file
+22:00:00,891 |-WARN in ch.qos.logback.classic.joran.action.LevelAction - <level> element is deprecated. Near [level] on line 212
+22:00:00,891 |-WARN in ch.qos.logback.classic.joran.action.LevelAction - Please use "level" attribute within <logger> or <root> elements instead.
+22:00:00,891 |-WARN in ch.qos.logback.classic.joran.action.LevelAction - <level> element is deprecated. Near [level] on line 216
+22:00:00,891 |-WARN in ch.qos.logback.classic.joran.action.LevelAction - Please use "level" attribute within <logger> or <root> elements instead.
+22:00:00,895 |-WARN in IfNestedWithinSecondPhaseElementSC - <if> elements cannot be nested within an <appender>, <logger> or <root> element
+22:00:00,895 |-WARN in IfNestedWithinSecondPhaseElementSC - See also http://logback.qos.ch/codes.html#nested_if_element
+22:00:00,899 |-WARN in IfNestedWithinSecondPhaseElementSC - Element <appender> at line 23 contains a nested <if> element at line 30
+22:00:00,899 |-WARN in IfNestedWithinSecondPhaseElementSC - Element <appender> at line 53 contains a nested <if> element at line 60
+22:00:00,899 |-WARN in IfNestedWithinSecondPhaseElementSC - Element <appender> at line 80 contains a nested <if> element at line 87
+22:00:00,899 |-WARN in IfNestedWithinSecondPhaseElementSC - Element <appender> at line 109 contains a nested <if> element at line 116
+22:00:00,899 |-WARN in IfNestedWithinSecondPhaseElementSC - Element <appender> at line 138 contains a nested <if> element at line 145
+22:00:00,899 |-WARN in IfNestedWithinSecondPhaseElementSC - Element <appender> at line 167 contains a nested <if> element at line 176
+22:00:00,983 |-INFO in ch.qos.logback.classic.model.processor.ConfigurationModelHandlerFull - Registering a new ReconfigureOnChangeTask ReconfigureOnChangeTask(born:1753912800981)
+22:00:00,984 |-INFO in ch.qos.logback.classic.model.processor.ConfigurationModelHandlerFull - Will scan for changes in [jar:file:/opt/tak/takserver.war!/WEB-INF/classes!/logback-spring.xml] 
+22:00:00,984 |-INFO in ch.qos.logback.classic.model.processor.ConfigurationModelHandlerFull - Setting ReconfigureOnChangeTask scanning period to 30 seconds
+22:00:01,003 |-INFO in ch.qos.logback.core.joran.util.ConfigurationWatchListUtil@1807f5a7 - Adding [jar:file:/opt/tak/takserver.war!/WEB-INF/lib/spring-boot-3.1.12.jar!/org/springframework/boot/logging/logback/defaults.xml] to configuration watch list.
+22:00:01,003 |-INFO in ch.qos.logback.core.joran.spi.ConfigurationWatchList@71687585 - URL [jar:file:/opt/tak/takserver.war!/WEB-INF/lib/spring-boot-3.1.12.jar!/org/springframework/boot/logging/logback/defaults.xml] is not of type file
+22:00:01,014 |-INFO in ch.qos.logback.core.joran.action.ConversionRuleAction - registering conversion word clr with class [org.springframework.boot.logging.logback.ColorConverter]
+22:00:01,014 |-INFO in ch.qos.logback.core.joran.action.ConversionRuleAction - registering conversion word wex with class [org.springframework.boot.logging.logback.WhitespaceThrowableProxyConverter]
+22:00:01,014 |-INFO in ch.qos.logback.core.joran.action.ConversionRuleAction - registering conversion word wEx with class [org.springframework.boot.logging.logback.ExtendedWhitespaceThrowableProxyConverter]
+22:00:01,021 |-INFO in ch.qos.logback.classic.model.processor.LoggerContextListenerModelHandler - Adding LoggerContextListener of type [ch.qos.logback.classic.jul.LevelChangePropagator] to the object stack
+22:00:01,022 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@1b919693 - Propagating DEBUG level on Logger[ROOT] onto the JUL framework
+22:00:01,023 |-INFO in ch.qos.logback.classic.model.processor.LoggerContextListenerModelHandler - Starting LoggerContextListener
+22:00:01,265 |-INFO in ch.qos.logback.core.model.processor.conditional.IfModelHandler - Condition [false] evaluated to false on line 11
+22:00:01,286 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [org.apache.catalina.startup.DigesterFactory] to ERROR
+22:00:01,286 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@7fb4f2a9 - Propagating ERROR level on Logger[org.apache.catalina.startup.DigesterFactory] onto the JUL framework
+22:00:01,286 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@1b919693 - Propagating ERROR level on Logger[org.apache.catalina.startup.DigesterFactory] onto the JUL framework
+22:00:01,286 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [org.apache.catalina.util.LifecycleBase] to ERROR
+22:00:01,286 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@7fb4f2a9 - Propagating ERROR level on Logger[org.apache.catalina.util.LifecycleBase] onto the JUL framework
+22:00:01,286 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@1b919693 - Propagating ERROR level on Logger[org.apache.catalina.util.LifecycleBase] onto the JUL framework
+22:00:01,286 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [org.apache.coyote.http11.Http11NioProtocol] to WARN
+22:00:01,286 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@7fb4f2a9 - Propagating WARN level on Logger[org.apache.coyote.http11.Http11NioProtocol] onto the JUL framework
+22:00:01,286 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@1b919693 - Propagating WARN level on Logger[org.apache.coyote.http11.Http11NioProtocol] onto the JUL framework
+22:00:01,286 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [org.apache.sshd.common.util.SecurityUtils] to WARN
+22:00:01,286 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@7fb4f2a9 - Propagating WARN level on Logger[org.apache.sshd.common.util.SecurityUtils] onto the JUL framework
+22:00:01,286 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@1b919693 - Propagating WARN level on Logger[org.apache.sshd.common.util.SecurityUtils] onto the JUL framework
+22:00:01,286 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [org.apache.tomcat.util.net.NioSelectorPool] to WARN
+22:00:01,286 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@7fb4f2a9 - Propagating WARN level on Logger[org.apache.tomcat.util.net.NioSelectorPool] onto the JUL framework
+22:00:01,286 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@1b919693 - Propagating WARN level on Logger[org.apache.tomcat.util.net.NioSelectorPool] onto the JUL framework
+22:00:01,286 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [org.eclipse.jetty.util.component.AbstractLifeCycle] to ERROR
+22:00:01,286 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@7fb4f2a9 - Propagating ERROR level on Logger[org.eclipse.jetty.util.component.AbstractLifeCycle] onto the JUL framework
+22:00:01,286 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@1b919693 - Propagating ERROR level on Logger[org.eclipse.jetty.util.component.AbstractLifeCycle] onto the JUL framework
+22:00:01,286 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [org.hibernate.validator.internal.util.Version] to WARN
+22:00:01,286 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@7fb4f2a9 - Propagating WARN level on Logger[org.hibernate.validator.internal.util.Version] onto the JUL framework
+22:00:01,286 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@1b919693 - Propagating WARN level on Logger[org.hibernate.validator.internal.util.Version] onto the JUL framework
+22:00:01,286 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [org.springframework.boot.actuate.endpoint.jmx] to WARN
+22:00:01,286 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@7fb4f2a9 - Propagating WARN level on Logger[org.springframework.boot.actuate.endpoint.jmx] onto the JUL framework
+22:00:01,286 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@1b919693 - Propagating WARN level on Logger[org.springframework.boot.actuate.endpoint.jmx] onto the JUL framework
+22:00:01,287 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - Processing appender named [application_log]
+22:00:01,287 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - About to instantiate appender of type [ch.qos.logback.core.rolling.RollingFileAppender]
+22:00:01,313 |-INFO in c.q.l.core.rolling.TimeBasedRollingPolicy@1304589447 - Will use gz compression
+22:00:01,315 |-INFO in c.q.l.core.rolling.TimeBasedRollingPolicy@1304589447 - Will use the pattern logs/takserver-config.%d{yyyy-MM-dd}.log for the active file
+22:00:01,345 |-INFO in c.q.l.core.rolling.DefaultTimeBasedFileNamingAndTriggeringPolicy - The date pattern is 'yyyy-MM-dd' from file name pattern 'logs/takserver-config.%d{yyyy-MM-dd}.log.gz'.
+22:00:01,345 |-INFO in c.q.l.core.rolling.DefaultTimeBasedFileNamingAndTriggeringPolicy - Roll-over at midnight.
+22:00:01,364 |-INFO in c.q.l.core.rolling.DefaultTimeBasedFileNamingAndTriggeringPolicy - Setting initial period to 2025-07-30T22:00:01.363Z
+22:00:01,438 |-INFO in ch.qos.logback.core.model.processor.conditional.IfModelHandler - Condition [false] evaluated to false on line 30
+22:00:01,439 |-INFO in ch.qos.logback.core.model.processor.ImplicitModelHandler - Assuming default type [ch.qos.logback.classic.encoder.PatternLayoutEncoder] for [encoder] property
+22:00:01,471 |-INFO in ch.qos.logback.core.rolling.RollingFileAppender[application_log] - Active log file name: logs/takserver-config.log
+22:00:01,471 |-INFO in ch.qos.logback.core.rolling.RollingFileAppender[application_log] - File property is set to [logs/takserver-config.log]
+22:00:01,474 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - Processing appender named [audit_log]
+22:00:01,474 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - About to instantiate appender of type [ch.qos.logback.core.rolling.RollingFileAppender]
+22:00:01,475 |-INFO in c.q.l.core.rolling.TimeBasedRollingPolicy@1783568981 - Will use gz compression
+22:00:01,475 |-INFO in c.q.l.core.rolling.TimeBasedRollingPolicy@1783568981 - Will use the pattern logs/takserver-db-audit.%d{yyyy-MM-dd-HH}.log for the active file
+22:00:01,475 |-INFO in c.q.l.core.rolling.DefaultTimeBasedFileNamingAndTriggeringPolicy - The date pattern is 'yyyy-MM-dd-HH' from file name pattern 'logs/takserver-db-audit.%d{yyyy-MM-dd-HH}.log.gz'.
+22:00:01,475 |-INFO in c.q.l.core.rolling.DefaultTimeBasedFileNamingAndTriggeringPolicy - Roll-over at the top of every hour.
+22:00:01,475 |-INFO in c.q.l.core.rolling.DefaultTimeBasedFileNamingAndTriggeringPolicy - Setting initial period to 2025-07-30T22:00:01.475Z
+22:00:01,505 |-INFO in ch.qos.logback.core.model.processor.conditional.IfModelHandler - Condition [false] evaluated to false on line 176
+22:00:01,505 |-INFO in ch.qos.logback.core.model.processor.ImplicitModelHandler - Assuming default type [ch.qos.logback.classic.encoder.PatternLayoutEncoder] for [encoder] property
+22:00:01,506 |-INFO in ch.qos.logback.core.rolling.RollingFileAppender[audit_log] - Active log file name: logs/takserver-db-audit.log
+22:00:01,506 |-INFO in ch.qos.logback.core.rolling.RollingFileAppender[audit_log] - File property is set to [logs/takserver-db-audit.log]
+22:00:01,506 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - Processing appender named [audit_log_async]
+22:00:01,506 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - About to instantiate appender of type [ch.qos.logback.classic.AsyncAppender]
+22:00:01,508 |-INFO in ch.qos.logback.core.model.processor.AppenderRefModelHandler - Attaching appender named [audit_log] to ch.qos.logback.classic.AsyncAppender[audit_log_async]
+22:00:01,509 |-INFO in ch.qos.logback.classic.AsyncAppender[audit_log_async] - Attaching appender named [audit_log] to AsyncAppender.
+22:00:01,509 |-INFO in ch.qos.logback.classic.AsyncAppender[audit_log_async] - Setting discardingThreshold to 51
+22:00:01,516 |-WARN in ch.qos.logback.core.model.processor.AppenderModelHandler - Appender named [console] not referenced. Skipping further processing.
+22:00:01,516 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - Processing appender named [hibernate_audit_log]
+22:00:01,516 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - About to instantiate appender of type [com.bbn.marti.logging.DelegatingAuditLogAppender]
+22:00:01,517 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting additivity of logger [org.hibernate.SQL] to false
+22:00:01,517 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@7fb4f2a9 - Propagating INFO level on Logger[org.hibernate.SQL] onto the JUL framework
+22:00:01,517 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@1b919693 - Propagating INFO level on Logger[org.hibernate.SQL] onto the JUL framework
+22:00:01,517 |-INFO in ch.qos.logback.classic.model.processor.LevelModelHandler - org.hibernate.SQL level set to INFO
+22:00:01,518 |-INFO in ch.qos.logback.core.model.processor.AppenderRefModelHandler - Attaching appender named [hibernate_audit_log] to Logger[org.hibernate.SQL]
+22:00:01,518 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting additivity of logger [org.hibernate.type] to false
+22:00:01,518 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@7fb4f2a9 - Propagating INFO level on Logger[org.hibernate.type] onto the JUL framework
+22:00:01,518 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@1b919693 - Propagating INFO level on Logger[org.hibernate.type] onto the JUL framework
+22:00:01,518 |-INFO in ch.qos.logback.classic.model.processor.LevelModelHandler - org.hibernate.type level set to INFO
+22:00:01,518 |-INFO in ch.qos.logback.core.model.processor.AppenderRefModelHandler - Attaching appender named [hibernate_audit_log] to Logger[org.hibernate.type]
+22:00:01,518 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [org.hibernate.engine.jdbc.spi.SqlExceptionHelper] to OFF
+22:00:01,518 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@7fb4f2a9 - Propagating OFF level on Logger[org.hibernate.engine.jdbc.spi.SqlExceptionHelper] onto the JUL framework
+22:00:01,518 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@1b919693 - Propagating OFF level on Logger[org.hibernate.engine.jdbc.spi.SqlExceptionHelper] onto the JUL framework
+22:00:01,518 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [org.springframework.web.socket.config.WebSocketMessageBrokerStats] to OFF
+22:00:01,518 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@7fb4f2a9 - Propagating OFF level on Logger[org.springframework.web.socket.config.WebSocketMessageBrokerStats] onto the JUL framework
+22:00:01,518 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@1b919693 - Propagating OFF level on Logger[org.springframework.web.socket.config.WebSocketMessageBrokerStats] onto the JUL framework
+22:00:01,518 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [tak.server.ServerConfiguration] to INFO
+22:00:01,518 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@7fb4f2a9 - Propagating INFO level on Logger[tak.server.ServerConfiguration] onto the JUL framework
+22:00:01,518 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@1b919693 - Propagating INFO level on Logger[tak.server.ServerConfiguration] onto the JUL framework
+22:00:01,518 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [org.springframework] to WARN
+22:00:01,518 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@7fb4f2a9 - Propagating WARN level on Logger[org.springframework] onto the JUL framework
+22:00:01,518 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@1b919693 - Propagating WARN level on Logger[org.springframework] onto the JUL framework
+22:00:01,518 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [org.apache] to WARN
+22:00:01,519 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@7fb4f2a9 - Propagating WARN level on Logger[org.apache] onto the JUL framework
+22:00:01,519 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@1b919693 - Propagating WARN level on Logger[org.apache] onto the JUL framework
+22:00:01,519 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [org.hibernate] to WARN
+22:00:01,519 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@7fb4f2a9 - Propagating WARN level on Logger[org.hibernate] onto the JUL framework
+22:00:01,519 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@1b919693 - Propagating WARN level on Logger[org.hibernate] onto the JUL framework
+22:00:01,519 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [com.zaxxer] to WARN
+22:00:01,519 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@7fb4f2a9 - Propagating WARN level on Logger[com.zaxxer] onto the JUL framework
+22:00:01,519 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@1b919693 - Propagating WARN level on Logger[com.zaxxer] onto the JUL framework
+22:00:01,519 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [org.springframework.boot.web.embedded.tomcat.TomcatWebServer] to INFO
+22:00:01,519 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@7fb4f2a9 - Propagating INFO level on Logger[org.springframework.boot.web.embedded.tomcat.TomcatWebServer] onto the JUL framework
+22:00:01,519 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@1b919693 - Propagating INFO level on Logger[org.springframework.boot.web.embedded.tomcat.TomcatWebServer] onto the JUL framework
+22:00:01,519 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [org.springframework.security.config.http.FilterInvocationSecurityMetadataSourceParser] to OFF
+22:00:01,519 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@7fb4f2a9 - Propagating OFF level on Logger[org.springframework.security.config.http.FilterInvocationSecurityMetadataSourceParser] onto the JUL framework
+22:00:01,519 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@1b919693 - Propagating OFF level on Logger[org.springframework.security.config.http.FilterInvocationSecurityMetadataSourceParser] onto the JUL framework
+22:00:01,519 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [org.springframework.boot.autoconfigure.orm.jpa] to OFF
+22:00:01,519 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@7fb4f2a9 - Propagating OFF level on Logger[org.springframework.boot.autoconfigure.orm.jpa] onto the JUL framework
+22:00:01,520 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@1b919693 - Propagating OFF level on Logger[org.springframework.boot.autoconfigure.orm.jpa] onto the JUL framework
+22:00:01,521 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [org.springframework.boot.actuate.endpoint.EndpointId] to OFF
+22:00:01,521 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@7fb4f2a9 - Propagating OFF level on Logger[org.springframework.boot.actuate.endpoint.EndpointId] onto the JUL framework
+22:00:01,521 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@1b919693 - Propagating OFF level on Logger[org.springframework.boot.actuate.endpoint.EndpointId] onto the JUL framework
+22:00:01,521 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [springfox] to OFF
+22:00:01,521 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@7fb4f2a9 - Propagating OFF level on Logger[springfox] onto the JUL framework
+22:00:01,521 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@1b919693 - Propagating OFF level on Logger[springfox] onto the JUL framework
+22:00:01,521 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [com.bbn.marti.sync.MissionPackageUploadServlet] to WARN
+22:00:01,521 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@7fb4f2a9 - Propagating WARN level on Logger[com.bbn.marti.sync.MissionPackageUploadServlet] onto the JUL framework
+22:00:01,521 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@1b919693 - Propagating WARN level on Logger[com.bbn.marti.sync.MissionPackageUploadServlet] onto the JUL framework
+22:00:01,521 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [org.apache.tomcat.util.net.NioEndpoint] to OFF
+22:00:01,521 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@7fb4f2a9 - Propagating OFF level on Logger[org.apache.tomcat.util.net.NioEndpoint] onto the JUL framework
+22:00:01,521 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@1b919693 - Propagating OFF level on Logger[org.apache.tomcat.util.net.NioEndpoint] onto the JUL framework
+22:00:01,522 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [io.grpc.internal.SerializingExecutor] to OFF
+22:00:01,522 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@7fb4f2a9 - Propagating OFF level on Logger[io.grpc.internal.SerializingExecutor] onto the JUL framework
+22:00:01,522 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@1b919693 - Propagating OFF level on Logger[io.grpc.internal.SerializingExecutor] onto the JUL framework
+22:00:01,522 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [org.apache.ignite] to ERROR
+22:00:01,522 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@7fb4f2a9 - Propagating ERROR level on Logger[org.apache.ignite] onto the JUL framework
+22:00:01,522 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@1b919693 - Propagating ERROR level on Logger[org.apache.ignite] onto the JUL framework
+22:00:01,522 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [org.springframework.http] to OFF
+22:00:01,522 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@7fb4f2a9 - Propagating OFF level on Logger[org.springframework.http] onto the JUL framework
+22:00:01,522 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@1b919693 - Propagating OFF level on Logger[org.springframework.http] onto the JUL framework
+22:00:01,522 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [org.springframework.web] to OFF
+22:00:01,522 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@7fb4f2a9 - Propagating OFF level on Logger[org.springframework.web] onto the JUL framework
+22:00:01,522 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@1b919693 - Propagating OFF level on Logger[org.springframework.web] onto the JUL framework
+22:00:01,522 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [org.springframework.core] to OFF
+22:00:01,522 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@7fb4f2a9 - Propagating OFF level on Logger[org.springframework.core] onto the JUL framework
+22:00:01,522 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@1b919693 - Propagating OFF level on Logger[org.springframework.core] onto the JUL framework
+22:00:01,522 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [org.apache.tomcat.util.net] to OFF
+22:00:01,522 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@7fb4f2a9 - Propagating OFF level on Logger[org.apache.tomcat.util.net] onto the JUL framework
+22:00:01,522 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@1b919693 - Propagating OFF level on Logger[org.apache.tomcat.util.net] onto the JUL framework
+22:00:01,522 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [metrics-logger] to INFO
+22:00:01,522 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@7fb4f2a9 - Propagating INFO level on Logger[metrics-logger] onto the JUL framework
+22:00:01,522 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@1b919693 - Propagating INFO level on Logger[metrics-logger] onto the JUL framework
+22:00:01,522 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [org.springframework.security.core.SpringSecurityCoreVersion] to OFF
+22:00:01,522 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@7fb4f2a9 - Propagating OFF level on Logger[org.springframework.security.core.SpringSecurityCoreVersion] onto the JUL framework
+22:00:01,522 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@1b919693 - Propagating OFF level on Logger[org.springframework.security.core.SpringSecurityCoreVersion] onto the JUL framework
+22:00:01,522 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [data-access-log] to OFF
+22:00:01,522 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@7fb4f2a9 - Propagating OFF level on Logger[data-access-log] onto the JUL framework
+22:00:01,522 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@1b919693 - Propagating OFF level on Logger[data-access-log] onto the JUL framework
+22:00:01,523 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - Processing appender named [esapi_log]
+22:00:01,523 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - About to instantiate appender of type [ch.qos.logback.core.rolling.RollingFileAppender]
+22:00:01,523 |-INFO in c.q.l.core.rolling.TimeBasedRollingPolicy@2113748097 - Will use gz compression
+22:00:01,523 |-INFO in c.q.l.core.rolling.TimeBasedRollingPolicy@2113748097 - Will use the pattern logs/takserver-esapi.%d{yyyy-MM-dd}.log for the active file
+22:00:01,524 |-INFO in c.q.l.core.rolling.DefaultTimeBasedFileNamingAndTriggeringPolicy - The date pattern is 'yyyy-MM-dd' from file name pattern 'logs/takserver-esapi.%d{yyyy-MM-dd}.log.gz'.
+22:00:01,525 |-INFO in c.q.l.core.rolling.DefaultTimeBasedFileNamingAndTriggeringPolicy - Roll-over at midnight.
+22:00:01,526 |-INFO in c.q.l.core.rolling.DefaultTimeBasedFileNamingAndTriggeringPolicy - Setting initial period to 2025-07-30T22:00:01.526Z
+22:00:01,527 |-INFO in ch.qos.logback.core.model.processor.ImplicitModelHandler - Assuming default type [ch.qos.logback.classic.encoder.PatternLayoutEncoder] for [encoder] property
+22:00:01,528 |-INFO in ch.qos.logback.core.rolling.RollingFileAppender[esapi_log] - Active log file name: logs/takserver-esapi.log
+22:00:01,528 |-INFO in ch.qos.logback.core.rolling.RollingFileAppender[esapi_log] - File property is set to [logs/takserver-esapi.log]
+22:00:01,528 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - Processing appender named [esapi_log_async]
+22:00:01,528 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - About to instantiate appender of type [ch.qos.logback.classic.AsyncAppender]
+22:00:01,528 |-INFO in ch.qos.logback.core.model.processor.AppenderRefModelHandler - Attaching appender named [esapi_log] to ch.qos.logback.classic.AsyncAppender[esapi_log_async]
+22:00:01,528 |-INFO in ch.qos.logback.classic.AsyncAppender[esapi_log_async] - Attaching appender named [esapi_log] to AsyncAppender.
+22:00:01,529 |-INFO in ch.qos.logback.classic.AsyncAppender[esapi_log_async] - Setting discardingThreshold to 51
+22:00:01,529 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting additivity of logger [IntrusionDetector] to false
+22:00:01,529 |-INFO in ch.qos.logback.core.model.processor.AppenderRefModelHandler - Attaching appender named [esapi_log_async] to Logger[IntrusionDetector]
+22:00:01,529 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - Processing appender named [application_log_async]
+22:00:01,529 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - About to instantiate appender of type [ch.qos.logback.classic.AsyncAppender]
+22:00:01,529 |-INFO in ch.qos.logback.core.model.processor.AppenderRefModelHandler - Attaching appender named [application_log] to ch.qos.logback.classic.AsyncAppender[application_log_async]
+22:00:01,529 |-INFO in ch.qos.logback.classic.AsyncAppender[application_log_async] - Attaching appender named [application_log] to AsyncAppender.
+22:00:01,529 |-INFO in ch.qos.logback.classic.AsyncAppender[application_log_async] - Setting discardingThreshold to 51
+22:00:01,536 |-INFO in ch.qos.logback.classic.model.processor.RootLoggerModelHandler - Setting level of ROOT logger to INFO
+22:00:01,536 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@7fb4f2a9 - Propagating INFO level on Logger[ROOT] onto the JUL framework
+22:00:01,536 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@1b919693 - Propagating INFO level on Logger[ROOT] onto the JUL framework
+22:00:01,536 |-INFO in ch.qos.logback.core.model.processor.AppenderRefModelHandler - Attaching appender named [application_log_async] to Logger[ROOT]
+22:00:01,536 |-INFO in ch.qos.logback.core.model.processor.AppenderRefModelHandler - Attaching appender named [audit_log_async] to Logger[ROOT]
+22:00:01,536 |-INFO in ch.qos.logback.core.model.processor.DefaultProcessor@2584b82d - End of configuration.
+22:00:01,537 |-INFO in org.springframework.boot.logging.logback.SpringBootJoranConfigurator@7bbc8656 - Registering current configuration as safe fallback point
+
+[22:00:01] REST protocols do not start on client node. To start the protocols on client node set '-DIGNITE_REST_START_ON_CLIENT=true' system property.
+[22:00:01] REST protocols do not start on client node. To start the protocols on client node set '-DIGNITE_REST_START_ON_CLIENT=true' system property.
+[22:00:04] Topology snapshot [ver=4, locNode=2ba0f57c, servers=1, clients=3, state=ACTIVE, CPUs=8, offheap=5.0GB, heap=12.0GB]
+[22:00:04]   ^-- Baseline [id=0, size=1, online=1, offline=0]
+[22:00:04] Security status [authentication=off, sandbox=off, tls/ssl=off]
+[22:00:04] Performance suggestions for grid  (fix if possible)
+[22:00:04] To disable, set -DIGNITE_PERFORMANCE_SUGGESTIONS_DISABLED=true
+[22:00:04]   ^-- Switch to the most recent 11 JVM version
+[22:00:04]   ^-- Set max direct memory size if getting 'OOME: Direct buffer memory' (add '-XX:MaxDirectMemorySize=<size>[g|G|m|M|k|K]' to JVM options)
+[22:00:04]   ^-- Speed up flushing of dirty pages by OS (alter vm.dirty_expire_centisecs parameter by setting to 500)
+[22:00:04]   ^-- Reduce pages swapping ratio (set vm.swappiness=10 or less)
+[22:00:04] Refer to this page for more performance suggestions: https://ignite.apache.org/docs/latest/perf-and-troubleshooting/memory-tuning
+[22:00:04] 
+[22:00:04] 
+[22:00:04] Ignite node started OK (id=63fb24e0)
+[22:00:04] Topology snapshot [ver=4, locNode=63fb24e0, servers=1, clients=3, state=ACTIVE, CPUs=8, offheap=5.0GB, heap=12.0GB]
+[22:00:04]   ^-- Baseline [id=0, size=1, online=1, offline=0]
+[22:00:04] Security status [authentication=off, sandbox=off, tls/ssl=off]
+[22:00:04] Performance suggestions for grid  (fix if possible)
+[22:00:04] To disable, set -DIGNITE_PERFORMANCE_SUGGESTIONS_DISABLED=true
+[22:00:04]   ^-- Switch to the most recent 11 JVM version
+[22:00:04]   ^-- Set max direct memory size if getting 'OOME: Direct buffer memory' (add '-XX:MaxDirectMemorySize=<size>[g|G|m|M|k|K]' to JVM options)
+[22:00:04]   ^-- Speed up flushing of dirty pages by OS (alter vm.dirty_expire_centisecs parameter by setting to 500)
+[22:00:04]   ^-- Reduce pages swapping ratio (set vm.swappiness=10 or less)
+[22:00:04] Refer to this page for more performance suggestions: https://ignite.apache.org/docs/latest/perf-and-troubleshooting/memory-tuning
+[22:00:04] 
+[22:00:04] 
+[22:00:04] Ignite node started OK (id=2ba0f57c)
+[22:00:04] Topology snapshot [ver=3, locNode=2ba0f57c, servers=1, clients=2, state=ACTIVE, CPUs=8, offheap=5.0GB, heap=11.0GB]
+[22:00:04]   ^-- Baseline [id=0, size=1, online=1, offline=0]
+[22:00:05] Topology snapshot [ver=5, locNode=63fb24e0, servers=1, clients=4, state=ACTIVE, CPUs=8, offheap=5.0GB, heap=13.0GB]
+[22:00:05]   ^-- Baseline [id=0, size=1, online=1, offline=0]
+[22:00:05] Topology snapshot [ver=5, locNode=2ba0f57c, servers=1, clients=4, state=ACTIVE, CPUs=8, offheap=5.0GB, heap=13.0GB]
+[22:00:05]   ^-- Baseline [id=0, size=1, online=1, offline=0]
+22:00:07,424 |-INFO in ch.qos.logback.core.joran.spi.ConfigurationWatchList@b0964b2 - URL [jar:file:/opt/tak/takserver-pm.jar!/BOOT-INF/classes!/logback-test.xml] is not of type file
+22:00:07,449 |-WARN in IfNestedWithinSecondPhaseElementSC - <if> elements cannot be nested within an <appender>, <logger> or <root> element
+22:00:07,449 |-WARN in IfNestedWithinSecondPhaseElementSC - See also http://logback.qos.ch/codes.html#nested_if_element
+22:00:07,449 |-WARN in IfNestedWithinSecondPhaseElementSC - Element <appender> at line 13 contains a nested <if> element at line 19
+22:00:07,450 |-INFO in ch.qos.logback.classic.model.processor.ConfigurationModelHandlerFull - Registering a new ReconfigureOnChangeTask ReconfigureOnChangeTask(born:1753912807450)
+22:00:07,450 |-INFO in ch.qos.logback.classic.model.processor.ConfigurationModelHandlerFull - Will scan for changes in [jar:file:/opt/tak/takserver-pm.jar!/BOOT-INF/classes!/logback-test.xml] 
+22:00:07,450 |-INFO in ch.qos.logback.classic.model.processor.ConfigurationModelHandlerFull - Setting ReconfigureOnChangeTask scanning period to 30 seconds
+22:00:07,494 |-INFO in ch.qos.logback.core.model.processor.conditional.IfModelHandler - Condition [false] evaluated to false on line 8
+22:00:07,495 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - Processing appender named [plugins_application_log]
+22:00:07,495 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - About to instantiate appender of type [ch.qos.logback.core.rolling.RollingFileAppender]
+22:00:07,496 |-INFO in c.q.l.core.rolling.TimeBasedRollingPolicy@1223144402 - Will use gz compression
+22:00:07,496 |-INFO in c.q.l.core.rolling.TimeBasedRollingPolicy@1223144402 - Will use the pattern logs/takserver-plugins.%d{yyyy-MM-dd}.log for the active file
+22:00:07,497 |-INFO in c.q.l.core.rolling.DefaultTimeBasedFileNamingAndTriggeringPolicy - The date pattern is 'yyyy-MM-dd' from file name pattern 'logs/takserver-plugins.%d{yyyy-MM-dd}.log.gz'.
+22:00:07,497 |-INFO in c.q.l.core.rolling.DefaultTimeBasedFileNamingAndTriggeringPolicy - Roll-over at midnight.
+22:00:07,497 |-INFO in c.q.l.core.rolling.DefaultTimeBasedFileNamingAndTriggeringPolicy - Setting initial period to 2025-07-30T21:59:59.040Z
+22:00:07,534 |-INFO in ch.qos.logback.core.model.processor.conditional.IfModelHandler - Condition [false] evaluated to false on line 19
+22:00:07,535 |-INFO in ch.qos.logback.core.model.processor.ImplicitModelHandler - Assuming default type [ch.qos.logback.classic.encoder.PatternLayoutEncoder] for [encoder] property
+22:00:07,537 |-INFO in ch.qos.logback.core.rolling.RollingFileAppender[plugins_application_log] - Active log file name: logs/takserver-plugins.log
+22:00:07,537 |-INFO in ch.qos.logback.core.rolling.RollingFileAppender[plugins_application_log] - File property is set to [logs/takserver-plugins.log]
+22:00:07,538 |-INFO in ch.qos.logback.classic.model.processor.RootLoggerModelHandler - Setting level of ROOT logger to INFO
+22:00:07,540 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@7f4037ed - Propagating INFO level on Logger[ROOT] onto the JUL framework
+22:00:07,541 |-INFO in ch.qos.logback.core.model.processor.AppenderRefModelHandler - Attaching appender named [plugins_application_log] to Logger[ROOT]
+22:00:07,541 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - Processing appender named [console]
+22:00:07,541 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - About to instantiate appender of type [ch.qos.logback.core.ConsoleAppender]
+22:00:07,542 |-INFO in ch.qos.logback.core.model.processor.ImplicitModelHandler - Assuming default type [ch.qos.logback.classic.encoder.PatternLayoutEncoder] for [encoder] property
+22:00:07,544 |-INFO in ch.qos.logback.classic.model.processor.RootLoggerModelHandler - Setting level of ROOT logger to INFO
+22:00:07,544 |-INFO in ch.qos.logback.core.model.processor.AppenderRefModelHandler - Attaching appender named [console] to Logger[ROOT]
+22:00:07,544 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [org.apache.ignite] to ERROR
+22:00:07,544 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@7f4037ed - Propagating ERROR level on Logger[org.apache.ignite] onto the JUL framework
+22:00:07,544 |-INFO in ch.qos.logback.core.model.processor.DefaultProcessor@24e8de5c - End of configuration.
+22:00:07,544 |-INFO in org.springframework.boot.logging.logback.SpringBootJoranConfigurator@64040287 - Registering current configuration as safe fallback point
+
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::               (v3.1.12)
+
+22:00:07,554 |-INFO in ch.qos.logback.core.joran.spi.ConfigurationWatchList@75504cef - URL [jar:file:/opt/tak/takserver-retention.jar!/BOOT-INF/classes!/logback.xml] is not of type file
+22:00:07,581 |-WARN in IfNestedWithinSecondPhaseElementSC - <if> elements cannot be nested within an <appender>, <logger> or <root> element
+22:00:07,581 |-WARN in IfNestedWithinSecondPhaseElementSC - See also http://logback.qos.ch/codes.html#nested_if_element
+22:00:07,581 |-WARN in IfNestedWithinSecondPhaseElementSC - Element <appender> at line 13 contains a nested <if> element at line 19
+22:00:07,581 |-WARN in IfNestedWithinSecondPhaseElementSC - Element <appender> at line 42 contains a nested <if> element at line 43
+22:00:07,582 |-INFO in ch.qos.logback.classic.model.processor.ConfigurationModelHandlerFull - Registering a new ReconfigureOnChangeTask ReconfigureOnChangeTask(born:1753912807582)
+22:00:07,582 |-INFO in ch.qos.logback.classic.model.processor.ConfigurationModelHandlerFull - Will scan for changes in [jar:file:/opt/tak/takserver-retention.jar!/BOOT-INF/classes!/logback.xml] 
+22:00:07,582 |-INFO in ch.qos.logback.classic.model.processor.ConfigurationModelHandlerFull - Setting ReconfigureOnChangeTask scanning period to 30 seconds
+22:00:07,645 |-INFO in ch.qos.logback.core.model.processor.conditional.IfModelHandler - Condition [false] evaluated to false on line 8
+22:00:07,646 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - Processing appender named [retention_application_log]
+22:00:07,646 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - About to instantiate appender of type [ch.qos.logback.core.rolling.RollingFileAppender]
+22:00:07,648 |-INFO in c.q.l.core.rolling.TimeBasedRollingPolicy@1821010113 - Will use gz compression
+22:00:07,648 |-INFO in c.q.l.core.rolling.TimeBasedRollingPolicy@1821010113 - Will use the pattern logs/takserver-retention.%d{yyyy-MM-dd}.log for the active file
+22:00:07,649 |-INFO in c.q.l.core.rolling.DefaultTimeBasedFileNamingAndTriggeringPolicy - The date pattern is 'yyyy-MM-dd' from file name pattern 'logs/takserver-retention.%d{yyyy-MM-dd}.log.gz'.
+22:00:07,649 |-INFO in c.q.l.core.rolling.DefaultTimeBasedFileNamingAndTriggeringPolicy - Roll-over at midnight.
+22:00:07,649 |-INFO in c.q.l.core.rolling.DefaultTimeBasedFileNamingAndTriggeringPolicy - Setting initial period to 2025-07-30T21:59:58.748Z
+22:00:07,656 |-INFO in ch.qos.logback.core.model.processor.conditional.IfModelHandler - Condition [false] evaluated to false on line 19
+22:00:07,657 |-INFO in ch.qos.logback.core.model.processor.ImplicitModelHandler - Assuming default type [ch.qos.logback.classic.encoder.PatternLayoutEncoder] for [encoder] property
+22:00:07,672 |-INFO in ch.qos.logback.core.rolling.RollingFileAppender[retention_application_log] - Active log file name: logs/takserver-retention.log
+22:00:07,672 |-INFO in ch.qos.logback.core.rolling.RollingFileAppender[retention_application_log] - File property is set to [logs/takserver-retention.log]
+22:00:07,672 |-INFO in ch.qos.logback.classic.model.processor.RootLoggerModelHandler - Setting level of ROOT logger to INFO
+22:00:07,674 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@56193c7d - Propagating INFO level on Logger[ROOT] onto the JUL framework
+22:00:07,674 |-INFO in ch.qos.logback.core.model.processor.AppenderRefModelHandler - Attaching appender named [retention_application_log] to Logger[ROOT]
+22:00:07,674 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - Processing appender named [console]
+22:00:07,674 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - About to instantiate appender of type [ch.qos.logback.core.ConsoleAppender]
+22:00:07,688 |-INFO in ch.qos.logback.core.model.processor.conditional.IfModelHandler - Condition [false] evaluated to false on line 43
+22:00:07,691 |-INFO in ch.qos.logback.core.model.processor.ImplicitModelHandler - Assuming default type [ch.qos.logback.classic.encoder.PatternLayoutEncoder] for [encoder] property
+22:00:07,693 |-INFO in ch.qos.logback.classic.model.processor.RootLoggerModelHandler - Setting level of ROOT logger to INFO
+22:00:07,693 |-INFO in ch.qos.logback.core.model.processor.AppenderRefModelHandler - Attaching appender named [console] to Logger[ROOT]
+22:00:07,693 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [org.apache.ignite] to ERROR
+22:00:07,693 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@56193c7d - Propagating ERROR level on Logger[org.apache.ignite] onto the JUL framework
+22:00:07,693 |-INFO in ch.qos.logback.core.model.processor.DefaultProcessor@28c88600 - End of configuration.
+22:00:07,693 |-INFO in org.springframework.boot.logging.logback.SpringBootJoranConfigurator@5f8890c2 - Registering current configuration as safe fallback point
+
+2025-07-30-22:00:07.698 [main] t.s.plugins.service.PluginService - Starting PluginService v5.2-RELEASE-43 using Java 17.0.13 with PID 15 (/opt/tak/takserver-pm.jar started by tak in /opt/tak)
+2025-07-30-22:00:07.702 [main] t.s.plugins.service.PluginService - No active profile set, falling back to 1 default profile: "default"
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::               (v3.1.12)
+
+2025-07-30-22:00:07.826 [main] INFO t.s.retention.RetentionApplication - Starting RetentionApplication v5.2-RELEASE-43 using Java 17.0.13 with PID 14 (/opt/tak/takserver-retention.jar started by tak in /opt/tak)
+2025-07-30-22:00:07.829 [main] INFO t.s.retention.RetentionApplication - The following 1 profile is active: "retention"
+2025-07-30-22:00:08.184 [main] INFO t.s.r.c.YamlPropertySourceFactory - LOADING YAML PROPERTIES Name mission-store loadedProperties = {missionArchiveStoreEntries=}
+2025-07-30-22:00:08.200 [main] INFO t.s.r.c.YamlPropertySourceFactory - LOADING YAML PROPERTIES Name cron-sched loadedProperties = {cronExpression=-}
+2025-07-30-22:00:08.220 [main] INFO t.s.r.c.YamlPropertySourceFactory - LOADING YAML PROPERTIES Name retention-policy loadedProperties = {dataRetentionMap.cot=, dataRetentionMap.geochat=, dataRetentionMap.missionpackages=, dataRetentionMap.missions=, dataRetentionMap.files=}
+2025-07-30-22:00:08.222 [main] INFO t.s.r.c.YamlPropertySourceFactory - LOADING YAML PROPERTIES Name mission-archive-cron-sched loadedProperties = {archiveMissionByNoContentActivity=false, removeFromArchiveAfterDays=1065.0, timeToArchiveAfterNoActivityDays=365, archiveMissionByNoSubscriptionActivity=false, missionCronExpression=-}
+21:59:58,779 |-INFO in ch.qos.logback.classic.LoggerContext[default] - This is logback-classic version 1.5.6
+21:59:58,791 |-INFO in ch.qos.logback.classic.util.ContextInitializer@25d958c6 - Here is a list of configurators discovered as a service, by rank: 
+21:59:58,791 |-INFO in ch.qos.logback.classic.util.ContextInitializer@25d958c6 -   org.springframework.boot.logging.logback.RootLogLevelConfigurator
+21:59:58,791 |-INFO in ch.qos.logback.classic.util.ContextInitializer@25d958c6 - They will be invoked in order until ExecutionStatus.DO_NOT_INVOKE_NEXT_IF_ANY is returned.
+21:59:58,791 |-INFO in ch.qos.logback.classic.util.ContextInitializer@25d958c6 - Constructed configurator of type class org.springframework.boot.logging.logback.RootLogLevelConfigurator
+21:59:58,812 |-INFO in ch.qos.logback.classic.util.ContextInitializer@25d958c6 - org.springframework.boot.logging.logback.RootLogLevelConfigurator.configure() call lasted 3 milliseconds. ExecutionStatus=INVOKE_NEXT_IF_ANY
+21:59:58,812 |-INFO in ch.qos.logback.classic.util.ContextInitializer@25d958c6 - Trying to configure with ch.qos.logback.classic.joran.SerializedModelConfigurator
+21:59:58,815 |-INFO in ch.qos.logback.classic.util.ContextInitializer@25d958c6 - Constructed configurator of type class ch.qos.logback.classic.joran.SerializedModelConfigurator
+21:59:58,830 |-INFO in ch.qos.logback.classic.LoggerContext[default] - Could NOT find resource [logback-test.scmo]
+21:59:58,834 |-INFO in ch.qos.logback.classic.LoggerContext[default] - Could NOT find resource [logback.scmo]
+21:59:58,834 |-INFO in ch.qos.logback.classic.util.ContextInitializer@25d958c6 - ch.qos.logback.classic.joran.SerializedModelConfigurator.configure() call lasted 19 milliseconds. ExecutionStatus=INVOKE_NEXT_IF_ANY
+21:59:58,834 |-INFO in ch.qos.logback.classic.util.ContextInitializer@25d958c6 - Trying to configure with ch.qos.logback.classic.util.DefaultJoranConfigurator
+21:59:58,835 |-INFO in ch.qos.logback.classic.util.ContextInitializer@25d958c6 - Constructed configurator of type class ch.qos.logback.classic.util.DefaultJoranConfigurator
+21:59:58,837 |-INFO in ch.qos.logback.classic.LoggerContext[default] - Could NOT find resource [logback-test.xml]
+21:59:58,838 |-INFO in ch.qos.logback.classic.LoggerContext[default] - Could NOT find resource [logback.xml]
+21:59:58,838 |-INFO in ch.qos.logback.classic.util.ContextInitializer@25d958c6 - ch.qos.logback.classic.util.DefaultJoranConfigurator.configure() call lasted 3 milliseconds. ExecutionStatus=INVOKE_NEXT_IF_ANY
+21:59:58,838 |-INFO in ch.qos.logback.classic.util.ContextInitializer@25d958c6 - Trying to configure with ch.qos.logback.classic.BasicConfigurator
+21:59:58,847 |-INFO in ch.qos.logback.classic.util.ContextInitializer@25d958c6 - Constructed configurator of type class ch.qos.logback.classic.BasicConfigurator
+21:59:58,847 |-INFO in ch.qos.logback.classic.BasicConfigurator@4482469c - Setting up default configuration.
+21:59:58,890 |-INFO in ch.qos.logback.classic.util.ContextInitializer@25d958c6 - ch.qos.logback.classic.BasicConfigurator.configure() call lasted 43 milliseconds. ExecutionStatus=NEUTRAL
+22:00:07,796 |-INFO in ch.qos.logback.core.joran.spi.ConfigurationWatchList@3703bf3c - URL [jar:file:/opt/tak/takserver.war!/WEB-INF/classes!/logback-spring.xml] is not of type file
+22:00:07,908 |-WARN in ch.qos.logback.classic.joran.action.LevelAction - <level> element is deprecated. Near [level] on line 212
+22:00:07,908 |-WARN in ch.qos.logback.classic.joran.action.LevelAction - Please use "level" attribute within <logger> or <root> elements instead.
+22:00:07,908 |-WARN in ch.qos.logback.classic.joran.action.LevelAction - <level> element is deprecated. Near [level] on line 216
+22:00:07,908 |-WARN in ch.qos.logback.classic.joran.action.LevelAction - Please use "level" attribute within <logger> or <root> elements instead.
+22:00:07,912 |-WARN in IfNestedWithinSecondPhaseElementSC - <if> elements cannot be nested within an <appender>, <logger> or <root> element
+22:00:07,912 |-WARN in IfNestedWithinSecondPhaseElementSC - See also http://logback.qos.ch/codes.html#nested_if_element
+22:00:07,923 |-WARN in IfNestedWithinSecondPhaseElementSC - Element <appender> at line 23 contains a nested <if> element at line 30
+22:00:07,923 |-WARN in IfNestedWithinSecondPhaseElementSC - Element <appender> at line 53 contains a nested <if> element at line 60
+22:00:07,923 |-WARN in IfNestedWithinSecondPhaseElementSC - Element <appender> at line 80 contains a nested <if> element at line 87
+22:00:07,923 |-WARN in IfNestedWithinSecondPhaseElementSC - Element <appender> at line 109 contains a nested <if> element at line 116
+22:00:07,923 |-WARN in IfNestedWithinSecondPhaseElementSC - Element <appender> at line 138 contains a nested <if> element at line 145
+22:00:07,923 |-WARN in IfNestedWithinSecondPhaseElementSC - Element <appender> at line 167 contains a nested <if> element at line 176
+22:00:08,019 |-INFO in ch.qos.logback.classic.model.processor.ConfigurationModelHandlerFull - Registering a new ReconfigureOnChangeTask ReconfigureOnChangeTask(born:1753912808017)
+22:00:08,019 |-INFO in ch.qos.logback.classic.model.processor.ConfigurationModelHandlerFull - Will scan for changes in [jar:file:/opt/tak/takserver.war!/WEB-INF/classes!/logback-spring.xml] 
+22:00:08,020 |-INFO in ch.qos.logback.classic.model.processor.ConfigurationModelHandlerFull - Setting ReconfigureOnChangeTask scanning period to 30 seconds
+22:00:08,021 |-INFO in ch.qos.logback.core.joran.util.ConfigurationWatchListUtil@34cf5a97 - Adding [jar:file:/opt/tak/takserver.war!/WEB-INF/lib/spring-boot-3.1.12.jar!/org/springframework/boot/logging/logback/defaults.xml] to configuration watch list.
+22:00:08,021 |-INFO in ch.qos.logback.core.joran.spi.ConfigurationWatchList@3703bf3c - URL [jar:file:/opt/tak/takserver.war!/WEB-INF/lib/spring-boot-3.1.12.jar!/org/springframework/boot/logging/logback/defaults.xml] is not of type file
+22:00:08,032 |-INFO in ch.qos.logback.core.joran.action.ConversionRuleAction - registering conversion word clr with class [org.springframework.boot.logging.logback.ColorConverter]
+22:00:08,032 |-INFO in ch.qos.logback.core.joran.action.ConversionRuleAction - registering conversion word wex with class [org.springframework.boot.logging.logback.WhitespaceThrowableProxyConverter]
+22:00:08,032 |-INFO in ch.qos.logback.core.joran.action.ConversionRuleAction - registering conversion word wEx with class [org.springframework.boot.logging.logback.ExtendedWhitespaceThrowableProxyConverter]
+22:00:08,035 |-INFO in ch.qos.logback.classic.model.processor.LoggerContextListenerModelHandler - Adding LoggerContextListener of type [ch.qos.logback.classic.jul.LevelChangePropagator] to the object stack
+22:00:08,037 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@5b3f3ba0 - Propagating DEBUG level on Logger[ROOT] onto the JUL framework
+22:00:08,037 |-INFO in ch.qos.logback.classic.model.processor.LoggerContextListenerModelHandler - Starting LoggerContextListener
+22:00:08,293 |-INFO in ch.qos.logback.core.model.processor.conditional.IfModelHandler - Condition [false] evaluated to false on line 11
+22:00:08,334 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [org.apache.catalina.startup.DigesterFactory] to ERROR
+22:00:08,334 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@ddf20fd - Propagating ERROR level on Logger[org.apache.catalina.startup.DigesterFactory] onto the JUL framework
+22:00:08,334 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@5b3f3ba0 - Propagating ERROR level on Logger[org.apache.catalina.startup.DigesterFactory] onto the JUL framework
+22:00:08,334 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [org.apache.catalina.util.LifecycleBase] to ERROR
+22:00:08,334 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@ddf20fd - Propagating ERROR level on Logger[org.apache.catalina.util.LifecycleBase] onto the JUL framework
+22:00:08,335 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@5b3f3ba0 - Propagating ERROR level on Logger[org.apache.catalina.util.LifecycleBase] onto the JUL framework
+22:00:08,335 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [org.apache.coyote.http11.Http11NioProtocol] to WARN
+22:00:08,335 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@ddf20fd - Propagating WARN level on Logger[org.apache.coyote.http11.Http11NioProtocol] onto the JUL framework
+22:00:08,335 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@5b3f3ba0 - Propagating WARN level on Logger[org.apache.coyote.http11.Http11NioProtocol] onto the JUL framework
+22:00:08,335 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [org.apache.sshd.common.util.SecurityUtils] to WARN
+22:00:08,336 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@ddf20fd - Propagating WARN level on Logger[org.apache.sshd.common.util.SecurityUtils] onto the JUL framework
+22:00:08,336 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@5b3f3ba0 - Propagating WARN level on Logger[org.apache.sshd.common.util.SecurityUtils] onto the JUL framework
+22:00:08,336 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [org.apache.tomcat.util.net.NioSelectorPool] to WARN
+22:00:08,336 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@ddf20fd - Propagating WARN level on Logger[org.apache.tomcat.util.net.NioSelectorPool] onto the JUL framework
+22:00:08,336 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@5b3f3ba0 - Propagating WARN level on Logger[org.apache.tomcat.util.net.NioSelectorPool] onto the JUL framework
+22:00:08,336 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [org.eclipse.jetty.util.component.AbstractLifeCycle] to ERROR
+22:00:08,336 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@ddf20fd - Propagating ERROR level on Logger[org.eclipse.jetty.util.component.AbstractLifeCycle] onto the JUL framework
+22:00:08,339 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@5b3f3ba0 - Propagating ERROR level on Logger[org.eclipse.jetty.util.component.AbstractLifeCycle] onto the JUL framework
+22:00:08,339 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [org.hibernate.validator.internal.util.Version] to WARN
+22:00:08,339 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@ddf20fd - Propagating WARN level on Logger[org.hibernate.validator.internal.util.Version] onto the JUL framework
+22:00:08,339 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@5b3f3ba0 - Propagating WARN level on Logger[org.hibernate.validator.internal.util.Version] onto the JUL framework
+22:00:08,339 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [org.springframework.boot.actuate.endpoint.jmx] to WARN
+22:00:08,339 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@ddf20fd - Propagating WARN level on Logger[org.springframework.boot.actuate.endpoint.jmx] onto the JUL framework
+22:00:08,339 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@5b3f3ba0 - Propagating WARN level on Logger[org.springframework.boot.actuate.endpoint.jmx] onto the JUL framework
+22:00:08,340 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - Processing appender named [application_log]
+22:00:08,340 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - About to instantiate appender of type [ch.qos.logback.core.rolling.RollingFileAppender]
+22:00:08,375 |-INFO in c.q.l.core.rolling.TimeBasedRollingPolicy@663716901 - Will use gz compression
+22:00:08,377 |-INFO in c.q.l.core.rolling.TimeBasedRollingPolicy@663716901 - Will use the pattern logs/takserver-messaging.%d{yyyy-MM-dd}.log for the active file
+22:00:08,403 |-INFO in c.q.l.core.rolling.DefaultTimeBasedFileNamingAndTriggeringPolicy - The date pattern is 'yyyy-MM-dd' from file name pattern 'logs/takserver-messaging.%d{yyyy-MM-dd}.log.gz'.
+22:00:08,403 |-INFO in c.q.l.core.rolling.DefaultTimeBasedFileNamingAndTriggeringPolicy - Roll-over at midnight.
+22:00:08,406 |-INFO in c.q.l.core.rolling.DefaultTimeBasedFileNamingAndTriggeringPolicy - Setting initial period to 2025-07-30T22:00:08.405Z
+22:00:08,437 |-INFO in ch.qos.logback.core.model.processor.conditional.IfModelHandler - Condition [false] evaluated to false on line 116
+22:00:08,441 |-INFO in ch.qos.logback.core.model.processor.ImplicitModelHandler - Assuming default type [ch.qos.logback.classic.encoder.PatternLayoutEncoder] for [encoder] property
+22:00:08,469 |-INFO in ch.qos.logback.core.rolling.RollingFileAppender[application_log] - Active log file name: logs/takserver-messaging.log
+22:00:08,469 |-INFO in ch.qos.logback.core.rolling.RollingFileAppender[application_log] - File property is set to [logs/takserver-messaging.log]
+22:00:08,470 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - Processing appender named [audit_log]
+22:00:08,470 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - About to instantiate appender of type [ch.qos.logback.core.rolling.RollingFileAppender]
+22:00:08,472 |-INFO in c.q.l.core.rolling.TimeBasedRollingPolicy@1767532961 - Will use gz compression
+22:00:08,472 |-INFO in c.q.l.core.rolling.TimeBasedRollingPolicy@1767532961 - Will use the pattern logs/takserver-db-audit.%d{yyyy-MM-dd-HH}.log for the active file
+22:00:08,476 |-INFO in c.q.l.core.rolling.DefaultTimeBasedFileNamingAndTriggeringPolicy - The date pattern is 'yyyy-MM-dd-HH' from file name pattern 'logs/takserver-db-audit.%d{yyyy-MM-dd-HH}.log.gz'.
+22:00:08,476 |-INFO in c.q.l.core.rolling.DefaultTimeBasedFileNamingAndTriggeringPolicy - Roll-over at the top of every hour.
+22:00:08,476 |-INFO in c.q.l.core.rolling.DefaultTimeBasedFileNamingAndTriggeringPolicy - Setting initial period to 2025-07-30T22:00:01.504Z
+22:00:08,511 |-INFO in ch.qos.logback.core.model.processor.conditional.IfModelHandler - Condition [false] evaluated to false on line 176
+22:00:08,511 |-INFO in ch.qos.logback.core.model.processor.ImplicitModelHandler - Assuming default type [ch.qos.logback.classic.encoder.PatternLayoutEncoder] for [encoder] property
+22:00:08,523 |-INFO in ch.qos.logback.core.rolling.RollingFileAppender[audit_log] - Active log file name: logs/takserver-db-audit.log
+22:00:08,523 |-INFO in ch.qos.logback.core.rolling.RollingFileAppender[audit_log] - File property is set to [logs/takserver-db-audit.log]
+22:00:08,523 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - Processing appender named [audit_log_async]
+22:00:08,523 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - About to instantiate appender of type [ch.qos.logback.classic.AsyncAppender]
+22:00:08,528 |-INFO in ch.qos.logback.core.model.processor.AppenderRefModelHandler - Attaching appender named [audit_log] to ch.qos.logback.classic.AsyncAppender[audit_log_async]
+22:00:08,529 |-INFO in ch.qos.logback.classic.AsyncAppender[audit_log_async] - Attaching appender named [audit_log] to AsyncAppender.
+22:00:08,529 |-INFO in ch.qos.logback.classic.AsyncAppender[audit_log_async] - Setting discardingThreshold to 51
+22:00:08,530 |-WARN in ch.qos.logback.core.model.processor.AppenderModelHandler - Appender named [console] not referenced. Skipping further processing.
+22:00:08,530 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - Processing appender named [hibernate_audit_log]
+22:00:08,530 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - About to instantiate appender of type [com.bbn.marti.logging.DelegatingAuditLogAppender]
+22:00:08,530 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting additivity of logger [org.hibernate.SQL] to false
+22:00:08,530 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@ddf20fd - Propagating INFO level on Logger[org.hibernate.SQL] onto the JUL framework
+22:00:08,530 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@5b3f3ba0 - Propagating INFO level on Logger[org.hibernate.SQL] onto the JUL framework
+22:00:08,530 |-INFO in ch.qos.logback.classic.model.processor.LevelModelHandler - org.hibernate.SQL level set to INFO
+22:00:08,530 |-INFO in ch.qos.logback.core.model.processor.AppenderRefModelHandler - Attaching appender named [hibernate_audit_log] to Logger[org.hibernate.SQL]
+22:00:08,531 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting additivity of logger [org.hibernate.type] to false
+22:00:08,531 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@ddf20fd - Propagating INFO level on Logger[org.hibernate.type] onto the JUL framework
+22:00:08,531 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@5b3f3ba0 - Propagating INFO level on Logger[org.hibernate.type] onto the JUL framework
+22:00:08,531 |-INFO in ch.qos.logback.classic.model.processor.LevelModelHandler - org.hibernate.type level set to INFO
+22:00:08,531 |-INFO in ch.qos.logback.core.model.processor.AppenderRefModelHandler - Attaching appender named [hibernate_audit_log] to Logger[org.hibernate.type]
+22:00:08,531 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [org.hibernate.engine.jdbc.spi.SqlExceptionHelper] to OFF
+22:00:08,531 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@ddf20fd - Propagating OFF level on Logger[org.hibernate.engine.jdbc.spi.SqlExceptionHelper] onto the JUL framework
+22:00:08,531 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@5b3f3ba0 - Propagating OFF level on Logger[org.hibernate.engine.jdbc.spi.SqlExceptionHelper] onto the JUL framework
+22:00:08,531 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [org.springframework.web.socket.config.WebSocketMessageBrokerStats] to OFF
+22:00:08,531 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@ddf20fd - Propagating OFF level on Logger[org.springframework.web.socket.config.WebSocketMessageBrokerStats] onto the JUL framework
+22:00:08,531 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@5b3f3ba0 - Propagating OFF level on Logger[org.springframework.web.socket.config.WebSocketMessageBrokerStats] onto the JUL framework
+22:00:08,531 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [tak.server.ServerConfiguration] to INFO
+22:00:08,531 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@ddf20fd - Propagating INFO level on Logger[tak.server.ServerConfiguration] onto the JUL framework
+22:00:08,531 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@5b3f3ba0 - Propagating INFO level on Logger[tak.server.ServerConfiguration] onto the JUL framework
+22:00:08,531 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [org.springframework] to WARN
+22:00:08,531 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@ddf20fd - Propagating WARN level on Logger[org.springframework] onto the JUL framework
+22:00:08,531 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@5b3f3ba0 - Propagating WARN level on Logger[org.springframework] onto the JUL framework
+22:00:08,531 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [org.apache] to WARN
+22:00:08,531 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@ddf20fd - Propagating WARN level on Logger[org.apache] onto the JUL framework
+22:00:08,531 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@5b3f3ba0 - Propagating WARN level on Logger[org.apache] onto the JUL framework
+22:00:08,531 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [org.hibernate] to WARN
+22:00:08,531 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@ddf20fd - Propagating WARN level on Logger[org.hibernate] onto the JUL framework
+22:00:08,531 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@5b3f3ba0 - Propagating WARN level on Logger[org.hibernate] onto the JUL framework
+22:00:08,531 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [com.zaxxer] to WARN
+22:00:08,531 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@ddf20fd - Propagating WARN level on Logger[com.zaxxer] onto the JUL framework
+22:00:08,531 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@5b3f3ba0 - Propagating WARN level on Logger[com.zaxxer] onto the JUL framework
+22:00:08,531 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [org.springframework.boot.web.embedded.tomcat.TomcatWebServer] to INFO
+22:00:08,531 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@ddf20fd - Propagating INFO level on Logger[org.springframework.boot.web.embedded.tomcat.TomcatWebServer] onto the JUL framework
+22:00:08,531 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@5b3f3ba0 - Propagating INFO level on Logger[org.springframework.boot.web.embedded.tomcat.TomcatWebServer] onto the JUL framework
+22:00:08,531 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [org.springframework.security.config.http.FilterInvocationSecurityMetadataSourceParser] to OFF
+22:00:08,531 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@ddf20fd - Propagating OFF level on Logger[org.springframework.security.config.http.FilterInvocationSecurityMetadataSourceParser] onto the JUL framework
+22:00:08,531 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@5b3f3ba0 - Propagating OFF level on Logger[org.springframework.security.config.http.FilterInvocationSecurityMetadataSourceParser] onto the JUL framework
+22:00:08,531 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [org.springframework.boot.autoconfigure.orm.jpa] to OFF
+22:00:08,531 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@ddf20fd - Propagating OFF level on Logger[org.springframework.boot.autoconfigure.orm.jpa] onto the JUL framework
+22:00:08,531 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@5b3f3ba0 - Propagating OFF level on Logger[org.springframework.boot.autoconfigure.orm.jpa] onto the JUL framework
+22:00:08,531 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [org.springframework.boot.actuate.endpoint.EndpointId] to OFF
+22:00:08,531 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@ddf20fd - Propagating OFF level on Logger[org.springframework.boot.actuate.endpoint.EndpointId] onto the JUL framework
+22:00:08,532 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@5b3f3ba0 - Propagating OFF level on Logger[org.springframework.boot.actuate.endpoint.EndpointId] onto the JUL framework
+22:00:08,532 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [springfox] to OFF
+22:00:08,532 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@ddf20fd - Propagating OFF level on Logger[springfox] onto the JUL framework
+22:00:08,532 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@5b3f3ba0 - Propagating OFF level on Logger[springfox] onto the JUL framework
+22:00:08,532 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [com.bbn.marti.sync.MissionPackageUploadServlet] to WARN
+22:00:08,532 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@ddf20fd - Propagating WARN level on Logger[com.bbn.marti.sync.MissionPackageUploadServlet] onto the JUL framework
+22:00:08,532 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@5b3f3ba0 - Propagating WARN level on Logger[com.bbn.marti.sync.MissionPackageUploadServlet] onto the JUL framework
+22:00:08,532 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [org.apache.tomcat.util.net.NioEndpoint] to OFF
+22:00:08,532 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@ddf20fd - Propagating OFF level on Logger[org.apache.tomcat.util.net.NioEndpoint] onto the JUL framework
+22:00:08,532 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@5b3f3ba0 - Propagating OFF level on Logger[org.apache.tomcat.util.net.NioEndpoint] onto the JUL framework
+22:00:08,532 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [io.grpc.internal.SerializingExecutor] to OFF
+22:00:08,532 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@ddf20fd - Propagating OFF level on Logger[io.grpc.internal.SerializingExecutor] onto the JUL framework
+22:00:08,532 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@5b3f3ba0 - Propagating OFF level on Logger[io.grpc.internal.SerializingExecutor] onto the JUL framework
+22:00:08,532 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [org.apache.ignite] to ERROR
+22:00:08,532 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@ddf20fd - Propagating ERROR level on Logger[org.apache.ignite] onto the JUL framework
+22:00:08,532 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@5b3f3ba0 - Propagating ERROR level on Logger[org.apache.ignite] onto the JUL framework
+22:00:08,532 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [org.springframework.http] to OFF
+22:00:08,532 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@ddf20fd - Propagating OFF level on Logger[org.springframework.http] onto the JUL framework
+22:00:08,532 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@5b3f3ba0 - Propagating OFF level on Logger[org.springframework.http] onto the JUL framework
+22:00:08,532 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [org.springframework.web] to OFF
+22:00:08,532 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@ddf20fd - Propagating OFF level on Logger[org.springframework.web] onto the JUL framework
+22:00:08,532 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@5b3f3ba0 - Propagating OFF level on Logger[org.springframework.web] onto the JUL framework
+22:00:08,532 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [org.springframework.core] to OFF
+22:00:08,532 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@ddf20fd - Propagating OFF level on Logger[org.springframework.core] onto the JUL framework
+22:00:08,532 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@5b3f3ba0 - Propagating OFF level on Logger[org.springframework.core] onto the JUL framework
+22:00:08,532 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [org.apache.tomcat.util.net] to OFF
+22:00:08,532 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@ddf20fd - Propagating OFF level on Logger[org.apache.tomcat.util.net] onto the JUL framework
+22:00:08,532 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@5b3f3ba0 - Propagating OFF level on Logger[org.apache.tomcat.util.net] onto the JUL framework
+22:00:08,532 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [metrics-logger] to INFO
+22:00:08,532 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@ddf20fd - Propagating INFO level on Logger[metrics-logger] onto the JUL framework
+22:00:08,532 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@5b3f3ba0 - Propagating INFO level on Logger[metrics-logger] onto the JUL framework
+22:00:08,532 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [org.springframework.security.core.SpringSecurityCoreVersion] to OFF
+22:00:08,532 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@ddf20fd - Propagating OFF level on Logger[org.springframework.security.core.SpringSecurityCoreVersion] onto the JUL framework
+22:00:08,532 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@5b3f3ba0 - Propagating OFF level on Logger[org.springframework.security.core.SpringSecurityCoreVersion] onto the JUL framework
+22:00:08,532 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [data-access-log] to OFF
+22:00:08,532 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@ddf20fd - Propagating OFF level on Logger[data-access-log] onto the JUL framework
+22:00:08,532 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@5b3f3ba0 - Propagating OFF level on Logger[data-access-log] onto the JUL framework
+22:00:08,532 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - Processing appender named [esapi_log]
+22:00:08,532 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - About to instantiate appender of type [ch.qos.logback.core.rolling.RollingFileAppender]
+22:00:08,533 |-INFO in c.q.l.core.rolling.TimeBasedRollingPolicy@1260043537 - Will use gz compression
+22:00:08,533 |-INFO in c.q.l.core.rolling.TimeBasedRollingPolicy@1260043537 - Will use the pattern logs/takserver-esapi.%d{yyyy-MM-dd}.log for the active file
+22:00:08,533 |-INFO in c.q.l.core.rolling.DefaultTimeBasedFileNamingAndTriggeringPolicy - The date pattern is 'yyyy-MM-dd' from file name pattern 'logs/takserver-esapi.%d{yyyy-MM-dd}.log.gz'.
+22:00:08,533 |-INFO in c.q.l.core.rolling.DefaultTimeBasedFileNamingAndTriggeringPolicy - Roll-over at midnight.
+22:00:08,534 |-INFO in c.q.l.core.rolling.DefaultTimeBasedFileNamingAndTriggeringPolicy - Setting initial period to 2025-07-30T22:00:01.524Z
+22:00:08,534 |-INFO in ch.qos.logback.core.model.processor.ImplicitModelHandler - Assuming default type [ch.qos.logback.classic.encoder.PatternLayoutEncoder] for [encoder] property
+22:00:08,534 |-INFO in ch.qos.logback.core.rolling.RollingFileAppender[esapi_log] - Active log file name: logs/takserver-esapi.log
+22:00:08,534 |-INFO in ch.qos.logback.core.rolling.RollingFileAppender[esapi_log] - File property is set to [logs/takserver-esapi.log]
+22:00:08,534 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - Processing appender named [esapi_log_async]
+22:00:08,534 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - About to instantiate appender of type [ch.qos.logback.classic.AsyncAppender]
+22:00:08,534 |-INFO in ch.qos.logback.core.model.processor.AppenderRefModelHandler - Attaching appender named [esapi_log] to ch.qos.logback.classic.AsyncAppender[esapi_log_async]
+22:00:08,534 |-INFO in ch.qos.logback.classic.AsyncAppender[esapi_log_async] - Attaching appender named [esapi_log] to AsyncAppender.
+22:00:08,534 |-INFO in ch.qos.logback.classic.AsyncAppender[esapi_log_async] - Setting discardingThreshold to 51
+22:00:08,538 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting additivity of logger [IntrusionDetector] to false
+22:00:08,538 |-INFO in ch.qos.logback.core.model.processor.AppenderRefModelHandler - Attaching appender named [esapi_log_async] to Logger[IntrusionDetector]
+22:00:08,538 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - Processing appender named [application_log_async]
+22:00:08,538 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - About to instantiate appender of type [ch.qos.logback.classic.AsyncAppender]
+22:00:08,538 |-INFO in ch.qos.logback.core.model.processor.AppenderRefModelHandler - Attaching appender named [application_log] to ch.qos.logback.classic.AsyncAppender[application_log_async]
+22:00:08,538 |-INFO in ch.qos.logback.classic.AsyncAppender[application_log_async] - Attaching appender named [application_log] to AsyncAppender.
+22:00:08,538 |-INFO in ch.qos.logback.classic.AsyncAppender[application_log_async] - Setting discardingThreshold to 51
+22:00:08,539 |-INFO in ch.qos.logback.classic.model.processor.RootLoggerModelHandler - Setting level of ROOT logger to INFO
+22:00:08,539 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@ddf20fd - Propagating INFO level on Logger[ROOT] onto the JUL framework
+22:00:08,539 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@5b3f3ba0 - Propagating INFO level on Logger[ROOT] onto the JUL framework
+22:00:08,539 |-INFO in ch.qos.logback.core.model.processor.AppenderRefModelHandler - Attaching appender named [application_log_async] to Logger[ROOT]
+22:00:08,539 |-INFO in ch.qos.logback.core.model.processor.AppenderRefModelHandler - Attaching appender named [audit_log_async] to Logger[ROOT]
+22:00:08,539 |-INFO in ch.qos.logback.core.model.processor.DefaultProcessor@3f36b447 - End of configuration.
+22:00:08,540 |-INFO in org.springframework.boot.logging.logback.SpringBootJoranConfigurator@6443b128 - Registering current configuration as safe fallback point
+
+21:59:58,658 |-INFO in ch.qos.logback.classic.LoggerContext[default] - This is logback-classic version 1.5.6
+21:59:58,667 |-INFO in ch.qos.logback.classic.util.ContextInitializer@5a865416 - Here is a list of configurators discovered as a service, by rank: 
+21:59:58,667 |-INFO in ch.qos.logback.classic.util.ContextInitializer@5a865416 -   org.springframework.boot.logging.logback.RootLogLevelConfigurator
+21:59:58,667 |-INFO in ch.qos.logback.classic.util.ContextInitializer@5a865416 - They will be invoked in order until ExecutionStatus.DO_NOT_INVOKE_NEXT_IF_ANY is returned.
+21:59:58,668 |-INFO in ch.qos.logback.classic.util.ContextInitializer@5a865416 - Constructed configurator of type class org.springframework.boot.logging.logback.RootLogLevelConfigurator
+21:59:58,713 |-INFO in ch.qos.logback.classic.util.ContextInitializer@5a865416 - org.springframework.boot.logging.logback.RootLogLevelConfigurator.configure() call lasted 2 milliseconds. ExecutionStatus=INVOKE_NEXT_IF_ANY
+21:59:58,713 |-INFO in ch.qos.logback.classic.util.ContextInitializer@5a865416 - Trying to configure with ch.qos.logback.classic.joran.SerializedModelConfigurator
+21:59:58,715 |-INFO in ch.qos.logback.classic.util.ContextInitializer@5a865416 - Constructed configurator of type class ch.qos.logback.classic.joran.SerializedModelConfigurator
+21:59:58,717 |-INFO in ch.qos.logback.classic.LoggerContext[default] - Could NOT find resource [logback-test.scmo]
+21:59:58,744 |-INFO in ch.qos.logback.classic.LoggerContext[default] - Could NOT find resource [logback.scmo]
+21:59:58,744 |-INFO in ch.qos.logback.classic.util.ContextInitializer@5a865416 - ch.qos.logback.classic.joran.SerializedModelConfigurator.configure() call lasted 29 milliseconds. ExecutionStatus=INVOKE_NEXT_IF_ANY
+21:59:58,744 |-INFO in ch.qos.logback.classic.util.ContextInitializer@5a865416 - Trying to configure with ch.qos.logback.classic.util.DefaultJoranConfigurator
+21:59:58,745 |-INFO in ch.qos.logback.classic.util.ContextInitializer@5a865416 - Constructed configurator of type class ch.qos.logback.classic.util.DefaultJoranConfigurator
+21:59:58,746 |-INFO in ch.qos.logback.classic.LoggerContext[default] - Could NOT find resource [logback-test.xml]
+21:59:58,747 |-INFO in ch.qos.logback.classic.LoggerContext[default] - Could NOT find resource [logback.xml]
+21:59:58,749 |-INFO in ch.qos.logback.classic.util.ContextInitializer@5a865416 - ch.qos.logback.classic.util.DefaultJoranConfigurator.configure() call lasted 2 milliseconds. ExecutionStatus=INVOKE_NEXT_IF_ANY
+21:59:58,749 |-INFO in ch.qos.logback.classic.util.ContextInitializer@5a865416 - Trying to configure with ch.qos.logback.classic.BasicConfigurator
+21:59:58,753 |-INFO in ch.qos.logback.classic.util.ContextInitializer@5a865416 - Constructed configurator of type class ch.qos.logback.classic.BasicConfigurator
+21:59:58,753 |-INFO in ch.qos.logback.classic.BasicConfigurator@14faa38c - Setting up default configuration.
+21:59:58,801 |-INFO in ch.qos.logback.classic.util.ContextInitializer@5a865416 - ch.qos.logback.classic.BasicConfigurator.configure() call lasted 48 milliseconds. ExecutionStatus=NEUTRAL
+22:00:07,963 |-INFO in ch.qos.logback.core.joran.spi.ConfigurationWatchList@7ff2b8d2 - URL [jar:file:/opt/tak/takserver.war!/WEB-INF/classes!/logback-spring.xml] is not of type file
+22:00:08,119 |-WARN in ch.qos.logback.classic.joran.action.LevelAction - <level> element is deprecated. Near [level] on line 212
+22:00:08,119 |-WARN in ch.qos.logback.classic.joran.action.LevelAction - Please use "level" attribute within <logger> or <root> elements instead.
+22:00:08,119 |-WARN in ch.qos.logback.classic.joran.action.LevelAction - <level> element is deprecated. Near [level] on line 216
+22:00:08,119 |-WARN in ch.qos.logback.classic.joran.action.LevelAction - Please use "level" attribute within <logger> or <root> elements instead.
+22:00:08,139 |-WARN in IfNestedWithinSecondPhaseElementSC - <if> elements cannot be nested within an <appender>, <logger> or <root> element
+22:00:08,139 |-WARN in IfNestedWithinSecondPhaseElementSC - See also http://logback.qos.ch/codes.html#nested_if_element
+22:00:08,148 |-WARN in IfNestedWithinSecondPhaseElementSC - Element <appender> at line 23 contains a nested <if> element at line 30
+22:00:08,148 |-WARN in IfNestedWithinSecondPhaseElementSC - Element <appender> at line 53 contains a nested <if> element at line 60
+22:00:08,148 |-WARN in IfNestedWithinSecondPhaseElementSC - Element <appender> at line 80 contains a nested <if> element at line 87
+22:00:08,148 |-WARN in IfNestedWithinSecondPhaseElementSC - Element <appender> at line 109 contains a nested <if> element at line 116
+22:00:08,148 |-WARN in IfNestedWithinSecondPhaseElementSC - Element <appender> at line 138 contains a nested <if> element at line 145
+22:00:08,148 |-WARN in IfNestedWithinSecondPhaseElementSC - Element <appender> at line 167 contains a nested <if> element at line 176
+22:00:08,320 |-INFO in ch.qos.logback.classic.model.processor.ConfigurationModelHandlerFull - Registering a new ReconfigureOnChangeTask ReconfigureOnChangeTask(born:1753912808320)
+22:00:08,320 |-INFO in ch.qos.logback.classic.model.processor.ConfigurationModelHandlerFull - Will scan for changes in [jar:file:/opt/tak/takserver.war!/WEB-INF/classes!/logback-spring.xml] 
+22:00:08,320 |-INFO in ch.qos.logback.classic.model.processor.ConfigurationModelHandlerFull - Setting ReconfigureOnChangeTask scanning period to 30 seconds
+22:00:08,329 |-INFO in ch.qos.logback.core.joran.util.ConfigurationWatchListUtil@6dc1484 - Adding [jar:file:/opt/tak/takserver.war!/WEB-INF/lib/spring-boot-3.1.12.jar!/org/springframework/boot/logging/logback/defaults.xml] to configuration watch list.
+22:00:08,329 |-INFO in ch.qos.logback.core.joran.spi.ConfigurationWatchList@7ff2b8d2 - URL [jar:file:/opt/tak/takserver.war!/WEB-INF/lib/spring-boot-3.1.12.jar!/org/springframework/boot/logging/logback/defaults.xml] is not of type file
+22:00:08,346 |-INFO in ch.qos.logback.core.joran.action.ConversionRuleAction - registering conversion word clr with class [org.springframework.boot.logging.logback.ColorConverter]
+22:00:08,346 |-INFO in ch.qos.logback.core.joran.action.ConversionRuleAction - registering conversion word wex with class [org.springframework.boot.logging.logback.WhitespaceThrowableProxyConverter]
+22:00:08,351 |-INFO in ch.qos.logback.core.joran.action.ConversionRuleAction - registering conversion word wEx with class [org.springframework.boot.logging.logback.ExtendedWhitespaceThrowableProxyConverter]
+22:00:08,361 |-INFO in ch.qos.logback.classic.model.processor.LoggerContextListenerModelHandler - Adding LoggerContextListener of type [ch.qos.logback.classic.jul.LevelChangePropagator] to the object stack
+22:00:08,366 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@6e92c6ad - Propagating DEBUG level on Logger[ROOT] onto the JUL framework
+22:00:08,366 |-INFO in ch.qos.logback.classic.model.processor.LoggerContextListenerModelHandler - Starting LoggerContextListener
+22:00:08,569 |-INFO in ch.qos.logback.core.model.processor.conditional.IfModelHandler - Condition [false] evaluated to false on line 11
+22:00:08,592 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [org.apache.catalina.startup.DigesterFactory] to ERROR
+22:00:08,592 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@2fb5fe30 - Propagating ERROR level on Logger[org.apache.catalina.startup.DigesterFactory] onto the JUL framework
+22:00:08,592 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@6e92c6ad - Propagating ERROR level on Logger[org.apache.catalina.startup.DigesterFactory] onto the JUL framework
+22:00:08,592 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [org.apache.catalina.util.LifecycleBase] to ERROR
+22:00:08,592 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@2fb5fe30 - Propagating ERROR level on Logger[org.apache.catalina.util.LifecycleBase] onto the JUL framework
+22:00:08,593 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@6e92c6ad - Propagating ERROR level on Logger[org.apache.catalina.util.LifecycleBase] onto the JUL framework
+22:00:08,593 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [org.apache.coyote.http11.Http11NioProtocol] to WARN
+22:00:08,593 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@2fb5fe30 - Propagating WARN level on Logger[org.apache.coyote.http11.Http11NioProtocol] onto the JUL framework
+22:00:08,593 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@6e92c6ad - Propagating WARN level on Logger[org.apache.coyote.http11.Http11NioProtocol] onto the JUL framework
+22:00:08,593 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [org.apache.sshd.common.util.SecurityUtils] to WARN
+22:00:08,593 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@2fb5fe30 - Propagating WARN level on Logger[org.apache.sshd.common.util.SecurityUtils] onto the JUL framework
+22:00:08,593 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@6e92c6ad - Propagating WARN level on Logger[org.apache.sshd.common.util.SecurityUtils] onto the JUL framework
+22:00:08,593 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [org.apache.tomcat.util.net.NioSelectorPool] to WARN
+22:00:08,593 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@2fb5fe30 - Propagating WARN level on Logger[org.apache.tomcat.util.net.NioSelectorPool] onto the JUL framework
+22:00:08,593 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@6e92c6ad - Propagating WARN level on Logger[org.apache.tomcat.util.net.NioSelectorPool] onto the JUL framework
+22:00:08,593 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [org.eclipse.jetty.util.component.AbstractLifeCycle] to ERROR
+22:00:08,593 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@2fb5fe30 - Propagating ERROR level on Logger[org.eclipse.jetty.util.component.AbstractLifeCycle] onto the JUL framework
+22:00:08,593 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@6e92c6ad - Propagating ERROR level on Logger[org.eclipse.jetty.util.component.AbstractLifeCycle] onto the JUL framework
+22:00:08,593 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [org.hibernate.validator.internal.util.Version] to WARN
+22:00:08,593 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@2fb5fe30 - Propagating WARN level on Logger[org.hibernate.validator.internal.util.Version] onto the JUL framework
+22:00:08,593 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@6e92c6ad - Propagating WARN level on Logger[org.hibernate.validator.internal.util.Version] onto the JUL framework
+22:00:08,593 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [org.springframework.boot.actuate.endpoint.jmx] to WARN
+22:00:08,593 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@2fb5fe30 - Propagating WARN level on Logger[org.springframework.boot.actuate.endpoint.jmx] onto the JUL framework
+22:00:08,593 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@6e92c6ad - Propagating WARN level on Logger[org.springframework.boot.actuate.endpoint.jmx] onto the JUL framework
+22:00:08,594 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - Processing appender named [application_log]
+22:00:08,594 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - About to instantiate appender of type [ch.qos.logback.core.rolling.RollingFileAppender]
+22:00:08,623 |-INFO in c.q.l.core.rolling.TimeBasedRollingPolicy@1164699452 - Will use gz compression
+22:00:08,625 |-INFO in c.q.l.core.rolling.TimeBasedRollingPolicy@1164699452 - Will use the pattern logs/takserver-api.%d{yyyy-MM-dd}.log for the active file
+22:00:08,669 |-INFO in c.q.l.core.rolling.DefaultTimeBasedFileNamingAndTriggeringPolicy - The date pattern is 'yyyy-MM-dd' from file name pattern 'logs/takserver-api.%d{yyyy-MM-dd}.log.gz'.
+22:00:08,669 |-INFO in c.q.l.core.rolling.DefaultTimeBasedFileNamingAndTriggeringPolicy - Roll-over at midnight.
+22:00:08,684 |-INFO in c.q.l.core.rolling.DefaultTimeBasedFileNamingAndTriggeringPolicy - Setting initial period to 2025-07-30T22:00:08.683Z
+22:00:08,732 |-INFO in ch.qos.logback.core.model.processor.conditional.IfModelHandler - Condition [false] evaluated to false on line 60
+22:00:08,733 |-INFO in ch.qos.logback.core.model.processor.ImplicitModelHandler - Assuming default type [ch.qos.logback.classic.encoder.PatternLayoutEncoder] for [encoder] property
+22:00:08,759 |-INFO in ch.qos.logback.core.rolling.RollingFileAppender[application_log] - Active log file name: logs/takserver-api.log
+22:00:08,759 |-INFO in ch.qos.logback.core.rolling.RollingFileAppender[application_log] - File property is set to [logs/takserver-api.log]
+22:00:08,760 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - Processing appender named [http_access_log]
+22:00:08,760 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - About to instantiate appender of type [ch.qos.logback.core.rolling.RollingFileAppender]
+22:00:08,760 |-INFO in c.q.l.core.rolling.TimeBasedRollingPolicy@594916129 - Will use gz compression
+22:00:08,761 |-INFO in c.q.l.core.rolling.TimeBasedRollingPolicy@594916129 - Will use the pattern logs/takserver-api-access.%d{yyyy-MM-dd}.log for the active file
+22:00:08,761 |-INFO in c.q.l.core.rolling.DefaultTimeBasedFileNamingAndTriggeringPolicy - The date pattern is 'yyyy-MM-dd' from file name pattern 'logs/takserver-api-access.%d{yyyy-MM-dd}.log.gz'.
+22:00:08,761 |-INFO in c.q.l.core.rolling.DefaultTimeBasedFileNamingAndTriggeringPolicy - Roll-over at midnight.
+22:00:08,761 |-INFO in c.q.l.core.rolling.DefaultTimeBasedFileNamingAndTriggeringPolicy - Setting initial period to 2025-07-30T22:00:08.761Z
+22:00:08,774 |-INFO in ch.qos.logback.core.model.processor.conditional.IfModelHandler - Condition [false] evaluated to false on line 87
+22:00:08,774 |-INFO in ch.qos.logback.core.model.processor.ImplicitModelHandler - Assuming default type [ch.qos.logback.classic.encoder.PatternLayoutEncoder] for [encoder] property
+22:00:08,774 |-INFO in ch.qos.logback.core.rolling.RollingFileAppender[http_access_log] - Active log file name: logs/takserver-api-access.log
+22:00:08,774 |-INFO in ch.qos.logback.core.rolling.RollingFileAppender[http_access_log] - File property is set to [logs/takserver-api-access.log]
+22:00:08,775 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - Processing appender named [audit_log]
+22:00:08,775 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - About to instantiate appender of type [ch.qos.logback.core.rolling.RollingFileAppender]
+22:00:08,775 |-INFO in c.q.l.core.rolling.TimeBasedRollingPolicy@1537912396 - Will use gz compression
+22:00:08,775 |-INFO in c.q.l.core.rolling.TimeBasedRollingPolicy@1537912396 - Will use the pattern logs/takserver-db-audit.%d{yyyy-MM-dd-HH}.log for the active file
+22:00:08,776 |-INFO in c.q.l.core.rolling.DefaultTimeBasedFileNamingAndTriggeringPolicy - The date pattern is 'yyyy-MM-dd-HH' from file name pattern 'logs/takserver-db-audit.%d{yyyy-MM-dd-HH}.log.gz'.
+22:00:08,776 |-INFO in c.q.l.core.rolling.DefaultTimeBasedFileNamingAndTriggeringPolicy - Roll-over at the top of every hour.
+22:00:08,776 |-INFO in c.q.l.core.rolling.DefaultTimeBasedFileNamingAndTriggeringPolicy - Setting initial period to 2025-07-30T22:00:01.504Z
+22:00:08,788 |-INFO in ch.qos.logback.core.model.processor.conditional.IfModelHandler - Condition [false] evaluated to false on line 176
+22:00:08,788 |-INFO in ch.qos.logback.core.model.processor.ImplicitModelHandler - Assuming default type [ch.qos.logback.classic.encoder.PatternLayoutEncoder] for [encoder] property
+22:00:08,788 |-INFO in ch.qos.logback.core.rolling.RollingFileAppender[audit_log] - Active log file name: logs/takserver-db-audit.log
+22:00:08,788 |-INFO in ch.qos.logback.core.rolling.RollingFileAppender[audit_log] - File property is set to [logs/takserver-db-audit.log]
+22:00:08,788 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - Processing appender named [audit_log_async]
+22:00:08,788 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - About to instantiate appender of type [ch.qos.logback.classic.AsyncAppender]
+22:00:08,791 |-INFO in ch.qos.logback.core.model.processor.AppenderRefModelHandler - Attaching appender named [audit_log] to ch.qos.logback.classic.AsyncAppender[audit_log_async]
+22:00:08,791 |-INFO in ch.qos.logback.classic.AsyncAppender[audit_log_async] - Attaching appender named [audit_log] to AsyncAppender.
+22:00:08,792 |-INFO in ch.qos.logback.classic.AsyncAppender[audit_log_async] - Setting discardingThreshold to 51
+22:00:08,792 |-WARN in ch.qos.logback.core.model.processor.AppenderModelHandler - Appender named [console] not referenced. Skipping further processing.
+22:00:08,792 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - Processing appender named [hibernate_audit_log]
+22:00:08,792 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - About to instantiate appender of type [com.bbn.marti.logging.DelegatingAuditLogAppender]
+22:00:08,793 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting additivity of logger [org.hibernate.SQL] to false
+22:00:08,793 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@2fb5fe30 - Propagating INFO level on Logger[org.hibernate.SQL] onto the JUL framework
+22:00:08,793 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@6e92c6ad - Propagating INFO level on Logger[org.hibernate.SQL] onto the JUL framework
+22:00:08,793 |-INFO in ch.qos.logback.classic.model.processor.LevelModelHandler - org.hibernate.SQL level set to INFO
+22:00:08,793 |-INFO in ch.qos.logback.core.model.processor.AppenderRefModelHandler - Attaching appender named [hibernate_audit_log] to Logger[org.hibernate.SQL]
+22:00:08,793 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting additivity of logger [org.hibernate.type] to false
+22:00:08,793 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@2fb5fe30 - Propagating INFO level on Logger[org.hibernate.type] onto the JUL framework
+22:00:08,793 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@6e92c6ad - Propagating INFO level on Logger[org.hibernate.type] onto the JUL framework
+22:00:08,793 |-INFO in ch.qos.logback.classic.model.processor.LevelModelHandler - org.hibernate.type level set to INFO
+22:00:08,793 |-INFO in ch.qos.logback.core.model.processor.AppenderRefModelHandler - Attaching appender named [hibernate_audit_log] to Logger[org.hibernate.type]
+22:00:08,793 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [org.hibernate.engine.jdbc.spi.SqlExceptionHelper] to OFF
+22:00:08,793 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@2fb5fe30 - Propagating OFF level on Logger[org.hibernate.engine.jdbc.spi.SqlExceptionHelper] onto the JUL framework
+22:00:08,794 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@6e92c6ad - Propagating OFF level on Logger[org.hibernate.engine.jdbc.spi.SqlExceptionHelper] onto the JUL framework
+22:00:08,794 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [org.springframework.web.socket.config.WebSocketMessageBrokerStats] to OFF
+22:00:08,794 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@2fb5fe30 - Propagating OFF level on Logger[org.springframework.web.socket.config.WebSocketMessageBrokerStats] onto the JUL framework
+22:00:08,794 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@6e92c6ad - Propagating OFF level on Logger[org.springframework.web.socket.config.WebSocketMessageBrokerStats] onto the JUL framework
+22:00:08,794 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [tak.server.ServerConfiguration] to INFO
+22:00:08,794 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@2fb5fe30 - Propagating INFO level on Logger[tak.server.ServerConfiguration] onto the JUL framework
+22:00:08,794 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@6e92c6ad - Propagating INFO level on Logger[tak.server.ServerConfiguration] onto the JUL framework
+22:00:08,794 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [org.springframework] to WARN
+22:00:08,794 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@2fb5fe30 - Propagating WARN level on Logger[org.springframework] onto the JUL framework
+22:00:08,794 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@6e92c6ad - Propagating WARN level on Logger[org.springframework] onto the JUL framework
+22:00:08,794 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [org.apache] to WARN
+22:00:08,794 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@2fb5fe30 - Propagating WARN level on Logger[org.apache] onto the JUL framework
+22:00:08,794 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@6e92c6ad - Propagating WARN level on Logger[org.apache] onto the JUL framework
+22:00:08,794 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [org.hibernate] to WARN
+22:00:08,794 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@2fb5fe30 - Propagating WARN level on Logger[org.hibernate] onto the JUL framework
+22:00:08,794 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@6e92c6ad - Propagating WARN level on Logger[org.hibernate] onto the JUL framework
+22:00:08,794 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [com.zaxxer] to WARN
+22:00:08,794 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@2fb5fe30 - Propagating WARN level on Logger[com.zaxxer] onto the JUL framework
+22:00:08,794 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@6e92c6ad - Propagating WARN level on Logger[com.zaxxer] onto the JUL framework
+22:00:08,794 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [org.springframework.boot.web.embedded.tomcat.TomcatWebServer] to INFO
+22:00:08,794 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@2fb5fe30 - Propagating INFO level on Logger[org.springframework.boot.web.embedded.tomcat.TomcatWebServer] onto the JUL framework
+22:00:08,794 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@6e92c6ad - Propagating INFO level on Logger[org.springframework.boot.web.embedded.tomcat.TomcatWebServer] onto the JUL framework
+22:00:08,794 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [org.springframework.security.config.http.FilterInvocationSecurityMetadataSourceParser] to OFF
+22:00:08,794 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@2fb5fe30 - Propagating OFF level on Logger[org.springframework.security.config.http.FilterInvocationSecurityMetadataSourceParser] onto the JUL framework
+22:00:08,794 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@6e92c6ad - Propagating OFF level on Logger[org.springframework.security.config.http.FilterInvocationSecurityMetadataSourceParser] onto the JUL framework
+22:00:08,794 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [org.springframework.boot.autoconfigure.orm.jpa] to OFF
+22:00:08,794 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@2fb5fe30 - Propagating OFF level on Logger[org.springframework.boot.autoconfigure.orm.jpa] onto the JUL framework
+22:00:08,794 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@6e92c6ad - Propagating OFF level on Logger[org.springframework.boot.autoconfigure.orm.jpa] onto the JUL framework
+22:00:08,794 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [org.springframework.boot.actuate.endpoint.EndpointId] to OFF
+22:00:08,794 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@2fb5fe30 - Propagating OFF level on Logger[org.springframework.boot.actuate.endpoint.EndpointId] onto the JUL framework
+22:00:08,794 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@6e92c6ad - Propagating OFF level on Logger[org.springframework.boot.actuate.endpoint.EndpointId] onto the JUL framework
+22:00:08,795 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [springfox] to OFF
+22:00:08,795 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@2fb5fe30 - Propagating OFF level on Logger[springfox] onto the JUL framework
+22:00:08,795 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@6e92c6ad - Propagating OFF level on Logger[springfox] onto the JUL framework
+22:00:08,795 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [com.bbn.marti.sync.MissionPackageUploadServlet] to WARN
+22:00:08,795 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@2fb5fe30 - Propagating WARN level on Logger[com.bbn.marti.sync.MissionPackageUploadServlet] onto the JUL framework
+22:00:08,795 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@6e92c6ad - Propagating WARN level on Logger[com.bbn.marti.sync.MissionPackageUploadServlet] onto the JUL framework
+22:00:08,795 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [org.apache.tomcat.util.net.NioEndpoint] to OFF
+22:00:08,795 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@2fb5fe30 - Propagating OFF level on Logger[org.apache.tomcat.util.net.NioEndpoint] onto the JUL framework
+22:00:08,795 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@6e92c6ad - Propagating OFF level on Logger[org.apache.tomcat.util.net.NioEndpoint] onto the JUL framework
+22:00:08,795 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [io.grpc.internal.SerializingExecutor] to OFF
+22:00:08,795 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@2fb5fe30 - Propagating OFF level on Logger[io.grpc.internal.SerializingExecutor] onto the JUL framework
+22:00:08,795 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@6e92c6ad - Propagating OFF level on Logger[io.grpc.internal.SerializingExecutor] onto the JUL framework
+22:00:08,795 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [org.apache.ignite] to ERROR
+22:00:08,795 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@2fb5fe30 - Propagating ERROR level on Logger[org.apache.ignite] onto the JUL framework
+22:00:08,795 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@6e92c6ad - Propagating ERROR level on Logger[org.apache.ignite] onto the JUL framework
+22:00:08,795 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [org.springframework.http] to OFF
+22:00:08,795 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@2fb5fe30 - Propagating OFF level on Logger[org.springframework.http] onto the JUL framework
+22:00:08,795 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@6e92c6ad - Propagating OFF level on Logger[org.springframework.http] onto the JUL framework
+22:00:08,795 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [org.springframework.web] to OFF
+22:00:08,795 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@2fb5fe30 - Propagating OFF level on Logger[org.springframework.web] onto the JUL framework
+22:00:08,795 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@6e92c6ad - Propagating OFF level on Logger[org.springframework.web] onto the JUL framework
+22:00:08,795 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [org.springframework.core] to OFF
+22:00:08,795 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@2fb5fe30 - Propagating OFF level on Logger[org.springframework.core] onto the JUL framework
+22:00:08,795 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@6e92c6ad - Propagating OFF level on Logger[org.springframework.core] onto the JUL framework
+22:00:08,795 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [org.apache.tomcat.util.net] to OFF
+22:00:08,795 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@2fb5fe30 - Propagating OFF level on Logger[org.apache.tomcat.util.net] onto the JUL framework
+22:00:08,795 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@6e92c6ad - Propagating OFF level on Logger[org.apache.tomcat.util.net] onto the JUL framework
+22:00:08,795 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [metrics-logger] to INFO
+22:00:08,795 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@2fb5fe30 - Propagating INFO level on Logger[metrics-logger] onto the JUL framework
+22:00:08,795 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@6e92c6ad - Propagating INFO level on Logger[metrics-logger] onto the JUL framework
+22:00:08,795 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [org.springframework.security.core.SpringSecurityCoreVersion] to OFF
+22:00:08,795 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@2fb5fe30 - Propagating OFF level on Logger[org.springframework.security.core.SpringSecurityCoreVersion] onto the JUL framework
+22:00:08,795 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@6e92c6ad - Propagating OFF level on Logger[org.springframework.security.core.SpringSecurityCoreVersion] onto the JUL framework
+22:00:08,795 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [data-access-log] to OFF
+22:00:08,795 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@2fb5fe30 - Propagating OFF level on Logger[data-access-log] onto the JUL framework
+22:00:08,795 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@6e92c6ad - Propagating OFF level on Logger[data-access-log] onto the JUL framework
+22:00:08,795 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - Processing appender named [esapi_log]
+22:00:08,795 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - About to instantiate appender of type [ch.qos.logback.core.rolling.RollingFileAppender]
+22:00:08,796 |-INFO in c.q.l.core.rolling.TimeBasedRollingPolicy@1533972343 - Will use gz compression
+22:00:08,796 |-INFO in c.q.l.core.rolling.TimeBasedRollingPolicy@1533972343 - Will use the pattern logs/takserver-esapi.%d{yyyy-MM-dd}.log for the active file
+22:00:08,796 |-INFO in c.q.l.core.rolling.DefaultTimeBasedFileNamingAndTriggeringPolicy - The date pattern is 'yyyy-MM-dd' from file name pattern 'logs/takserver-esapi.%d{yyyy-MM-dd}.log.gz'.
+22:00:08,796 |-INFO in c.q.l.core.rolling.DefaultTimeBasedFileNamingAndTriggeringPolicy - Roll-over at midnight.
+22:00:08,797 |-INFO in c.q.l.core.rolling.DefaultTimeBasedFileNamingAndTriggeringPolicy - Setting initial period to 2025-07-30T22:00:01.524Z
+22:00:08,797 |-INFO in ch.qos.logback.core.model.processor.ImplicitModelHandler - Assuming default type [ch.qos.logback.classic.encoder.PatternLayoutEncoder] for [encoder] property
+22:00:08,797 |-INFO in ch.qos.logback.core.rolling.RollingFileAppender[esapi_log] - Active log file name: logs/takserver-esapi.log
+22:00:08,797 |-INFO in ch.qos.logback.core.rolling.RollingFileAppender[esapi_log] - File property is set to [logs/takserver-esapi.log]
+22:00:08,797 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - Processing appender named [esapi_log_async]
+22:00:08,797 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - About to instantiate appender of type [ch.qos.logback.classic.AsyncAppender]
+22:00:08,797 |-INFO in ch.qos.logback.core.model.processor.AppenderRefModelHandler - Attaching appender named [esapi_log] to ch.qos.logback.classic.AsyncAppender[esapi_log_async]
+22:00:08,797 |-INFO in ch.qos.logback.classic.AsyncAppender[esapi_log_async] - Attaching appender named [esapi_log] to AsyncAppender.
+22:00:08,797 |-INFO in ch.qos.logback.classic.AsyncAppender[esapi_log_async] - Setting discardingThreshold to 51
+22:00:08,798 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting additivity of logger [IntrusionDetector] to false
+22:00:08,798 |-INFO in ch.qos.logback.core.model.processor.AppenderRefModelHandler - Attaching appender named [esapi_log_async] to Logger[IntrusionDetector]
+22:00:08,798 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - Processing appender named [http_access_log_async]
+22:00:08,798 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - About to instantiate appender of type [ch.qos.logback.classic.AsyncAppender]
+22:00:08,798 |-INFO in ch.qos.logback.core.model.processor.AppenderRefModelHandler - Attaching appender named [http_access_log] to ch.qos.logback.classic.AsyncAppender[http_access_log_async]
+22:00:08,798 |-INFO in ch.qos.logback.classic.AsyncAppender[http_access_log_async] - Attaching appender named [http_access_log] to AsyncAppender.
+22:00:08,798 |-INFO in ch.qos.logback.classic.AsyncAppender[http_access_log_async] - Setting discardingThreshold to 51
+22:00:08,798 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting additivity of logger [http_access_logger] to false
+22:00:08,798 |-INFO in ch.qos.logback.core.model.processor.AppenderRefModelHandler - Attaching appender named [http_access_log_async] to Logger[http_access_logger]
+22:00:08,798 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - Processing appender named [application_log_async]
+22:00:08,798 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - About to instantiate appender of type [ch.qos.logback.classic.AsyncAppender]
+22:00:08,798 |-INFO in ch.qos.logback.core.model.processor.AppenderRefModelHandler - Attaching appender named [application_log] to ch.qos.logback.classic.AsyncAppender[application_log_async]
+22:00:08,798 |-INFO in ch.qos.logback.classic.AsyncAppender[application_log_async] - Attaching appender named [application_log] to AsyncAppender.
+22:00:08,798 |-INFO in ch.qos.logback.classic.AsyncAppender[application_log_async] - Setting discardingThreshold to 51
+22:00:08,799 |-INFO in ch.qos.logback.classic.model.processor.RootLoggerModelHandler - Setting level of ROOT logger to INFO
+22:00:08,799 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@2fb5fe30 - Propagating INFO level on Logger[ROOT] onto the JUL framework
+22:00:08,799 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@6e92c6ad - Propagating INFO level on Logger[ROOT] onto the JUL framework
+22:00:08,799 |-INFO in ch.qos.logback.core.model.processor.AppenderRefModelHandler - Attaching appender named [application_log_async] to Logger[ROOT]
+22:00:08,799 |-INFO in ch.qos.logback.core.model.processor.AppenderRefModelHandler - Attaching appender named [audit_log_async] to Logger[ROOT]
+22:00:08,799 |-INFO in ch.qos.logback.core.model.processor.DefaultProcessor@41a6d121 - End of configuration.
+22:00:08,799 |-INFO in org.springframework.boot.logging.logback.SpringBootJoranConfigurator@4f449e8f - Registering current configuration as safe fallback point
+
+2025-07-30-22:00:10.012 [main] ERROR tak.server.util.DataSourceUtils - error connecting to database
+org.postgresql.util.PSQLException: Connection to tak-database-hardened:5432 refused. Check that the hostname and port are correct and that the postmaster is accepting TCP/IP connections.
+	at org.postgresql.core.v3.ConnectionFactoryImpl.openConnectionImpl(ConnectionFactoryImpl.java:346)
+	at org.postgresql.core.ConnectionFactory.openConnection(ConnectionFactory.java:54)
+	at org.postgresql.jdbc.PgConnection.<init>(PgConnection.java:273)
+	at org.postgresql.Driver.makeConnection(Driver.java:446)
+	at org.postgresql.Driver.connect(Driver.java:298)
+	at java.sql/java.sql.DriverManager.getConnection(DriverManager.java:681)
+	at java.sql/java.sql.DriverManager.getConnection(DriverManager.java:190)
+	at tak.server.util.DataSourceUtils.setupDataSourceFromCoreConfig(DataSourceUtils.java:40)
+	at tak.server.retention.RetentionApplication.dataSource(RetentionApplication.java:147)
+	at tak.server.retention.RetentionApplication$$SpringCGLIB$$0.CGLIB$dataSource$7(<generated>)
+	at tak.server.retention.RetentionApplication$$SpringCGLIB$$FastClass$$1.invoke(<generated>)
+	at org.springframework.cglib.proxy.MethodProxy.invokeSuper(MethodProxy.java:258)
+	at org.springframework.context.annotation.ConfigurationClassEnhancer$BeanMethodInterceptor.intercept(ConfigurationClassEnhancer.java:330)
+	at tak.server.retention.RetentionApplication$$SpringCGLIB$$0.dataSource(<generated>)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.springframework.beans.factory.support.SimpleInstantiationStrategy.instantiate(SimpleInstantiationStrategy.java:139)
+	at org.springframework.beans.factory.support.ConstructorResolver.instantiate(ConstructorResolver.java:643)
+	at org.springframework.beans.factory.support.ConstructorResolver.instantiateUsingFactoryMethod(ConstructorResolver.java:484)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.instantiateUsingFactoryMethod(AbstractAutowireCapableBeanFactory.java:1330)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1160)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:558)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:518)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:326)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:234)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:324)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:200)
+	at org.springframework.beans.factory.config.DependencyDescriptor.resolveCandidate(DependencyDescriptor.java:254)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doResolveDependency(DefaultListableBeanFactory.java:1417)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.resolveDependency(DefaultListableBeanFactory.java:1337)
+	at org.springframework.beans.factory.support.ConstructorResolver.resolveAutowiredArgument(ConstructorResolver.java:903)
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:781)
+	at org.springframework.beans.factory.support.ConstructorResolver.instantiateUsingFactoryMethod(ConstructorResolver.java:541)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.instantiateUsingFactoryMethod(AbstractAutowireCapableBeanFactory.java:1330)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1160)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:558)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:518)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:326)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:234)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:324)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:200)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:313)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:200)
+	at org.springframework.beans.factory.config.DependencyDescriptor.resolveCandidate(DependencyDescriptor.java:254)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doResolveDependency(DefaultListableBeanFactory.java:1417)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.resolveDependency(DefaultListableBeanFactory.java:1337)
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor$AutowiredFieldElement.resolveFieldValue(AutowiredAnnotationBeanPostProcessor.java:773)
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor$AutowiredFieldElement.inject(AutowiredAnnotationBeanPostProcessor.java:756)
+	at org.springframework.beans.factory.annotation.InjectionMetadata.inject(InjectionMetadata.java:145)
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor.postProcessProperties(AutowiredAnnotationBeanPostProcessor.java:497)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.populateBean(AbstractAutowireCapableBeanFactory.java:1414)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:595)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:518)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:326)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:234)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:324)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:200)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingletons(DefaultListableBeanFactory.java:973)
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:952)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:615)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:739)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:441)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:325)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1327)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1316)
+	at tak.server.retention.RetentionApplication.main(RetentionApplication.java:55)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.springframework.boot.loader.MainMethodRunner.run(MainMethodRunner.java:49)
+	at org.springframework.boot.loader.Launcher.launch(Launcher.java:95)
+	at org.springframework.boot.loader.Launcher.launch(Launcher.java:58)
+	at org.springframework.boot.loader.PropertiesLauncher.main(PropertiesLauncher.java:466)
+Caused by: java.net.ConnectException: Connection refused
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method)
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:672)
+	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:547)
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:602)
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:327)
+	at java.base/java.net.Socket.connect(Socket.java:633)
+	at org.postgresql.core.PGStream.createSocket(PGStream.java:243)
+	at org.postgresql.core.PGStream.<init>(PGStream.java:98)
+	at org.postgresql.core.v3.ConnectionFactoryImpl.tryConnect(ConnectionFactoryImpl.java:136)
+	at org.postgresql.core.v3.ConnectionFactoryImpl.openConnectionImpl(ConnectionFactoryImpl.java:262)
+	... 75 common frames omitted
+2025-07-30-22:00:10.017 [main] INFO tak.server.util.DataSourceUtils - 8 CPU cores detected. Postgres server maximum allowed connections value is 0. The computed connection pool size is: 1
+2025-07-30-22:00:10.019 [main] WARN com.zaxxer.hikari.HikariConfig - HikariPool-1 - idleTimeout has been set but has no effect because the pool is operating as a fixed size pool.
+2025-07-30-22:00:10.021 [main] INFO com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-07-30-22:00:10.033 [main] INFO com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+Ignite SPI connections per node: 8
+2025-07-30-22:00:10.132 [main] INFO t.s.retention.RetentionApplication - Waiting for the Retention Query process... 
+2025-07-30-22:00:20.133 [main] INFO t.s.retention.RetentionApplication - Waiting for the Retention Query process... 
+[2025-07-30 22:00:25] [gov.nasa.worldwind] Path is null 
+[2025-07-30 22:00:25] [com.bbn.marti.AltitudeConverter] Failed to load geoid data: Path is null 
+[2025-07-30 22:00:27] [org.apache.catalina.core.StandardContext] Suspicious URL pattern: [/swagger-resources/**] in context [], see sections 12.1 and 12.2 of the Servlet specification 
+[2025-07-30 22:00:28] [gov.nasa.worldwind] Path is null 
+[2025-07-30 22:00:28] [com.bbn.marti.AltitudeConverter] Failed to load geoid data: Path is null 
+2025-07-30-22:00:30.133 [main] INFO t.s.retention.RetentionApplication - Waiting for the Retention Query process... 
+2025-07-30-22:00:33.059 [main] t.s.plugins.service.PluginService - pluginDataFeedApi available: true
+2025-07-30-22:00:33.080 [main] t.s.plugins.service.PluginService - Waiting for the API process...
+2025-07-30-22:00:33.139 [main] t.s.plugins.service.PluginService - pluginMissionApi available: true
+2025-07-30-22:00:33.294 [main] tak.server.util.DataSourceUtils - 8 CPU cores detected. Postgres server maximum allowed connections value is 2100. The computed connection pool size is: 236
+2025-07-30-22:00:33.298 [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-07-30-22:00:33.309 [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-07-30-22:00:33.321 [main] t.s.plugins.service.PluginService - Waiting for the API process...
+2025-07-30-22:00:33.345 [main] t.s.plugins.service.PluginService - pluginCoreConfigApi available: true
+2025-07-30-22:00:33.357 [main] t.s.p.messaging.PluginMessenger - create PluginMessenger
+2025-07-30-22:00:33.722 [main] t.s.p.manager.loader.PluginLoader - starting PluginLoader
+2025-07-30-22:00:33.744 [main] t.s.p.messaging.PluginMessenger - starting PluginMessenger
+2025-07-30-22:00:33.747 [main] t.s.plugins.service.PluginService - Started PluginService in 26.717 seconds (process running for 37.218)
+2025-07-30-22:00:40.133 [main] INFO t.s.retention.RetentionApplication - Waiting for the Retention Query process... 
+2025-07-30-22:00:40.143 [main] INFO t.s.retention.RetentionApplication - retention query service available: true
+2025-07-30-22:00:40.432 [main] INFO t.s.retention.RetentionApplication - Started RetentionApplication in 33.399 seconds (process running for 43.903)
+2025-07-30-22:00:40.436 [main] INFO t.s.r.s.SingleTaskSchedulerService -  schedule reaper task from configuration file: -
+2025-07-30-22:00:40.436 [main] INFO t.s.r.s.SingleTaskSchedulerService -  Reaper Service is not scheduled 
+2025-07-30-22:00:40.439 [main] INFO t.s.r.s.SingleTaskSchedulerService -  schedule mission archiving task from configuration file: MissionArchivingCronConfig [missionCronExpression=-, removeFromArchiveAfterDays=1065.0, timeToArchiveAfterNoActivityDays=365.0, archiveMissionByNoContentActivity=false, archiveMissionByNoSubscriptionActivity=false]
+2025-07-30-22:00:40.439 [main] INFO t.s.r.s.SingleTaskSchedulerService -  Mission Archiver is not scheduled 
+2025-07-30-22:00:40.459 [main] INFO t.s.r.service.LocalQueryService -  loading resource expirations []
+2025-07-30-22:00:40.461 [main] INFO t.s.r.service.LocalQueryService -  loading mission expirations []
+2025-07-30-22:00:40.461 [main] INFO t.s.retention.RetentionApplication -  Retention Application started  

@@ -1,0 +1,97 @@
+# Default values for takserver.
+# This is a YAML-formatted file.
+# Declare variables to be passed into your templates.
+
+global:
+  namespace: tak
+
+coreConfig:
+  name: coreconfig
+
+pgHbaConfig:
+  name: pghbaconfig
+
+imagePullSecrets:
+  - name: acr-creds
+
+takserverca:
+  registry: takacr.azurecr.us
+  repository: takserver/takserver-ca
+  tag: 5.2-RELEASE-43
+  image: takacr.azurecr.us/takserver/takserver-ca:5.2-RELEASE-43 
+  caMountPath: /tak/certs/files
+  caName: mytestca
+  caState: VA
+  caCity: Springfield
+  caOrganizationalUnit: ABC
+  caPass: atakatak
+  pass: atakatak
+  resources: {}
+  # limits:
+  #   cpu: 100m
+  #   memory: 128Mi
+  # requests:
+  #   cpu: 100m
+  #   memory: 128Mi
+  podSecurityContext: {
+    fsGroup: 0
+  }
+  podAnnotations: {}
+  nodeSelector: {}
+  tolerations: []
+  affinity: {}
+  volumeMode: Filesystem
+  storageClassName: azurefile-csi
+
+takserverdb:
+  registry: takacr.azurecr.us
+  repository: taktest/takserver-db-hardened
+  tag: 5.0.34
+  image: takacr.azurecr.us/takserver/takserver-db-hardened:5.0.34
+  hostname: tak-database-hardened
+  dbUsername: martiuser
+  dbPassword: atakatak
+  pgdataMountPath: /var/lib/postgresql/data
+  resources: {}
+   # limits:
+  #   cpu: 100m
+  #   memory: 128Mi
+  # requests:
+  #   cpu: 100m
+  #   memory: 128Mi
+  podSecurityContext: {
+    fsGroup: 1001
+  }
+  podAnnotations: {}
+  nodeSelector: {}
+  tolerations: []
+  affinity: {}
+  volumeMode: Filesystem
+  storageClassName: managed-csi
+
+takservercore:
+  registry: takacr.azurecr.us
+  repository: taktest/takserver-hardened
+  tag: 5.2-RELEASE-43 
+  image: takacr.azurecr.us/takserver/takserver-hardened:5.2-RELEASE-43 
+  caMountPath: /opt/tak/certs/files
+  resources: {}
+  # limits:
+  #   cpu: 100m
+  #   memory: 128Mi
+  # requests:
+  #   cpu: 100m
+  #   memory: 128Mi
+  podSecurityContext: {
+    fsGroup: 0
+  }
+  podAnnotations: {}
+  nodeSelector: {}
+  tolerations: []
+  affinity: {}
+  volumeMode: Filesystem
+  storageClassName: azurefile-csi
+
+clusterIPCIDR: 10.0.0.0/8
+
+replicaCount: 1

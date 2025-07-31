@@ -1,0 +1,69 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  labels:
+    {{- include "takserver-fedhub.labels" . | nindent 4 }}
+  name: {{ include "takserver-fedhub.fullname" . }}-db
+  namespace: {{ .Values.global.namespace }}
+spec:
+  replicas: {{ .Values.replicaCount }}
+  selector:
+    matchLabels:
+      {{- include "takserver-fedhub.selectorLabels" . | nindent 6 }}
+  strategy:
+    type: Recreate
+  template:
+    metadata:
+      {{- with .Values.takserverfedhubdb.podAnnotations }}
+      annotations:
+        {{- toYaml . | nindent 8 }}
+      {{- end }}
+      labels:
+        {{- include "takserver-fedhub.selectorLabels" . | nindent 8 }}
+    spec:
+      securityContext:
+          {{- toYaml .Values.takserverfedhubdb.podSecurityContext | nindent 8 }}
+      containers:
+        - image: {{ .Values.takserverfedhubdb.image }}
+          name: {{ .Values.takserverfedhubdb.hostname}}
+          ports:
+            - containerPort: 27017
+              hostPort: 27017
+              protocol: TCP
+          resources: 
+            {{- toYaml .Values.takserverfedhubdb.resources | nindent 12 }}
+          imagePullPolicy: IfNotPresent
+          volumeMounts:
+          - name: takserver-fedhub-db-claim0
+            mountPath: /data/db
+          - name: fedhub-config-cm
+            mountPath: /opt/tak/federation-hub/configs/federation-hub-broker.yml
+            subPath: federation-hub-broker.yml
+          tty: true
+      {{- with .Values.imagePullSecrets }}
+      imagePullSecrets:
+        {{- toYaml . | nindent 8 }}
+      {{- end }}
+
+      hostname: {{ .Values.takserverfedhubdb.hostname}}
+      volumes:
+        - name: takserver-fedhub-db-claim0
+          persistentVolumeClaim:
+            claimName: takserver-fedhub-db-claim0
+        - name: fedhub-config-cm
+          configMap:
+            name: {{ .Values.fedHubConfig.name }}
+      restartPolicy: Always
+      {{- with .Values.takserverfedhubdb.nodeSelector }}
+      nodeSelector:
+        {{- toYaml . | nindent 8 }}
+      {{- end }}
+      {{- with .Values.takserverfedhubdb.affinity }}
+      affinity:
+        {{- toYaml . | nindent 8 }}
+      {{- end }}
+      {{- with .Values.takserverfedhubdb.tolerations }}
+      tolerations:
+        {{- toYaml . | nindent 8 }}
+      {{- end }}
+status: {}

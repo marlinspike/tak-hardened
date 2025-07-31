@@ -1,0 +1,65 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  annotations: {}
+  creationTimestamp: null
+  labels:
+    app: takserver-db
+  name: takserver-db
+  namespace: {{ .Values.global.namespace }}
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: takserver-db
+  strategy: {}
+  template:
+    metadata:
+      annotations: {}
+      creationTimestamp: null
+      labels:
+        app: takserver-db
+    spec:
+      securityContext:
+          fsGroup: 1001
+      containers:
+        - image: {{.Values.takserverdb.image }}
+          name: tak-database
+          ports:
+            - containerPort: 5432
+              hostPort: 5432
+              protocol: TCP
+          resources: {}
+          imagePullPolicy: IfNotPresent
+          tty: true
+          env:
+            # need to define PGDATA env var because not using the default /var/lib/postgresql/data, but a subpath under it.
+            - name: PGDATA
+              value: {{ cat .Values.takserverdb.pgdataMountPath "/pgdata" | nospace }} 
+          volumeMounts:
+            - name: takserver-db-claim0
+              mountPath: {{ .Values.takserverdb.pgdataMountPath }} 
+              subPath: pgdata
+            - name: core-config-cm
+              mountPath: /opt/tak/CoreConfig.xml
+              subPath: CoreConfig.xml
+            - name: pghba-cm
+              mountPath: /opt/tak/db-utils/pg_hba.conf
+              subPath: pg_hba.conf
+      {{- with .Values.imagePullSecrets }}
+      imagePullSecrets:
+        {{- toYaml . | nindent 8 }}
+      {{- end }}
+      hostname: tak-database-hardened
+      restartPolicy: Always
+      volumes:
+        - name: takserver-db-claim0
+          persistentVolumeClaim:
+            claimName: takserver-db-claim0
+        - name: core-config-cm
+          configMap:
+            name: {{ .Values.coreConfig.name }}
+        - name: pghba-cm
+          configMap:
+            name: {{ .Values.pgHbaConfig.name }}
+status: {}

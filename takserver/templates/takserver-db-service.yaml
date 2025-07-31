@@ -1,0 +1,16 @@
+apiVersion: v1
+kind: Service
+metadata:
+  labels:
+    app: {{ .Values.takserverdb.hostname }}
+  name: {{ .Values.takserverdb.hostname }}
+  namespace: {{ .Values.global.namespace }}
+spec:
+  ports:
+    - name: "5432"
+      port: 5432
+      targetPort: 5432
+  selector:
+    app: {{ .Values.takserverdb.hostname }}
+status:
+  loadBalancer: {}

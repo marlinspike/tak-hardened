@@ -1,0 +1,84 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  labels:
+    app: takserver-core
+  name: {{ include "takserver.fullname" . }}-core
+  namespace: {{ .Values.global.namespace }}
+spec:
+  replicas: {{ .Values.replicaCount }}
+  selector:
+    matchLabels:
+      app: takserver-core
+  strategy:
+    type: Recreate
+  template:
+    metadata:
+      {{- with .Values.takservercore.podAnnotations }}
+      annotations:
+        {{- toYaml . | nindent 8 }}
+      {{- end }}
+      labels:
+        app: takserver-core
+    spec:
+      securityContext:
+          {{- toYaml .Values.takservercore.podSecurityContext | nindent 8 }}
+      containers:
+        - image: {{ .Values.takservercore.image }}
+          name: takserver
+          ports:
+            - containerPort: 8443
+              hostPort: 8443
+              protocol: TCP
+            - containerPort: 8446
+              hostPort: 8446
+              protocol: TCP
+            - containerPort: 8089
+              hostPort: 8089
+              protocol: TCP
+            - containerPort: 8444
+              hostPort: 8444
+              protocol: TCP
+            - containerPort: 8080
+              hostPort: 8080
+              protocol: TCP
+            - containerPort: 9001
+              hostPort: 9001
+              protocol: TCP
+          resources: 
+            {{- toYaml .Values.takservercore.resources | nindent 12 }}
+          imagePullPolicy: IfNotPresent
+          tty: true
+          volumeMounts:
+            - name: takserver-ca-claim0
+              mountPath: {{ .Values.takservercore.caMountPath }}
+            - name: core-config-cm
+              mountPath: /opt/tak/CoreConfig.xml
+              subPath: CoreConfig.xml
+      {{- with .Values.imagePullSecrets }}
+      imagePullSecrets:
+        {{- toYaml . | nindent 8 }}
+      {{- end }}
+
+      hostname: takserver
+      restartPolicy: Always
+      volumes:
+        - name: takserver-ca-claim0
+          persistentVolumeClaim:
+            claimName: takserver-ca-claim0
+        - name: core-config-cm
+          configMap:
+            name: {{ .Values.coreConfig.name }}
+      {{- with .Values.takservercore.nodeSelector }}
+      nodeSelector:
+        {{- toYaml . | nindent 8 }}
+      {{- end }}
+      {{- with .Values.takservercore.affinity }}
+      affinity:
+        {{- toYaml . | nindent 8 }}
+      {{- end }}
+      {{- with .Values.takservercore.tolerations }}
+      tolerations:
+        {{- toYaml . | nindent 8 }}
+      {{- end }}
+status: {}

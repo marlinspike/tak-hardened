@@ -1,0 +1,18 @@
+apiVersion: v1
+kind: Service
+metadata:
+  annotations: {}
+  creationTimestamp: null
+  labels:
+    app: takserver-fedhub-db
+  name: {{ .Values.takserverfedhubdb.hostname }}
+  namespace: {{ .Values.global.namespace }}
+spec:
+  ports:
+    - name: "27017"
+      port: 27017
+      targetPort: 27017
+  selector:
+    app: takserver-fedhub-db
+status:
+  loadBalancer: {}

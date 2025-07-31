@@ -1,0 +1,15 @@
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  labels:
+    app: takserver-core
+  name: takserver-db-claim0
+  namespace: {{ .Values.global.namespace }}
+spec:
+  storageClassName: {{ .Values.takserverdb.storageClassName }}
+  volumeMode: {{ .Values.takserverdb.volumeMode }}
+  accessModes:
+    - ReadWriteOnce
+  resources:
+    requests:
+      storage: 1Gi

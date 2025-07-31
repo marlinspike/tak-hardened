@@ -1,0 +1,58 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  annotations: {}
+  creationTimestamp: null
+  labels:
+    app: takserver-ca
+  name: takserver-ca
+  namespace: {{ .Values.global.namespace }}
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: takserver-ca
+  strategy:
+    type: Recreate
+  template:
+    metadata:
+      annotations: {}
+      creationTimestamp: null
+      labels:
+        app: takserver-ca
+    spec:
+      securityContext:
+          fsGroup: 0
+      containers:
+        - image: {{.Values.takserverca.image }}
+          name: takserver-ca
+          resources: {}
+          imagePullPolicy: IfNotPresent
+          tty: true
+          env:
+            - name: CA_NAME
+              value: {{.Values.takserverca.caName }}
+            - name: STATE
+              value: {{.Values.takserverca.caState }}
+            - name: CITY
+              value: {{.Values.takserverca.caCity }}
+            - name: ORGANIZATIONAL_UNIT
+              value: {{.Values.takserverca.caOrganizationalUnit }}
+            - name: CAPASS
+              value: {{.Values.takserverca.caPass }}
+            - name: PASS
+              value: {{.Values.takserverca.pass }}
+          volumeMounts:
+            - mountPath: {{.Values.takserverca.caMountPath }}
+              name: takserver-ca-claim0
+      {{- with .Values.imagePullSecrets }}
+      imagePullSecrets:
+        {{- toYaml . | nindent 8 }}
+      {{- end }}
+      hostname: takserver-ca
+      restartPolicy: Always
+      volumes:
+        - name: takserver-ca-claim0
+          persistentVolumeClaim:
+            claimName: takserver-ca-claim0
+status: {}

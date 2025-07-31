@@ -1,0 +1,55 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  annotations: {}
+  creationTimestamp: null
+  labels:
+    app: takserver-fedhub-db
+  name: takserver-fedhub-db
+  namespace: {{ .Values.global.namespace }}
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: takserver-fedhub-db
+  strategy:
+    type: Recreate
+  template:
+    metadata:
+      annotations: {}
+      creationTimestamp: null
+      labels:
+        app: takserver-fedhub-db
+    spec:
+      securityContext:
+          fsGroup: 0
+      containers:
+        - image: {{ .Values.takserverfedhubdb.image }}
+          name: hub-db
+          ports:
+            - containerPort: 27017
+              hostPort: 27017
+              protocol: TCP
+          resources: {}
+          imagePullPolicy: IfNotPresent
+          volumeMounts:
+          - name: takserver-fedhub-db-claim0
+            mountPath: /data/db
+          - name: fedhub-config-cm
+            mountPath: /opt/tak/federation-hub/configs/federation-hub-broker.yml
+            subPath: federation-hub-broker.yml
+          tty: true
+      {{- with .Values.imagePullSecrets }}
+      imagePullSecrets:
+        {{- toYaml . | nindent 8 }}
+      {{- end }}
+      hostname: hub-db
+      volumes:
+        - name: takserver-fedhub-db-claim0
+          persistentVolumeClaim:
+            claimName: takserver-fedhub-db-claim0
+        - name: fedhub-config-cm
+          configMap:
+            name: {{ .Values.fedHubConfig.name }}
+      restartPolicy: Always
+status: {}
