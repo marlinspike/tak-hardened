@@ -49,7 +49,7 @@ To manage a Kubernetes cluster, use the Kubernetes command-line client, [kubectl
 
 ## Deploy TakServer 
 
-Prerequisite for Downloading and Pushing TakServer Images to Azure Container Registry.
+Download and Push TakServer Images to Azure Container Registry.
 
 1. Login to Azure 
 
