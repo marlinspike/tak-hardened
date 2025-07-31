@@ -1,95 +1,177 @@
-# TAK and FEDHUB on Kubernetes Implementation
 
-## Summary
+## Deploy TakServer in AKS - Azure Kubernetes Services Cluster
 
-There are 3 helm charts included in this repo that will enable deployment of TAK on Kubernetes:
+Please follow the [Quickstart: Deploy an Azure Kubernetes Services (AKS) cluster using Azure CLI](https://learn.microsoft.com/en-us/azure/aks/learn/quick-kubernetes-deploy-cli) to create the required Azure Kubernetes Services.
 
-1) A Helm chart for TAK Server (takserver)
-2) A Helm chart for TAK Federation Hub (takserver-fedhub)
-3) A legacy Helm chart that contain TAK server as well as the Federation Hub (govtakkube-helm)
+# please fill these env variables with your details
 
-Using this repository you can deploy TAK and Federation hub to any kubernetes cluster.
+```bash
 
-## Architecture Overview
+AKS_CLUSTER_RG="aks-takserver-rg"
+AKS_CLUSTER_NAME="aks-takserver-cluster"
+AKS_CLUSTER_LOCATION="usgovvirginia"
 
-- [K3S](https://docs.k3s.io), 3-node cluster, installed on [VMWare Photon OS](https://vmware.github.io/photon/docs-v5/)
-- [Longhorn](https://longhorn.io), storage for K3S
-- [Flux](https://fluxcd.io), GitOps for K3S
+```
 
-## Prerequisites
+Run the following command to create your AKS Cluster:
 
-- A kubernetes cluster
-- Appropriate storage classes based on the kind of kubernetes cluster that you are deploying into (see below for specific details on different use cases)
-- [Helm](https://helm.sh)
+```bash
+# Create Resource Group used by AKS and Storage account
+az group create --name "${AKS_CLUSTER_RG}" --location "${AKS_CLUSTER_LOCATION}"
 
-## Installing TAK with the Helm Charts
+# Create AKS Cluster
+az aks create --resource-group $AKS_CLUSTER_RG --name $AKS_CLUSTER_NAME --node-count 1 --generate-ssh-keys
 
-### TAK Server Installation
+ 
+```
 
-Install takserver helm chart in the tak namespace:
-`helm install takserver ./takserver -n tak --create-namespace`
+To manage a Kubernetes cluster, use the Kubernetes command-line client, [kubectl][kubectl]. `kubectl` is already installed if you use Azure Cloud Shell. To install `kubectl` locally, use the `az aks install-cli` command.
 
-### TAK Federation Hub Installation
+1. Configure `kubectl` to connect to your Kubernetes cluster using the `az aks get-credentials` command. This command downloads credentials and configures the Kubernetes CLI to use them.
 
-Install takserver-fedhub helm chart in the tak namespace:
-`helm install takserver-fedhub ./takserver-fedhub -n tak --create-namespace`
+```bash
+   az aks get-credentials -g "${AKS_CLUSTER_RG}" -n "${AKS_CLUSTER_NAME}"
+```
 
-### Legacy TAK Server and Federation Hub Installation
+1. Verify the connection to your cluster using the `kubectl get` command. This command returns a list of the cluster nodes.
 
-Install legacy helm chart in the tak namespace:
-`helm install takserver ./govtakkube-helm -n tak --create-namespace`
+```bash
+   kubectl get nodes
+```
 
-## K3s
+## Deploy TakServer 
 
-### Preparing K3s deployment
+Prerequisite for Downloading and Pushing TakServer Images to Azure Container Registry.
 
-- If using docker as the container runtime:
-  - <https://docs.k3s.io/advanced?_highlight=docker#using-docker-as-the-container-runtime>
-- Install K3S on 3 Photon OS VMs: <https://docs.k3s.io/quick-start>
-  - master: `curl -sfL https://get.k3s.io | sh -s - --docker`
-  - nodes:
-    - `token=<get from master at /var/lib/rancher/k3s/server/token>`
-    - `curl -sfL https://get.k3s.io | K3S_URL=https://<master ip>:6443 K3S_TOKEN=$token sh -s - --docker`
-  - turn off iptables: `systemctl disable iptables.service; systemctl stop iptables.service`
+1. Login to Azure 
 
-### Installing Longhorn on K3s (optional)
+```bash
 
-- install iscisi-utils: `tdnf install -y open-iscsi-devel`
-- enable iscsi: `systemctl enable iscsid; systemctl start iscsid`
-- `kubectl apply -f https://raw.githubusercontent.com/longhorn/longhorn/v1.5.1/deploy/longhorn.yaml`
-- expose longhort UI: `kubectl -n longhorn-system expose service longhorn-frontend --port=8888 --target-port=8000 --type=LoadBalancer --name=my-lh-svc` (TODO: try to patch existing service)
-- install NFSv4 client on all nodes
-  - <https://longhorn.io/docs/1.6.0/deploy/install/#installing-nfsv4-client>
-  - `tdnf install -y nfs-utils nfs-utils-devel`
+  az cloud set --name AzureUSGovernment
+  az login
+  az acr login -n takacr
 
-### Required Values to install on K3s
+```
+2. Download the HELM scripts from the GitHub Repo 
+
+  ```bash
+  git clone https://github.com/cheruvu1/GitHubARC-Azurefiles-AKS.git
+
+  ```
+
+3. Create ACR Auth Secret 
+
+  ```bash
+    
+  acr="takacr"
+  acr_login_server=$(az acr show --name $acr --query loginServer --output tsv)
+  docker_user=$(az acr credential show --name $acr --query username --output tsv)
+  docker_password=$(az acr credential show --name $acr --query "passwords[0].value" --output tsv)
+
+  kubectl create namespace tak
+  kubectl -n tak create secret docker-registry acr-creds --docker-server=$acr_login_server \
+  --docker-username=$docker_user \
+  --docker-password=$docker_password 
+
+  ```
+
+4. Install TakServer   
+
+```bash
+
+cd tak-helm-hardened/takserver
+helm install takserver . -n tak
+helm list -A -n tak
+kubectl get all -n tak
+kubectl describe pod/<Pod Name> -n tak
+
+```
+
+5. Install TakServer-FedHub   
+
+```bash
+
+cd tak-helm-hardened/takserver-fedhub 
+helm install takserver-fedhub . -n tak
+helm list -A -n tak
+
+```
+
+## Certificates
+
+TAK Server uses client and server certificates, TLS and X.509 mutual authentication and for channel encryption. Scripts for generating a private security enclave, including a Certificate Authority (CA), and certs for use by TAK Server and clients are located in /utils/misc/certs.
+
+6. Download the generated certificates 
+
+```bash
+
+kubectl cp tak/<takserver-core-Pod>:opt/tak/certs/files/admin.p12 ./admin.p12
+kubectl cp tak/<takserver-core-Pod>:opt/tak/certs/files/root-ca.pem ./root-ca.pem
+kubectl cp tak/<takserver-core-Pod>:opt/tak/certs/files/ca.pem ./ca.pem
+kubectl cp tak/<takserver-core-Pod>:opt/tak/certs/files/ca-trusted.pem ./ca-trusted.pem
+kubectl cp tak/<takserver-core-Pod>:opt/tak/certs/files/root-ca.pem  ./root-ca.pem 
+kubectl cp tak/<takserver-core-Pod>:opt/tak/certs/files/takserver.pem ./takserver.pem
 
 
+```
 
-### Manage K3S outside of cluster
+6. Import the certificate into your browser
 
-- export the k3s.yaml configuration to your PC
-  - `scp <user>@<k3server>:/etc/rancher/k3s/k3s.yaml .`
-    - change the server IP to the K3S master
-  - export KUBECONFIG to your shell: `export KUBECONFIG=/etc/rancher/k3s/k3s.yaml`
-- the K3S API is not exposed outside of cluster for security reasons
-  - use `kubectl proxy --address 0.0.0.0 --accept-hosts '.*' &` to access the API server
-  - only for dev, do not do this in production
+```bash
 
-## Other deployment options
+  * `storageClassName` choose between "github-azurefile-premium" and "github-azurefile"
+  * `storage` choose the size of the storage. 100Gb minimum to premium.
 
-- TODO
 
-## GitOps with FLUX
+For Google Chrome:
+  *Open Chrome and go to "Settings" (three dots in the top right corner).
+  *Navigate to "Privacy and Security" -> "Security" -> "Manage Certificates."
+  *Go to the "Your certificates" tab.
+  *Click the "Import" button.
+  *Browse to and select your admin.p12 file.
+  *Enter the certificate password when prompted. The default password is often atakatak unless you changed it during the TAK Server setup.
 
-- TODO
+For Mozilla Firefox:
+  *Open Firefox and go to "Settings" (three lines in the top right corner).
+  *Search for "Certificates" in the settings search bar.
+  *Click on "View Certificates."
+  *Go to the "Your Certificates" tab.
+  *Click the "Import" button.
+  *Browse to and select your admin.p12 file.
+  *Enter the certificate password when prompted.
 
-## TODO
+```
 
-- [X] Refactor helm chart persistant storage to use Longhorn
-- [X] Apply Helm chart for TAK Server and Federation Hub
-- [ ] Integrate FLUX for GitOps
-- [ ] Integrate continous delivery (CD) from tak.gov
-- [ ] Synchronize containers from ACR to local registry using skopeo / harbor
-- [ ] Create ingress controller for TAK Server and Federation Hub; consider using Traefik (already in K3S cluster)
-- [ ] Backlog feature: integrate vsphere CCM (CPI and CSI) for persistent storage versus longhorn
+7. Test the TakServer-WebTak Application 
+
+```bash
+
+kubectl get service/takserver-core -n tak
+Note: Capture the EXTERNAL-IP 
+
+https://EXTERNAL-IP:8443/webtak/index.html
+
+Configure the DNS or add the External IP in local host file
+https://takserver:8443/webtak/index.html
+
+
+```
+
+![WebTak](./TakServerWebTakApplication.png)
+
+8. Test the TakServer Admin Portal
+
+```bash
+
+kubectl get service/takserver-core -n tak
+Note: Capture the EXTERNAL-IP 
+
+https://EXTERNAL-IP:8446/Marti/metrics/index.html#!/
+
+Configure the DNS or add the External IP in local host file
+
+https://takserver:8446/Marti/metrics/index.html#!/
+
+```
+
+![Admin Portal](./TakServerAdminPortal.png)
